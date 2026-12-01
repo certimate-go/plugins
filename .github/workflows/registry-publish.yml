@@ -54,7 +54,8 @@ jobs:
           MARKET_TAG: ${{ steps.stage.outputs.market_tag }}
           GH_TOKEN: ${{ github.token }}
         run: bash .github/scripts/registry-publish.sh push
-      - name: Confirm the catalog on the CDN
+      - name: Confirm the catalog on both CDNs
         env:
           MARKET_COMMIT: ${{ steps.stage.outputs.market_commit }}
+          JSDMIRROR_PURGE_API_KEY: ${{ secrets.JSDMIRROR_PURGE_API_KEY }}
         run: bash .github/scripts/registry-publish.sh observe

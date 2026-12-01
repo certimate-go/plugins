@@ -3,17 +3,191 @@ package main
 import (
 	"bytes"
 	"crypto/ed25519"
+	"crypto/sha256"
 	"encoding/base64"
 	"encoding/json"
+	"fmt"
+	"io"
+	"net/http"
+	"net/http/httptest"
+	"net/url"
 	"os"
 	"os/exec"
 	"path/filepath"
+	"slices"
 	"strings"
+	"sync"
 	"testing"
+	"time"
 
 	"github.com/certimate-go/plugins/internal/providerrelease"
 	"github.com/certimate-go/plugins/internal/registry"
 )
+
+type publicationTestTransport func(*http.Request) (*http.Response, error)
+
+func (transport publicationTestTransport) RoundTrip(request *http.Request) (*http.Response, error) {
+	return transport(request)
+}
+
+func TestObservePublicationCommandConfirmsBothCDNs(t *testing.T) {
+	const jsdelivr = "cdn.jsdelivr.net"
+	const mirror = "cdn.jsdmirror.com"
+	const prefix = "/gh/certimate-go/plugins@latest/"
+	const indexPath = "registry/index.json"
+	const apiKey = "fixture-purge-key"
+	root := t.TempDir()
+	detail := []byte(`{"provider":"fixture"}`)
+	digest := fmt.Sprintf("%x", sha256.Sum256(detail))
+	detailPath := "registry/market/details/" + digest + ".json"
+	seed := bytes.Repeat([]byte{0x42}, ed25519.SeedSize)
+	now := time.Now().UTC()
+	index, err := registry.SignIndex(registry.Snapshot{Catalog: registry.Catalog{Plugins: []registry.Summary{{
+		Identity: registry.Identity{ProviderType: "fixture", Version: "1.0.0"}, Repository: "certimate-go/plugin-provider-fixture",
+		ReleaseCommit: strings.Repeat("b", 40), Detail: registry.ArtifactReference{SHA256: digest},
+	}}}}, registry.IndexMetadata{Epoch: 1, Generation: 1, IssuedAt: now, ExpiresAt: now.Add(time.Hour), SourceCommit: strings.Repeat("a", 40)}, "fixture", seed)
+	if err != nil {
+		t.Fatal(err)
+	}
+	indexBytes, err := json.Marshal(index)
+	if err != nil {
+		t.Fatal(err)
+	}
+	keys, err := json.Marshal(map[string][]byte{"fixture": ed25519.NewKeyFromSeed(seed).Public().(ed25519.PublicKey)})
+	if err != nil {
+		t.Fatal(err)
+	}
+	files := map[string][]byte{indexPath: indexBytes, detailPath: detail, "keys.json": keys}
+	for path, content := range files {
+		filename := filepath.Join(root, path)
+		if err := os.MkdirAll(filepath.Dir(filename), 0o755); err != nil {
+			t.Fatal(err)
+		}
+		if err := os.WriteFile(filename, content, 0o644); err != nil {
+			t.Fatal(err)
+		}
+	}
+	git := func(arguments ...string) string {
+		t.Helper()
+		command := exec.CommandContext(t.Context(), "git", append([]string{"-C", root, "-c", "user.name=Fixture", "-c", "user.email=fixture@example.test"}, arguments...)...)
+		output, err := command.CombinedOutput()
+		if err != nil {
+			t.Fatalf("git %v: %v\n%s", arguments, err, output)
+		}
+		return strings.TrimSpace(string(output))
+	}
+	git("init", "-q")
+	git("add", "registry")
+	commit := git("commit-tree", git("write-tree"), "-m", "Published fixture")
+
+	var mu sync.Mutex
+	fresh := map[string]bool{}
+	var mirrorPurges []string
+	var mirrorAccepts bool
+	server := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		mu.Lock()
+		defer mu.Unlock()
+		switch r.Host {
+		case jsdelivr, mirror:
+			if body := files[strings.TrimPrefix(r.URL.Path, prefix)]; fresh[r.Host+r.URL.Path] && body != nil {
+				w.Write(body)
+			} else {
+				http.NotFound(w, r)
+			}
+		case "purge.jsdelivr.net":
+			if r.Method != http.MethodGet || r.URL.Path != prefix+indexPath {
+				t.Errorf("unexpected jsDelivr purge: %s %s", r.Method, r.URL.Path)
+			}
+			fresh[jsdelivr+r.URL.Path] = true
+			fmt.Fprintf(w, `{"id":"jsdelivr-1","status":"finished","paths":{%q:{"throttled":false}}}`, r.URL.Path)
+		case "cache.jsdmirror.com":
+			if r.Method != http.MethodPost || r.URL.RequestURI() != "/api/v1/purge" || r.Header.Get("X-API-Key") != apiKey || r.Header.Get("Content-Type") != "application/json" {
+				t.Error("JSDMirror purge did not use the authenticated POST API")
+			}
+			var body struct{ URL, Method string }
+			if err := json.NewDecoder(r.Body).Decode(&body); err != nil || body.Method != "invalidate" {
+				t.Errorf("unexpected JSDMirror purge body: %+v, %v", body, err)
+			}
+			mirrorPurges = append(mirrorPurges, body.URL)
+			if mirrorAccepts {
+				if body.URL == "https://"+mirror+prefix+detailPath {
+					fresh[mirror+prefix+detailPath] = true
+				}
+				io.WriteString(w, `{"success":true,"data":{"job_id":"mirror-1"}}`)
+			} else {
+				io.WriteString(w, `{"success":false,"message":"No matching zone configuration for domain"}`)
+			}
+		default:
+			t.Errorf("unexpected host %q", r.Host)
+			http.NotFound(w, r)
+		}
+	}))
+	defer server.Close()
+	address, err := url.Parse(server.URL)
+	if err != nil {
+		t.Fatal(err)
+	}
+	transport := http.DefaultTransport
+	t.Cleanup(func() { http.DefaultTransport = transport })
+	http.DefaultTransport = publicationTestTransport(func(request *http.Request) (*http.Response, error) {
+		local := request.Clone(request.Context())
+		local.Host = request.URL.Host
+		local.URL.Scheme, local.URL.Host = address.Scheme, address.Host
+		return server.Client().Transport.RoundTrip(local)
+	})
+
+	observe := func() registry.Publication {
+		t.Helper()
+		var output bytes.Buffer
+		if err := run(t.Context(), []string{"observe-publication", "-checkout", root, "-market-sha", commit, "-public-keys", filepath.Join(root, "keys.json")}, &output); err != nil {
+			t.Fatal(err)
+		}
+		var publication registry.Publication
+		if err := json.Unmarshal(output.Bytes(), &publication); err != nil {
+			t.Fatal(err)
+		}
+		if strings.Contains(output.String(), apiKey) {
+			t.Fatal("CLI output leaked the purge API key")
+		}
+		return publication
+	}
+	fresh[jsdelivr+prefix+detailPath] = true
+	t.Setenv("JSDMIRROR_PURGE_API_KEY", "")
+	missing := observe()
+	mu.Lock()
+	mirrorMissingCalls := len(mirrorPurges)
+	mu.Unlock()
+	if len(missing.Pending) != 2 || !strings.HasPrefix(missing.Pending[0], "https://"+mirror+": ") || len(missing.Purges) != 2 ||
+		missing.Purges[0].CDN != "https://"+jsdelivr || missing.Purges[0].Outcome != "finished" ||
+		missing.Purges[1].CDN != "https://"+mirror || missing.Purges[1].Outcome != "missing_api_key" || mirrorMissingCalls != 0 {
+		t.Fatalf("missing mirror credentials did not report pending while jsDelivr succeeded: %+v", missing)
+	}
+	t.Setenv("JSDMIRROR_PURGE_API_KEY", apiKey)
+	rejected := observe()
+	if len(rejected.Pending) != 2 || len(rejected.Purges) != 2 || rejected.Purges[0].Outcome != "rejected" || rejected.Purges[1].Outcome != "rejected" {
+		t.Fatalf("failed mirror submissions were treated as successful: %+v", rejected)
+	}
+	mu.Lock()
+	mirrorAccepts = true
+	mirrorPurges = nil
+	mu.Unlock()
+	queued := observe()
+	want := []string{"https://" + mirror + prefix + indexPath, "https://" + mirror + prefix + detailPath}
+	mu.Lock()
+	queuedURLs := slices.Clone(mirrorPurges)
+	mu.Unlock()
+	if len(queued.Pending) != 1 || !strings.Contains(queued.Pending[0], "signed index not observable") || len(queued.Purges) != 2 ||
+		queued.Purges[0].Outcome != "accepted" || queued.Purges[1].ID != "mirror-1" || !slices.Equal(queuedURLs, want) {
+		t.Fatalf("accepted purge jobs should only leave the unchanged index pending: %+v, %v", queued, queuedURLs)
+	}
+	mu.Lock()
+	fresh[mirror+prefix+indexPath] = true
+	mu.Unlock()
+	confirmed := observe()
+	if len(confirmed.Pending) != 0 || len(confirmed.Purges) != 0 {
+		t.Fatalf("fresh CDNs still pending: %+v", confirmed)
+	}
+}
 
 func TestSignIndexCommand(t *testing.T) {
 	root := t.TempDir()

@@ -9,14 +9,22 @@ import (
 	"maps"
 	"net/http"
 	"slices"
+	"sync"
 	"time"
 )
 
 const (
-	defaultCDN         = "https://cdn.jsdelivr.net"
-	defaultPurgeOrigin = "https://purge.jsdelivr.net"
-	marketCDNPath      = "/gh/certimate-go/plugins@latest/"
+	defaultCDN             = "https://cdn.jsdelivr.net"
+	defaultPurgeOrigin     = "https://purge.jsdelivr.net"
+	jsdMirrorCDN           = "https://cdn.jsdmirror.com"
+	jsdMirrorPurgeEndpoint = "https://cache.jsdmirror.com/api/v1/purge"
+	marketCDNPath          = "/gh/certimate-go/plugins@latest/"
 )
+
+type publicationCDN struct {
+	origin string
+	purge  func(context.Context, *http.Client, []string) []CDNPurge
+}
 
 func ObserveDefaultCDN(ctx context.Context, version Version) (ReadyRelease, error) {
 	return observeRelease(ctx, cdnHTTPClient(), defaultCDN, version)
@@ -32,63 +40,106 @@ func cdnHTTPClient() *http.Client {
 }
 
 func ObservePublishedIndex(ctx context.Context, checkout, commit string, keys map[string]ed25519.PublicKey, now time.Time) (Publication, error) {
-	publication, _, err := measurePublishedIndex(ctx, checkout, commit, keys, now, cdnHTTPClient(), defaultCDN)
-	return publication, err
+	return measurePublishedIndex(ctx, checkout, commit, keys, now, cdnHTTPClient(), defaultCDN)
 }
 
-func ConfirmPublishedIndex(ctx context.Context, checkout, commit string, keys map[string]ed25519.PublicKey, now time.Time) (Publication, error) {
-	return confirmPublishedIndex(ctx, checkout, commit, keys, now, cdnHTTPClient(), defaultCDN, defaultPurgeOrigin)
+func ConfirmPublishedIndex(ctx context.Context, checkout, commit string, keys map[string]ed25519.PublicKey, now time.Time, apiKey string) (Publication, error) {
+	return confirmPublishedIndex(ctx, checkout, commit, keys, now, cdnHTTPClient(),
+		publicationCDN{defaultCDN, func(ctx context.Context, client *http.Client, paths []string) []CDNPurge {
+			return purgeMarketPaths(ctx, client, defaultPurgeOrigin, paths)
+		}},
+		publicationCDN{jsdMirrorCDN, func(ctx context.Context, client *http.Client, paths []string) []CDNPurge {
+			return purgeJSDMirrorPaths(ctx, client, apiKey, paths)
+		}},
+	)
 }
 
-func confirmPublishedIndex(ctx context.Context, checkout, commit string, keys map[string]ed25519.PublicKey, now time.Time, client *http.Client, origin, purgeOrigin string) (Publication, error) {
-	measured, stale, err := measurePublishedIndex(ctx, checkout, commit, keys, now, client, origin)
-	if err != nil || len(stale) == 0 {
-		return measured, err
-	}
-	measured.Purges = purgeMarketPaths(ctx, client, purgeOrigin, stale)
-	if !slices.ContainsFunc(measured.Purges, func(purge CDNPurge) bool { return purge.Outcome == "finished" }) {
-		return measured, nil
-	}
-	again, _, err := measurePublishedIndex(ctx, checkout, commit, keys, now, client, origin)
+func confirmPublishedIndex(ctx context.Context, checkout, commit string, keys map[string]ed25519.PublicKey, now time.Time, client *http.Client, cdns ...publicationCDN) (Publication, error) {
+	publication, files, err := readPublishedMarket(ctx, checkout, commit, keys, now)
 	if err != nil {
 		return Publication{}, err
 	}
-	again.Purges = measured.Purges
-	return again, nil
+	confirmations := make([]struct {
+		pending []string
+		purges  []CDNPurge
+	}, len(cdns))
+	var checks sync.WaitGroup
+	for i, cdn := range cdns {
+		checks.Go(func() {
+			pending, stale := measureMarketFiles(ctx, client, cdn.origin, files)
+			var purges []CDNPurge
+			if len(stale) > 0 {
+				purges = cdn.purge(ctx, client, stale)
+				if slices.ContainsFunc(purges, func(purge CDNPurge) bool { return purge.Outcome == "finished" || purge.Outcome == "accepted" }) {
+					pending, _ = measureMarketFiles(ctx, client, cdn.origin, files)
+				}
+			}
+			confirmations[i].pending, confirmations[i].purges = pending, purges
+		})
+	}
+	checks.Wait()
+	for i, confirmation := range confirmations {
+		origin := cdns[i].origin
+		for _, pending := range confirmation.pending {
+			publication.Pending = append(publication.Pending, origin+": "+pending)
+		}
+		for _, purge := range confirmation.purges {
+			purge.CDN = origin
+			publication.Purges = append(publication.Purges, purge)
+		}
+	}
+	return publication, nil
 }
 
-func measurePublishedIndex(ctx context.Context, checkout, commit string, keys map[string]ed25519.PublicKey, now time.Time, client *http.Client, origin string) (Publication, []string, error) {
+func measurePublishedIndex(ctx context.Context, checkout, commit string, keys map[string]ed25519.PublicKey, now time.Time, client *http.Client, origin string) (Publication, error) {
+	publication, files, err := readPublishedMarket(ctx, checkout, commit, keys, now)
+	if err != nil {
+		return Publication{}, err
+	}
+	publication.Pending, _ = measureMarketFiles(ctx, client, origin, files)
+	return publication, nil
+}
+
+func readPublishedMarket(ctx context.Context, checkout, commit string, keys map[string]ed25519.PublicKey, now time.Time) (Publication, []mirrorFile, error) {
 	git := releaseGit{ctx, checkout}
 	index, payload, keyID, err := readPublishedIndex(git, commit, keys, now)
 	if err != nil {
 		return Publication{}, nil, err
 	}
-	result := Publication{Commit: commit, SourceCommit: payload.SourceCommit, KeyID: keyID, Epoch: payload.Epoch, Generation: payload.Generation, ExpiresAt: payload.ExpiresAt}
-	base := origin + marketCDNPath
-	var stale []string
-	if err := checkDownload(ctx, client, base+marketIndexPath, int64(len(index)), fmt.Sprintf("%x", sha256.Sum256(index))); err != nil {
-		result.Pending = append(result.Pending, fmt.Sprintf("signed index not observable: %v", err))
-		stale = append(stale, marketIndexPath)
-	}
+	publication := Publication{Commit: commit, SourceCommit: payload.SourceCommit, KeyID: keyID, Epoch: payload.Epoch, Generation: payload.Generation, ExpiresAt: payload.ExpiresAt}
 	assets, err := signedAssetDigests(payload)
 	if err != nil {
 		return Publication{}, nil, err
 	}
+	files := make([]mirrorFile, 0, len(assets)+1)
+	files = append(files, checksumFile(marketIndexPath, index))
 	for _, path := range slices.Sorted(maps.Keys(assets)) {
-		digest := assets[path]
 		body, err := git.blob(commit, path, maxRecordBytes)
 		if err != nil {
 			return Publication{}, nil, err
 		}
-		if fmt.Sprintf("%x", sha256.Sum256(body)) != digest {
+		file := checksumFile(path, body)
+		if file.sha != assets[path] {
 			return Publication{}, nil, fmt.Errorf("market tree has incorrect signed asset %s", path)
 		}
-		if err := checkDownload(ctx, client, base+path, int64(len(body)), digest); err != nil {
-			result.Pending = append(result.Pending, fmt.Sprintf("%s: %v", path, err))
-			stale = append(stale, path)
+		files = append(files, file)
+	}
+	return publication, files, nil
+}
+
+func measureMarketFiles(ctx context.Context, client *http.Client, origin string, files []mirrorFile) (pending, stale []string) {
+	base := origin + marketCDNPath
+	for _, file := range files {
+		if err := checkDownload(ctx, client, base+file.path, file.size, file.sha); err != nil {
+			label := file.path
+			if file.path == marketIndexPath {
+				label = "signed index not observable"
+			}
+			pending = append(pending, fmt.Sprintf("%s: %v", label, err))
+			stale = append(stale, file.path)
 		}
 	}
-	return result, stale, nil
+	return pending, stale
 }
 
 func signedAssetDigests(payload IndexPayload) (map[string]string, error) {

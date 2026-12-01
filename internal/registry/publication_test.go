@@ -201,7 +201,7 @@ func TestPublicationAdvancesWhileAnUnrelatedReleaseIsPending(t *testing.T) {
 	}
 	verifyCDN := func(want string) {
 		t.Helper()
-		result, _, err := measurePublishedIndex(t.Context(), dir, renewed.Commit, keys, options.Now, server.Client(), server.URL)
+		result, err := measurePublishedIndex(t.Context(), dir, renewed.Commit, keys, options.Now, server.Client(), server.URL)
 		if err != nil || result.KeyID != options.KeyID || result.Generation != renewed.Generation {
 			t.Fatalf("invalid publication observation: %+v, %v", result, err)
 		}
@@ -292,12 +292,15 @@ func TestPublicationAdvancesWhileAnUnrelatedReleaseIsPending(t *testing.T) {
 		}))
 		defer purgeServer.Close()
 		client := trustCDNServers(t, server, purgeServer)
-		fresh, err := confirmPublishedIndex(t.Context(), dir, renewed.Commit, keys, options.Now, client, server.URL, purgeServer.URL)
+		cdn := publicationCDN{server.URL, func(ctx context.Context, client *http.Client, paths []string) []CDNPurge {
+			return purgeMarketPaths(ctx, client, purgeServer.URL, paths)
+		}}
+		fresh, err := confirmPublishedIndex(t.Context(), dir, renewed.Commit, keys, options.Now, client, cdn)
 		if err != nil || len(fresh.Pending) != 0 || len(fresh.Purges) != 0 {
 			t.Fatalf("fresh latest index sent a purge: %+v, %v", fresh, err)
 		}
 		setCDN(marketIndexPath, firstEnvelope)
-		purged, err := confirmPublishedIndex(t.Context(), dir, renewed.Commit, keys, options.Now, client, server.URL, purgeServer.URL)
+		purged, err := confirmPublishedIndex(t.Context(), dir, renewed.Commit, keys, options.Now, client, cdn)
 		if err != nil || len(purged.Pending) != 0 || len(purged.Purges) != 1 || purged.Purges[0].Path != marketIndexPath || purged.Purges[0].Outcome != "finished" {
 			t.Fatalf("stale latest index after purge: %+v, hits %v, %v", purged, hits, err)
 		}
@@ -307,7 +310,7 @@ func TestPublicationAdvancesWhileAnUnrelatedReleaseIsPending(t *testing.T) {
 		setCDN(marketIndexPath, firstEnvelope)
 		hits = nil
 		throttled = true
-		held, err := confirmPublishedIndex(t.Context(), dir, renewed.Commit, keys, options.Now, client, server.URL, purgeServer.URL)
+		held, err := confirmPublishedIndex(t.Context(), dir, renewed.Commit, keys, options.Now, client, cdn)
 		if err != nil || len(held.Pending) == 0 || len(held.Purges) != 1 || held.Purges[0].Outcome != "throttled" {
 			t.Fatalf("throttled purge cleared the index: %+v, %v", held, err)
 		}

@@ -1,6 +1,7 @@
 package registry
 
 import (
+	"bytes"
 	"context"
 	"encoding/json"
 	"errors"
@@ -10,6 +11,7 @@ import (
 )
 
 type CDNPurge struct {
+	CDN        string `json:"cdn"`
 	Path       string `json:"path"`
 	Outcome    string `json:"outcome"`
 	ID         string `json:"id,omitempty"`
@@ -74,4 +76,61 @@ func classifyPurge(body []byte, requestPath string) (string, string) {
 		return "throttled", decoded.ID
 	}
 	return "finished", decoded.ID
+}
+
+func purgeJSDMirrorPaths(ctx context.Context, client *http.Client, apiKey string, paths []string) []CDNPurge {
+	if apiKey == "" {
+		return []CDNPurge{{Path: paths[0], Outcome: "missing_api_key"}}
+	}
+	attempts := make([]CDNPurge, 0, len(paths))
+	for _, path := range paths {
+		attempt := requestJSDMirrorPurge(ctx, client, apiKey, path)
+		attempts = append(attempts, attempt)
+		if attempt.Outcome == "throttled" || attempt.HTTPStatus == http.StatusUnauthorized || attempt.HTTPStatus == http.StatusForbidden {
+			break
+		}
+	}
+	return attempts
+}
+
+func requestJSDMirrorPurge(ctx context.Context, client *http.Client, apiKey, path string) CDNPurge {
+	attempt := CDNPurge{Path: path, Outcome: "rejected"}
+	payload := struct {
+		URL    string `json:"url"`
+		Method string `json:"method"`
+	}{URL: jsdMirrorCDN + marketCDNPath + path, Method: "invalidate"}
+	body, err := json.Marshal(payload)
+	if err != nil {
+		return attempt
+	}
+	request, err := http.NewRequestWithContext(ctx, http.MethodPost, jsdMirrorPurgeEndpoint, bytes.NewReader(body))
+	if err != nil {
+		return attempt
+	}
+	request.Header.Set("X-API-Key", apiKey)
+	request.Header.Set("Content-Type", "application/json")
+	response, err := client.Do(request)
+	if err != nil {
+		return attempt
+	}
+	defer response.Body.Close()
+	attempt.HTTPStatus = response.StatusCode
+	if response.StatusCode == http.StatusTooManyRequests {
+		attempt.Outcome = "throttled"
+		return attempt
+	}
+	if response.StatusCode < 200 || response.StatusCode >= 300 {
+		return attempt
+	}
+	var result struct {
+		Success bool `json:"success"`
+		Data    struct {
+			JobID string `json:"job_id"`
+		} `json:"data"`
+	}
+	body, err = io.ReadAll(io.LimitReader(response.Body, 1<<20))
+	if err == nil && json.Unmarshal(body, &result) == nil && result.Success && result.Data.JobID != "" {
+		attempt.Outcome, attempt.ID = "accepted", result.Data.JobID
+	}
+	return attempt
 }

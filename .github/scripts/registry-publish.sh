@@ -38,11 +38,14 @@ case "${1:-}" in
         observed=$("$tools" observe-publication -market-sha "$MARKET_COMMIT" -public-keys "$keys")
         jq -c '{commit,source_commit,epoch,generation,expires_at,pending,purges}' <<<"$observed"
         if jq -e '(.pending // []) | length == 0' <<<"$observed" >/dev/null; then
-            printf '### Plugin market published\n\nVerified %s on the default CDN.\n' "$MARKET_COMMIT" >>"$GITHUB_STEP_SUMMARY"
+            printf '### Plugin market published\n\nVerified %s on jsDelivr and JSDMirror.\n' "$MARKET_COMMIT" >>"$GITHUB_STEP_SUMMARY"
         else
-            printf '### Plugin market propagating\n\nSnapshot %s is pending on the default CDN.\n' "$MARKET_COMMIT" >>"$GITHUB_STEP_SUMMARY"
+            printf '### Plugin market propagating\n\nSnapshot %s has pending CDN checks.\n' "$MARKET_COMMIT" >>"$GITHUB_STEP_SUMMARY"
         fi
-        jq -r '.purges[]? | "\(.path) \(.outcome)"' <<<"$observed" >>"$GITHUB_STEP_SUMMARY"
+        jq -r '.purges[]? | "- \(.cdn) \(.path) \(.outcome)"' <<<"$observed" >>"$GITHUB_STEP_SUMMARY"
+        if jq -e 'any(.purges[]?; .outcome == "missing_api_key")' <<<"$observed" >/dev/null; then
+            printf '::warning::Set the JSDMIRROR_PURGE_API_KEY secret in the registry-publish environment to purge JSDMirror.\n'
+        fi
         ;;
     *)
         printf 'Usage: registry-publish.sh stage|push|observe\n' >&2

@@ -52,19 +52,24 @@ PR into `main`. Keep existing version records and their formal tags immutable.
 commit containing `registry/index.json` and its content-addressed files
 directly to `main`. The same push creates tag `v<epoch>.<generation>.0` at
 that commit. jsDelivr `@latest` follows the highest semver tag in this
-repository, so this tag has to stay the highest one. The job then asks
-`purge.jsdelivr.net` to refresh `@latest` for the index, details, and icons
-whose CDN body does not match the commit. A finished purge does not replace
-that byte check. If `main` advances during generation, Git rejects the push
-and the next run generates from the new tip. Scheduled runs retry CDN
-propagation and renew the index before it expires.
+repository, so this tag has to stay the highest one. The job checks the
+`@latest` index, details, and icons on jsDelivr and JSDMirror against the
+commit. For each stale CDN, it requests a purge of the affected files.
+The job reports a CDN as pending until its files match the commit, even
+after the purge API accepts the request. If `main` advances during
+generation, Git rejects the push and the next run generates from the new
+tip. Scheduled runs retry CDN propagation and renew the index before it
+expires.
 
 Restrict the `registry-publish` environment to protected `main`. In that
 environment, set `REGISTRY_INDEX_PUBLIC_KEYS_JSON`, `REGISTRY_INDEX_KEY_ID`,
 `REGISTRY_INDEX_EPOCH`, `REGISTRY_INDEX_LIFETIME`, and
 `REGISTRY_INDEX_RENEW_BEFORE`. Store the base64 Ed25519 seed in
-`REGISTRY_INDEX_SEED`. When rotating keys, keep the previous public key during
-the transition and ship the new key to Core before using it.
+`REGISTRY_INDEX_SEED`. Store the JSDMirror purge API key in
+`JSDMIRROR_PURGE_API_KEY` in the same environment. If the secret is missing
+and JSDMirror has stale files, the workflow warns and reports JSDMirror as
+pending. When rotating signing keys, keep the previous public key during the
+transition and ship the new key to Core before using it.
 
 [Signed index](https://cdn.jsdelivr.net/gh/certimate-go/plugins@latest/registry/index.json)
 

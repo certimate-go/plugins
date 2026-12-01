@@ -46,7 +46,7 @@ func publishMarket(ctx context.Context, arguments []string, output io.Writer) er
 	options.Now = time.Now()
 	var publication registry.Publication
 	if arguments[0] == "observe-publication" {
-		publication, err = registry.ConfirmPublishedIndex(ctx, options.Checkout, options.MarketCommit, options.PublicKeys, options.Now)
+		publication, err = registry.ConfirmPublishedIndex(ctx, options.Checkout, options.MarketCommit, options.PublicKeys, options.Now, os.Getenv("JSDMIRROR_PURGE_API_KEY"))
 	} else {
 		if *epoch > math.MaxUint32 || *keyPath == "" {
 			return fmt.Errorf("-key-file is required and epoch must fit uint32")
