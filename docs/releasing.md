@@ -32,11 +32,11 @@ signature policy.
 
 ## Distributing from your own market
 
-Follow the [independent development guide](../skills/certimate-plugin-dev/references/third-party-development.md#add-github-actions-and-release-the-plugin) to install CI and release workflows in your repository. Push to `main` to publish the first version or a version bump. **Release plugin** creates the release in the current GitHub repository, uploads the platform ZIPs, and then updates the catalog. Use the manual workflow entry to retry from `main`. If your catalog lives elsewhere, point its details to the repository that actually hosts the release assets.
+Follow the [independent development guide](../skills/certimate-plugin-dev/references/third-party-development.md#add-github-actions-and-release-the-plugin) to install CI and release workflows in your repository. Push to `main` to publish the first version or a version bump. **Release plugin** commits the platform ZIPs under `build/` in the tagged Git tree and publishes the catalog with the release commit. Use the manual workflow entry to retry from `main`. If your catalog lives elsewhere, point its details to the repository and commit that contain the ZIPs.
 
 Publish the generated `index.json`, `market/details/`, and referenced icons in a public GitHub repository on `main`. Keep old detail files while cached indexes can refer to them. Copying an existing catalog carries over its original release references.
 
-On a host that supports custom markets, sign in as a superuser and open **Plugins → Manage markets**. Enter the GitHub repository URL. Adding it fetches the catalog. Select the new source on the Plugins page, then choose **Install** on the intended card. Certimate saves the new source after it fetches and validates the catalog. If the add fails, fix the reported issue and try again.
+On a host that supports `release.commit` in custom markets, sign in as a superuser and open **Plugins → Manage markets**. Enter the GitHub repository URL. Adding it fetches the catalog. Select the new source on the Plugins page, then choose **Install** on the intended card. Certimate saves the new source after it fetches and validates the catalog. If the add fails, fix the reported issue and try again.
 
 The official badge identifies distribution through the built-in market. An installed provider can be updated from its recorded source. When another source lists the same provider, that listing cannot change the existing installation. Removing a market keeps its installed plugins available and suspends updates until you add the same repository again. You can uninstall the retained plugin from its original card.
 

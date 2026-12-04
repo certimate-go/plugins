@@ -59,6 +59,10 @@ jobs:
             [[ "$directory" != _template ]] || continue
             [[ "$directory" =~ ^[a-z0-9][a-z0-9_.-]*$ ]]
             provider=$(jq -er '.provider_type | strings | select(test("^[a-z0-9][a-z0-9_.-]*$"))' "$manifest")
+            if [[ "$directory" != "$provider" ]]; then
+              echo "::error::$directory must match provider_type $provider."
+              exit 1
+            fi
             version=$(jq -er '.version | strings | select(test("^[0-9]+\\.[0-9]+\\.[0-9]+(-[A-Za-z0-9.]+)?$"))' "$manifest")
             tag="$provider/v$version"
             if jq -e --arg repo "$RELEASE_REPO" --arg tag "$tag" \
@@ -71,7 +75,7 @@ jobs:
       - name: Test plugins
         if: steps.plugins.outputs.pending != ''
         run: go test ./...
-      - name: Build and publish releases, then update main catalog
+      - name: Publish source tags and update the market catalog
         if: steps.plugins.outputs.pending != ''
         env:
           GH_TOKEN: ${{ github.token }}
@@ -80,7 +84,11 @@ jobs:
         run: |
           set -euo pipefail
           read -r -a plugins <<< "$PENDING_PLUGINS"
-          expected_head="$GITHUB_SHA"
+          staging=$(mktemp -d)
+          trap 'rm -rf -- "$staging"' EXIT
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          tag_refs=()
 
           for directory in "${plugins[@]}"; do
             manifest="$directory/manifest.json"
@@ -103,30 +111,32 @@ jobs:
             make -f .certimate-release-tools/Makefile build-all PLUGIN="$directory" OUTPUT_DIR="$output"
             go run ./.certimate-release-tools/cmd/releaseinfo/main.go \
               -plugin "$directory" -repo "$RELEASE_REPO" -dist "$output"
-            go run ./.certimate-release-tools/cmd/genindex/{main,catalog}.go -o index.json
 
-            remote_head=$(git ls-remote --exit-code origin refs/heads/main | cut -f1)
-            if [[ "$remote_head" != "$expected_head" ]]; then
-              echo "::error::main advanced. Run the workflow again from the latest main."
-              exit 1
-            fi
-            assets=("$output"/"${directory}"_*.zip)
-            git add -- "$manifest" index.json market/details
-            git -c user.name='github-actions[bot]' -c user.email='github-actions[bot]@users.noreply.github.com' \
-              commit -m "Publish plugin $tag in market catalog"
-            gh release create "$tag" "${assets[@]}" --repo "$RELEASE_REPO" \
-              --target "$GITHUB_SHA" --title "$tag" --generate-notes
-            if ! git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:main; then
-              git format-patch -1 --stdout > "$RUNNER_TEMP/market-catalog.patch"
-              echo "::error::Release created. Download the catalog patch artifact and apply it to main."
-              exit 1
-            fi
-            expected_head=$(git rev-parse HEAD)
+            index_file="$staging/index"
+            GIT_INDEX_FILE="$index_file" git read-tree "$GITHUB_SHA"
+            archives=$(jq -er '.release.assets[]' "$manifest")
+            while IFS= read -r archive; do
+              blob=$(git hash-object -w --no-filters "$output/$archive")
+              GIT_INDEX_FILE="$index_file" git update-index --add --cacheinfo "100644,$blob,build/$archive"
+            done <<< "$archives"
+            tree=$(GIT_INDEX_FILE="$index_file" git write-tree)
+            release_commit=$(git commit-tree "$tree" -p "$GITHUB_SHA" -m "Publish plugin $tag")
+            git tag "$tag" "$release_commit"
+            tag_ref="refs/tags/$tag"
+            tag_refs+=("$tag_ref:$tag_ref")
+
+            jq --arg commit "$release_commit" '.release.commit = $commit' "$manifest" > "$staging/manifest.json"
+            mv "$staging/manifest.json" "$manifest"
+            git add -- "$manifest"
           done
-      - name: Save catalog patch if main could not be updated
-        if: failure()
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
-        with:
-          name: market-catalog-patch
-          path: ${{ runner.temp }}/market-catalog.patch
-          if-no-files-found: ignore
+
+          go run ./.certimate-release-tools/cmd/genindex/{main,catalog}.go -o index.json
+          git add -- index.json market/details
+          git commit -m 'Publish plugin market catalog'
+          remote_head=$(git ls-remote --exit-code origin refs/heads/main | cut -f1)
+          if [[ "$remote_head" != "$GITHUB_SHA" ]]; then
+            echo "::error::main advanced. Run the workflow again from the latest main."
+            exit 1
+          fi
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' \
+            push --atomic origin HEAD:refs/heads/main "${tag_refs[@]}"
