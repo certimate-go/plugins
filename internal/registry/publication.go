@@ -168,6 +168,8 @@ func publishedSnapshot(version *Version, summary Summary) (Snapshot, error) {
 		if err := snapshot.add(version, buildRepository); err != nil {
 			return Snapshot{}, err
 		}
+		// A signed summary may include a backfill that leaves the immutable release record unchanged.
+		snapshot.Catalog.Plugins[0].HasAccessSchema = version.HasAccessSchema || summary.HasAccessSchema
 		if sameCatalog(expected, snapshot.Catalog) {
 			return snapshot, nil
 		}

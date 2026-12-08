@@ -1,0 +1,447 @@
+[
+  {
+    "provider_type": "1panel",
+    "version": "0.2.2",
+    "release_commit": "82a71f17cc9d9790d84d867e76e5913315ea97cc"
+  },
+  {
+    "provider_type": "35cn-dns",
+    "version": "0.1.0",
+    "release_commit": "5f84d301fb4ce0f78943afcf036c3df5cf1561cc"
+  },
+  {
+    "provider_type": "51dnscom-dns",
+    "version": "0.1.0",
+    "release_commit": "e520d0d057eba29a12f75dbc92f28ed601c52247"
+  },
+  {
+    "provider_type": "acmedns-dns",
+    "version": "0.1.0",
+    "release_commit": "c3c619c05fa608e2d6b5ec242c88f2fbecfed8b7"
+  },
+  {
+    "provider_type": "acmehttpreq-dns",
+    "version": "0.1.1",
+    "release_commit": "0c94ffd25cb25cbf5392382a10452e1016a56c4e"
+  },
+  {
+    "provider_type": "akamai-edgedns",
+    "version": "0.1.1",
+    "release_commit": "7e3e81900124073bfa8cba48688e8992a67e07ec"
+  },
+  {
+    "provider_type": "apisix",
+    "version": "0.2.2",
+    "release_commit": "a95b02d04ff08497633ade7aaf3957aaf1888f3f"
+  },
+  {
+    "provider_type": "arvancloud-dns",
+    "version": "0.1.1",
+    "release_commit": "feb8ce438eee8040f769699427ac2c279cacfdc4"
+  },
+  {
+    "provider_type": "asiaispcdn",
+    "version": "0.2.2",
+    "release_commit": "7fef1ab82b5fb4093070e27e6f9138ca38eb8c2a"
+  },
+  {
+    "provider_type": "axisnow",
+    "version": "0.2.3",
+    "release_commit": "cce948aedad9aabdd64d4de21a498e27db8d14e3"
+  },
+  {
+    "provider_type": "baishan-cdn",
+    "version": "0.2.2",
+    "release_commit": "f2d50ff1eb6b1502ba660ce0d3bb65cb3d2c11c6"
+  },
+  {
+    "provider_type": "baotapanel",
+    "version": "0.2.2",
+    "release_commit": "1f174a345ca979e20002a8b46c8c9b01c9e71250"
+  },
+  {
+    "provider_type": "baotapanelgo",
+    "version": "0.2.2",
+    "release_commit": "c58f248897f04fd5da968092fe3817a5882bb1c8"
+  },
+  {
+    "provider_type": "baotawaf",
+    "version": "0.2.2",
+    "release_commit": "5bd4896eb8a8b3744cf5b45267690aba51f192a5"
+  },
+  {
+    "provider_type": "beget-dns",
+    "version": "0.1.1",
+    "release_commit": "6da094bd2f3bb2a000c30b05e0b585ceece4aaab"
+  },
+  {
+    "provider_type": "bookmyname-dns",
+    "version": "0.1.0",
+    "release_commit": "977fd0d655e8e3c1cb5186154673c086d5b74fcb"
+  },
+  {
+    "provider_type": "cachefly",
+    "version": "0.2.2",
+    "release_commit": "0634a3bc603e245f4cc4ad9965922b3700a23919"
+  },
+  {
+    "provider_type": "cdnfly",
+    "version": "0.2.2",
+    "release_commit": "85ee04e2e1548633ec4d1d37db76789742106c58"
+  },
+  {
+    "provider_type": "cloudns-dns",
+    "version": "0.1.0",
+    "release_commit": "3b604f4e032eb3fef5c00a19f8306fac293b528a"
+  },
+  {
+    "provider_type": "conohavps-dns",
+    "version": "0.1.1",
+    "release_commit": "a0f7aabc161e5473060d2167f3c3d716ba974877"
+  },
+  {
+    "provider_type": "constellix-dns",
+    "version": "0.1.0",
+    "release_commit": "3891c1a61a42233285f0c5dba512f122267f12e0"
+  },
+  {
+    "provider_type": "desec-dns",
+    "version": "0.1.1",
+    "release_commit": "d87a6d91f0ec488960a451f262051dbdc336eedc"
+  },
+  {
+    "provider_type": "dingtalkbot",
+    "version": "0.2.3",
+    "release_commit": "41af0267b5e2a87512d2ed0fe26139a2b5a5783a"
+  },
+  {
+    "provider_type": "discordbot",
+    "version": "0.2.3",
+    "release_commit": "fd625cb9bbca606da53edbb7739ce3b52b18cb9f"
+  },
+  {
+    "provider_type": "dnsexit-dns",
+    "version": "0.1.0",
+    "release_commit": "69dfe52b52a28cd5e0aa14004e1c3cc1fc544ed7"
+  },
+  {
+    "provider_type": "dnsla-dns",
+    "version": "0.1.1",
+    "release_commit": "5ed763862a78265614356c06ee6c9350d61db94a"
+  },
+  {
+    "provider_type": "dnsmadeeasy-dns",
+    "version": "0.1.0",
+    "release_commit": "7fe27266ca83da08db46ef485745544b6dfb5968"
+  },
+  {
+    "provider_type": "dogecloud-cdn",
+    "version": "0.2.2",
+    "release_commit": "a865bc8a1125775f23384e7aeef7f4481610552d"
+  },
+  {
+    "provider_type": "dokploy",
+    "version": "0.2.2",
+    "release_commit": "1772c08ce32e48393b4e7aeac9961ef9b590831f"
+  },
+  {
+    "provider_type": "duckdns-dns",
+    "version": "0.1.0",
+    "release_commit": "7f34790b996e676237e43da954fafcdb0eca1b73"
+  },
+  {
+    "provider_type": "dynadot-dns",
+    "version": "0.1.0",
+    "release_commit": "e996d74cfd52ed0f15c3681277169af113065725"
+  },
+  {
+    "provider_type": "dynu-dns",
+    "version": "0.1.0",
+    "release_commit": "a7c39c749fb0352dd399e85c7d82d0ac03a63b3a"
+  },
+  {
+    "provider_type": "dynv6-dns",
+    "version": "0.1.0",
+    "release_commit": "748d9c4c6cad19441a428a848b84a9a7dd729933"
+  },
+  {
+    "provider_type": "flexcdn",
+    "version": "0.2.2",
+    "release_commit": "3d1c143aad5b85c743ad990325667ca6ac1a7cf1"
+  },
+  {
+    "provider_type": "flyio",
+    "version": "0.2.2",
+    "release_commit": "2dca0e7c330acc9cf8837ab67187c835b50c33b8"
+  },
+  {
+    "provider_type": "gandinet-dns",
+    "version": "0.1.0",
+    "release_commit": "50f1acc8b4d22b9e834952bb806ecc37f69ac15c"
+  },
+  {
+    "provider_type": "gname-dns",
+    "version": "0.1.0",
+    "release_commit": "a07700acad982dbcd13e7fdfcef67c7de28a846d"
+  },
+  {
+    "provider_type": "godaddy-dns",
+    "version": "0.1.0",
+    "release_commit": "124a0bda2054be1d77710d2f613efd420a29f4b8"
+  },
+  {
+    "provider_type": "goedge",
+    "version": "0.2.2",
+    "release_commit": "016481bb75d4b9dab62e14bdafc0731c3bb77eb9"
+  },
+  {
+    "provider_type": "gotify",
+    "version": "0.2.3",
+    "release_commit": "e89691ce5d04eb49d6659c0ab8a0bceae3f34673"
+  },
+  {
+    "provider_type": "hetzner-dns",
+    "version": "0.1.0",
+    "release_commit": "31c0e9ac3db4e179d61028b7977d269a3de87441"
+  },
+  {
+    "provider_type": "hostingde-dns",
+    "version": "0.1.0",
+    "release_commit": "fd4bb6b71a8b6cddb03dcee0ecc3e29685c6f441"
+  },
+  {
+    "provider_type": "hostinger-dns",
+    "version": "0.1.0",
+    "release_commit": "72b79595b930093e45fc93aef388fc78f53f8b8c"
+  },
+  {
+    "provider_type": "huaweiibmc",
+    "version": "0.2.2",
+    "release_commit": "8be76481006168c048a30168e8133b1012856679"
+  },
+  {
+    "provider_type": "infomaniak-dns",
+    "version": "0.1.0",
+    "release_commit": "5f3a07fb1baece57b90052a00637a31994f53fba"
+  },
+  {
+    "provider_type": "ionos-dns",
+    "version": "0.1.0",
+    "release_commit": "55c49492501a5bc7c3ca477d6a55b81e5ca6c483"
+  },
+  {
+    "provider_type": "k8s-secret",
+    "version": "0.2.2",
+    "release_commit": "93219f3eb79942d89e176abca9c7c2b22c5a7f65"
+  },
+  {
+    "provider_type": "kong",
+    "version": "0.2.2",
+    "release_commit": "4a2b3437d81b16a55f5745d8c66a066e58a631ee"
+  },
+  {
+    "provider_type": "ksyun-cdn",
+    "version": "0.2.2",
+    "release_commit": "4dc791e3ba796df5c0ac575ba946c1ef165716f9"
+  },
+  {
+    "provider_type": "larkbot",
+    "version": "0.2.3",
+    "release_commit": "1f38d8e071d39892cf1ebe810e581a9d8331e256"
+  },
+  {
+    "provider_type": "lecdn",
+    "version": "0.2.2",
+    "release_commit": "b5ca5d4a452d213f974692aa084ce1fe57143dd8"
+  },
+  {
+    "provider_type": "luadns-dns",
+    "version": "0.1.0",
+    "release_commit": "762db878b45833c51e75e299d763dfb430851326"
+  },
+  {
+    "provider_type": "matrix",
+    "version": "0.2.3",
+    "release_commit": "7c26661e40909f12343a4a564572ba5bf8dd785f"
+  },
+  {
+    "provider_type": "mattermost",
+    "version": "0.2.3",
+    "release_commit": "a54e09e9798587c022b6d3aaacafe3063e5e6046"
+  },
+  {
+    "provider_type": "mohua-mvh",
+    "version": "0.2.2",
+    "release_commit": "30ebc2951193c7edbb4428b4c06eb584ef026339"
+  },
+  {
+    "provider_type": "namecheap-dns",
+    "version": "0.1.0",
+    "release_commit": "a352275f2a37ca953e7b341e8b8dcb47c7494e68"
+  },
+  {
+    "provider_type": "namedotcom-dns",
+    "version": "0.1.0",
+    "release_commit": "a89d15ae2948aa8dc0048be44773b8b5ca81ead6"
+  },
+  {
+    "provider_type": "namesilo-dns",
+    "version": "0.1.0",
+    "release_commit": "4a610068963989c2887cf4f210a27003f0fe620a"
+  },
+  {
+    "provider_type": "netcup-dns",
+    "version": "0.1.0",
+    "release_commit": "c4cbbcdf53e51d326bafa0a98e7f8c92f09afc75"
+  },
+  {
+    "provider_type": "nginxproxymanager",
+    "version": "0.2.2",
+    "release_commit": "c8c9cc85c55db7c4b47f7f94b1ce47010dac9a80"
+  },
+  {
+    "provider_type": "ns1-dns",
+    "version": "0.1.0",
+    "release_commit": "efb66acdbaec8fdc9769d7edbbaf932de4f3f22c"
+  },
+  {
+    "provider_type": "ntfy",
+    "version": "0.2.3",
+    "release_commit": "8eff45ecde03a089ec28d4410f6d8546fd789395"
+  },
+  {
+    "provider_type": "ovhcloud-dns",
+    "version": "0.1.0",
+    "release_commit": "7389d8ae042913d9539173212e67e2492b04bdf2"
+  },
+  {
+    "provider_type": "porkbun-dns",
+    "version": "0.1.0",
+    "release_commit": "cb3a869ed13ea614eacdfa62c26c601838442af1"
+  },
+  {
+    "provider_type": "powerdns-dns",
+    "version": "0.2.4",
+    "release_commit": "50ab99ee16701357bed9821130c7dad195748c47"
+  },
+  {
+    "provider_type": "proxmoxbs",
+    "version": "0.2.2",
+    "release_commit": "a5790638f3fc7de101add9c325b88c3b6f4dbcfa"
+  },
+  {
+    "provider_type": "proxmoxve",
+    "version": "0.2.2",
+    "release_commit": "8669fc4e83a6db8d0d2bc2ff3364bbb5584811a0"
+  },
+  {
+    "provider_type": "qiniu-cdn",
+    "version": "0.2.2",
+    "release_commit": "c0e862c79cb868775ce1b66a99b2e8fd70f3adbe"
+  },
+  {
+    "provider_type": "ratpanel",
+    "version": "0.2.2",
+    "release_commit": "c69c08dd7a7f9facf4deb306bede4e23057a59e2"
+  },
+  {
+    "provider_type": "regru-dns",
+    "version": "0.1.0",
+    "release_commit": "1c54f031fd783bb88afbca6d3b7b0dc57b776685"
+  },
+  {
+    "provider_type": "rfc2136-dns",
+    "version": "0.2.5",
+    "release_commit": "ddef4b6ad088f30461558a6d980aff46288596b8"
+  },
+  {
+    "provider_type": "rucenter-dns",
+    "version": "0.1.0",
+    "release_commit": "5ee55cb2a44165d09009510ea282fc80a7d029a2"
+  },
+  {
+    "provider_type": "safeline",
+    "version": "0.2.2",
+    "release_commit": "afab33e480ff84d77d4b6f6e9277bd0fec5eb9d4"
+  },
+  {
+    "provider_type": "samwaf",
+    "version": "0.2.2",
+    "release_commit": "ace96bfd3b07329374181f372e04722e07a5d296"
+  },
+  {
+    "provider_type": "simplycom-dns",
+    "version": "0.1.0",
+    "release_commit": "eff8915ffdbad48213ad952eb8bf35352cb94e48"
+  },
+  {
+    "provider_type": "slackbot",
+    "version": "0.2.3",
+    "release_commit": "16a1a01f346ab46233197504c9e3b26eb26eeed8"
+  },
+  {
+    "provider_type": "spaceship-dns",
+    "version": "0.1.0",
+    "release_commit": "4fa6d278e5dbcad6a297798c4a00977fade609a9"
+  },
+  {
+    "provider_type": "synologydsm",
+    "version": "0.2.2",
+    "release_commit": "8696100399704ae4c2a6326c908355df67054853"
+  },
+  {
+    "provider_type": "technitiumdns-dns",
+    "version": "0.1.0",
+    "release_commit": "f49305b279c47792becafbbc181e4e8b63febe04"
+  },
+  {
+    "provider_type": "telegrambot",
+    "version": "0.2.3",
+    "release_commit": "4cd0bc96a5844efce36c1b8c295f3f5a12fc83ea"
+  },
+  {
+    "provider_type": "todaynic-dns",
+    "version": "0.1.0",
+    "release_commit": "1621a92833e65805385297ced359b8f00be28f35"
+  },
+  {
+    "provider_type": "unicloud-webhost",
+    "version": "0.2.2",
+    "release_commit": "924725191c49917227d63111c9301a59b269dfcb"
+  },
+  {
+    "provider_type": "upyun-cdn",
+    "version": "0.2.2",
+    "release_commit": "a3acb902b91c63df63dd05b369fa61aa23baa9c5"
+  },
+  {
+    "provider_type": "vultr-dns",
+    "version": "0.1.0",
+    "release_commit": "912312820f9227f3514d71fd4c6f25b0d18716e8"
+  },
+  {
+    "provider_type": "wangsu-cdn",
+    "version": "0.2.2",
+    "release_commit": "f650a15088e5596e8aa7634c93ec599878ebba6d"
+  },
+  {
+    "provider_type": "wecombot",
+    "version": "0.2.3",
+    "release_commit": "536c825271f5dd047e09187831490bc517880faa"
+  },
+  {
+    "provider_type": "westcn-dns",
+    "version": "0.1.0",
+    "release_commit": "8fb970be9faef32cdd8cef64d5da40b259eb717f"
+  },
+  {
+    "provider_type": "xinnet-dns",
+    "version": "0.1.0",
+    "release_commit": "94d7c320ffcc36cfdf305277605b73ee551e97c4"
+  },
+  {
+    "provider_type": "zenlayer-cdn",
+    "version": "0.2.2",
+    "release_commit": "a61589e6f9970130b1a0c09ad1368cda221f349e"
+  }
+]

@@ -38,10 +38,11 @@ var (
 
 type Version struct {
 	providerrelease.Record
-	ReleaseCommit string                 `json:"release_commit"`
-	Manifest      plugin.Manifest        `json:"manifest"`
-	Translations  map[string]Translation `json:"i18n,omitempty"`
-	Icon          []byte                 `json:"icon,omitempty"`
+	ReleaseCommit   string                 `json:"release_commit"`
+	Manifest        plugin.Manifest        `json:"manifest"`
+	HasAccessSchema bool                   `json:"has_access_schema,omitempty"`
+	Translations    map[string]Translation `json:"i18n,omitempty"`
+	Icon            []byte                 `json:"icon,omitempty"`
 }
 
 type Translation struct {
@@ -79,6 +80,7 @@ type Summary struct {
 	Category        string                 `json:"category,omitempty"`
 	DisplayNameKey  string                 `json:"display_name_key,omitempty"`
 	Description     string                 `json:"description,omitempty"`
+	HasAccessSchema bool                   `json:"has_access_schema,omitempty"`
 	ProtocolVersion uint32                 `json:"protocol_version"`
 	MinCoreVersion  string                 `json:"min_core_version,omitempty"`
 	MaxCoreVersion  string                 `json:"max_core_version,omitempty"`
@@ -112,6 +114,10 @@ func Generate(records fs.FS, ready []ReadyRelease) (Snapshot, error) {
 	if err != nil {
 		return Snapshot{}, err
 	}
+	backfill, err := loadAccessSchemaBackfill(records)
+	if err != nil {
+		return Snapshot{}, err
+	}
 	readyByID := make(map[Identity]string, len(ready))
 	for _, release := range ready {
 		if err := checkIdentity(release.Identity); err != nil {
@@ -131,6 +137,13 @@ func Generate(records fs.FS, ready []ReadyRelease) (Snapshot, error) {
 		var current *Version
 		for _, version := range versions {
 			id := Identity{ProviderType: version.ProviderType, Version: version.Version}
+			if commit, ok := backfill[id]; ok {
+				if commit != version.ReleaseCommit {
+					return Snapshot{}, fmt.Errorf("access schema backfill differs from the registered commit for %+v", id)
+				}
+				version.HasAccessSchema = true
+				delete(backfill, id)
+			}
 			readyCommit, observed := readyByID[id]
 			if observed && readyCommit != version.ReleaseCommit {
 				return Snapshot{}, fmt.Errorf("observed commit differs from the registered commit for %+v", id)
@@ -152,7 +165,37 @@ func Generate(records fs.FS, ready []ReadyRelease) (Snapshot, error) {
 	if len(readyByID) != 0 {
 		return Snapshot{}, errors.New("CDN observations include an unregistered release")
 	}
+	if len(backfill) != 0 {
+		return Snapshot{}, errors.New("access schema backfill includes an unregistered release")
+	}
 	return catalog, nil
+}
+
+func loadAccessSchemaBackfill(records fs.FS) (map[Identity]string, error) {
+	var releases []ReadyRelease
+	if err := readJSON(records, "_policy/access-schemas.json", maxPolicyBytes, &releases); err != nil {
+		if errors.Is(err, fs.ErrNotExist) {
+			return nil, nil
+		}
+		return nil, err
+	}
+	if releases == nil {
+		return nil, errors.New("access schema backfill must be an array")
+	}
+	backfill := make(map[Identity]string, len(releases))
+	for _, release := range releases {
+		if err := checkIdentity(release.Identity); err != nil {
+			return nil, err
+		}
+		if !commitPattern.MatchString(release.ReleaseCommit) {
+			return nil, fmt.Errorf("invalid access schema commit for %+v", release.Identity)
+		}
+		if _, duplicate := backfill[release.Identity]; duplicate {
+			return nil, fmt.Errorf("duplicate access schema backfill for %+v", release.Identity)
+		}
+		backfill[release.Identity] = release.ReleaseCommit
+	}
+	return backfill, nil
 }
 
 func loadRegistry(records fs.FS) (map[string][]*Version, map[Identity]bool, error) {
@@ -344,7 +387,8 @@ func (snapshot *Snapshot) add(version *Version, buildRepository string) error {
 	snapshot.Catalog.Plugins = append(snapshot.Catalog.Plugins, Summary{
 		Identity:   Identity{version.ProviderType, version.Version},
 		Capability: manifest.Capability, Category: manifest.Category, DisplayNameKey: manifest.DisplayNameKey, Description: manifest.Description,
-		ProtocolVersion: manifest.ProtocolVersion, MinCoreVersion: manifest.MinCoreVersion, MaxCoreVersion: manifest.MaxCoreVersion,
+		HasAccessSchema: version.HasAccessSchema, ProtocolVersion: manifest.ProtocolVersion,
+		MinCoreVersion: manifest.MinCoreVersion, MaxCoreVersion: manifest.MaxCoreVersion,
 		Repository: version.Repository, ReleaseCommit: version.ReleaseCommit, Platforms: platforms,
 		Translations: version.Translations, Detail: ArtifactReference{digest}, Icon: icon,
 	})

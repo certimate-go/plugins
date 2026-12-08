@@ -9,6 +9,7 @@ import (
 	"errors"
 	"fmt"
 	"io"
+	"io/fs"
 	"maps"
 	"os/exec"
 	"path"
@@ -97,6 +98,11 @@ func (git releaseGit) inspectRelease(repository, tag, releaseSHA string) (Versio
 		return Version{}, errors.New("invalid archive entry names in source manifest")
 	}
 	result := Version{Record: record, ReleaseCommit: releaseSHA, Manifest: *manifest}
+	accessSchema, err := git.blob(record.SourceCommit, "schema/access.json", maxRecordBytes)
+	if err != nil && !errors.Is(err, fs.ErrNotExist) {
+		return Version{}, err
+	}
+	result.HasAccessSchema = len(bytes.TrimSpace(accessSchema)) != 0
 	if err := result.Validate(); err != nil {
 		return Version{}, err
 	}
@@ -164,6 +170,9 @@ func (git releaseGit) blob(commit, filename string, limit int64) ([]byte, error)
 	tree, err := git.output("ls-tree", "-lz", commit, "--", ":(literal)"+filename)
 	if err != nil {
 		return nil, err
+	}
+	if len(tree) == 0 {
+		return nil, fmt.Errorf("%s: %w", filename, fs.ErrNotExist)
 	}
 	metadata, entry, _ := strings.Cut(string(tree), "\t")
 	fields := strings.Fields(metadata)

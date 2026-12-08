@@ -269,6 +269,7 @@ func TestInspectReleaseCommand(t *testing.T) {
 	write("go.mod", "module example.test/dns\n\ngo 1.25\n")
 	write("main.go", "package main\n\nfunc main() {}\n")
 	write("manifest.json", `{"provider_type":"fixture-dns","access_provider_type":"volcengine","capability":"dns","version":"1.2.3","binary":"fixture-dns.exe","display_name_key":"plugin.fixture-dns.name","protocol_version":4}`)
+	write("schema/access.json", `{"schemaVersion":"form/v1","provider":"volcengine","category":"access","schema":{"columns":[]}}`)
 	write("schema/i18n/zh.json", `{"plugin.fixture-dns.name":"样板","plugin.fixture-dns.description":"用于验证。","plugin.fixture-dns.secret.label":"密钥"}`)
 	git("add", ".")
 	source := git("commit-tree", git("write-tree"), "-m", "Source fixture")
@@ -328,7 +329,7 @@ func TestInspectReleaseCommand(t *testing.T) {
 	if err := json.Unmarshal(output.Bytes(), &version); err != nil {
 		t.Fatal(err)
 	}
-	if version.SourceCommit != source || version.ReleaseCommit != release || len(version.Artifacts) != len(record.Artifacts) ||
+	if version.SourceCommit != source || version.ReleaseCommit != release || len(version.Artifacts) != len(record.Artifacts) || !version.HasAccessSchema ||
 		version.Translations["zh"] != (registry.Translation{Name: "样板", Description: "用于验证。"}) {
 		t.Fatalf("unexpected version record: %+v", version)
 	}

@@ -118,6 +118,7 @@ func TestRegistryCatalogSelectsPromotedStableVersions(t *testing.T) {
 		t.Fatal(err)
 	}
 	current.Icon = encoded.Bytes()
+	current.HasAccessSchema = true
 
 	oldObservation := putVersion(t, records, old)
 	newObservation := putVersion(t, records, current)
@@ -132,7 +133,7 @@ func TestRegistryCatalogSelectsPromotedStableVersions(t *testing.T) {
 		t.Fatalf("expected only alpha %s, got %+v", current.Version, catalog.Plugins)
 	}
 	summary := catalog.Plugins[0]
-	if len(summary.Platforms) != 8 || !slices.IsSorted(summary.Platforms) || summary.Translations["zh"].Name != "火山引擎" {
+	if len(summary.Platforms) != 8 || !slices.IsSorted(summary.Platforms) || summary.Translations["zh"].Name != "火山引擎" || !summary.HasAccessSchema {
 		t.Fatalf("unexpected summary: %+v", summary)
 	}
 	if summary.Icon == nil || summary.Icon.Format != "png" {

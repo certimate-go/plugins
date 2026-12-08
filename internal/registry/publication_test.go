@@ -163,6 +163,9 @@ func TestPublicationAdvancesWhileAnUnrelatedReleaseIsPending(t *testing.T) {
 	options.Now = now.Add(time.Hour)
 	write("beta/v1.2.0.json", pendingBeta)
 	withdrawAlpha, withdrawBeta := Identity{"alpha", "1.0.0"}, Identity{"beta", "1.1.0"}
+	write("_policy/access-schemas.json", []ReadyRelease{
+		{Identity{"beta", "1.0.0"}, beta.ReleaseCommit},
+	})
 	write("_policy/withdrawals.json", []Withdrawal{
 		{withdrawAlpha, "withdraw broken deployment"},
 		{withdrawBeta, "use the previous release"},
@@ -175,6 +178,17 @@ func TestPublicationAdvancesWhileAnUnrelatedReleaseIsPending(t *testing.T) {
 	_, secondPayload := index(second.Commit)
 	if len(secondPayload.Plugins) != 1 || secondPayload.Plugins[0].Version != "1.0.0" || secondPayload.Plugins[0].ProviderType != "beta" {
 		t.Fatalf("withdrawal or pending version was handled incorrectly: %+v", secondPayload.Plugins)
+	}
+	fallback := secondPayload.Plugins[0]
+	if !fallback.HasAccessSchema {
+		t.Fatal("the signed index did not mark the previously released access schema")
+	}
+	original := Snapshot{Files: make(map[string][]byte)}
+	if err := original.add(&beta, ""); err != nil {
+		t.Fatal(err)
+	}
+	if original.Catalog.Plugins[0].Detail != fallback.Detail {
+		t.Fatal("backfilling access schema metadata changed the immutable detail")
 	}
 	if git("rev-list", "-n1", "--parents", second.Commit) != second.Commit+" "+first.Commit {
 		t.Fatal("market commit is not an atomic fast-forward from the previous snapshot")
