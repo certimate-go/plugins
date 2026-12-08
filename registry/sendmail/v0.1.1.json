@@ -1,0 +1,100 @@
+{
+  "provider_type": "sendmail",
+  "repository": "certimate-go/plugin-provider-sendmail-notifier",
+  "version": "0.1.1",
+  "tag": "v0.1.1",
+  "source_commit": "0fe699bf10518ea8d1c5c22edcb1386f7b23123a",
+  "build_run_id": "48041459854",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 5613264,
+      "sha256": "850748f121e87af719c2f25c1d8c49e8096735ea080d1e446062fd9edaa1b891"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5271964,
+      "sha256": "6a4f3fefaf5a3a492e8dce0b6bc017e7949f868862dffd00ce6439e0b31caad6"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 5608498,
+      "sha256": "2d8e02ba45e42eede229e0b50426acf6dfacb0df6a52fd5ed6fba98c1788b04f"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5292888,
+      "sha256": "57d326ec97bdacc4f0cae4f2f5f9349659ab8371520e84f983759318f1500eac"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5063710,
+      "sha256": "6380b70ca204f628eec37473b1d24cb5753504e22047ee81da04c17779cb87ef"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5421779,
+      "sha256": "2cd3a3764b6e1ba0e07a8277caa9babe2e73f08a8c2b3b3cbbe9e505bc86eff4"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 5738295,
+      "sha256": "c5a22049a2abc8f6cc984a8d9ccbcd11d2df7e2512a00caf60653fd4c3a7345e"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5146002,
+      "sha256": "39de1bff5e1e9a0a3b73a7ee889d4f2163cb00fde4c38beb1ede35064954903c"
+    }
+  ],
+  "release_commit": "29fefeae0001f0656a2b223ae6c87fda96448296",
+  "manifest": {
+    "version": "0.1.1",
+    "provider_type": "sendmail",
+    "access_provider_type": "sendmail",
+    "capability": "notify",
+    "display_name_key": "plugin.sendmail.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "sendmail.exe",
+    "icon": "icon.svg",
+    "sha256": "",
+    "usages": [
+      "notification"
+    ],
+    "priority": 0,
+    "description": "Send email using the server’s sendmail-compatible command."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Local Mail",
+      "description": "Send email using the server’s sendmail-compatible command."
+    },
+    "zh": {
+      "name": "本地邮件",
+      "description": "使用服务器上的 sendmail 兼容命令发送邮件。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAwKADAAQAAAABAAAAwAAAAABNOznKAAAUmElEQVR4Ae2dC3QdxXnHZ/ZeSZYsG2yRAHECTgoYCDR2gYLbkAMkOQ2c8jgBAcaWfOWHdAXIkiC8YidgY4MBG0k2th5+SJYcAxE5TWlpWqDBzWkLpTgmNqU8k9KkvILBYMuyXjv9j3QXZGPZd/bu3LuS/vccnV3dnfnmm9983+7MN7NzheCHBEiABEiABEiABEiABEiABEiABEiABEiABEiABEiABEiABEiABEiABEiABEiABEiABEiABEiABEiABEiABEiABEiABEiABEiABEiABEiABEiABEiABEiABEiABEiABEiABEiABEiABEggLARkJhQpise/GFU5Fyoppwspp0CJk5RQE4SS46QU2ZnQiWWmh4BSoltItUcK+ZES4g3hqlekUM/1yq5n2hoa3k+PFp+VkjYHKJw7d2J+Vv51SjhFMPI//0wFnpHAAAE4x/NSuG17e/Zuad+w4cN0cLHuALNKq47PctQtQsgy3O3z0lEpljHMCSi1TwjV2OPKBzY31b5jszbWHOCs0tKsMyO5VUI4d6KQsTYrQdkjkwC6SB1CuIt39nXWbmtq6rFRSysOECtbcLKUkUeFFNNsKE2Zo4yAEtuV6rumpXHV60HX3AlaYKy06goY/zYaf9BkR7E83Ei1TWnbCppCJEiBs8urSzHA3SSlHBOkXMoiAdxQc/BX+I1zpr/7mxee2xYUkcAcQBs/HieNMP7AnypBVZZyhjcBbVvos18KJ3gnKCcIxAEGuj39d34a//C2seGhvVKXTP2z83a8uO25V1JVOOVBcGLAq/v841JVhvlJIGkCSuzBwPisVAfGKd2xdagzEe2h8SfdckwYCAHccLXtaRtMRV5KDtAf52eoMxX+zJsKAdjewFyTfyG+u0B6hjcaka9DgO9JLqz/+UQo8ZhU6sk+t3d75271dnv72r3+q8OcYSdQWHh9fs54cZwTzZ6KEe13sDrgatjQBL9668my3j51st8Z46jfghPLG/wZv57qVmJph9q3tr2p6WO/OjDf8COQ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"
+}
