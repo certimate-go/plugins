@@ -1,0 +1,100 @@
+{
+  "provider_type": "customscript",
+  "repository": "certimate-go/plugin-provider-customscript-notifier",
+  "version": "0.1.1",
+  "tag": "v0.1.1",
+  "source_commit": "2b5ba625bc3d0ff14bbac5af447814a96dd29109",
+  "build_run_id": "48041442848",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 5597445,
+      "sha256": "a1ba1b5d6bbeccccfca8681c4af5dd9ffdd7117bbe555831c30055f5c520bb0c"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5260083,
+      "sha256": "8ff774d18fb027f7cc745bf646f9e8ec9c8438026844e08b7b9871da95a43c5e"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 5567112,
+      "sha256": "d2870a470cf5b7051bed39f5187e773ccebe4c800414a51b6fc5fb16df1e8b6e"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5282250,
+      "sha256": "73410cc1d2bb9e15bb1f1b78f8103a7464116c8aad7b71bfdabc4c55517b033d"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5043712,
+      "sha256": "119c8bba8c3c04df28bd87d6758d3a777650df4aee898a7329097ce33f5bb9f1"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5382376,
+      "sha256": "ef40edb260f416bb593bf7c1172c6d01a79756c9dd9bc6304a73aed884341ce3"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 5718793,
+      "sha256": "c5665ba8b6898c10593281ae2bfc5c8e291bbc0e8bd5ed81702c0cf7816c000c"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5129287,
+      "sha256": "6ee5043deb1c86c402966ff4b4a0f6f05cc843ed7d74a3bfb0ed73debc8be554"
+    }
+  ],
+  "release_commit": "111f3de6fa0d8b2ee9e5b061e37a429bd303349f",
+  "manifest": {
+    "version": "0.1.1",
+    "provider_type": "customscript",
+    "access_provider_type": "customscript",
+    "capability": "notify",
+    "display_name_key": "plugin.customscript.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "customscript.exe",
+    "icon": "icon.svg",
+    "sha256": "",
+    "usages": [
+      "notification"
+    ],
+    "priority": 0,
+    "description": "Pass notifications to the executable configured by the server administrator."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Custom Script",
+      "description": "Pass notifications to the executable configured by the server administrator."
+    },
+    "zh": {
+      "name": "自定义脚本",
+      "description": "将通知传给服务器管理员配置的可执行文件。"
+    }
+  },
+  "icon": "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"
+}
