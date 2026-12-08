@@ -1,0 +1,100 @@
+{
+  "provider_type": "fritzbox",
+  "repository": "certimate-go/plugin-provider-fritzbox-deployer",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "f274f32391bd5e9059d83e17b962b6053cf38188",
+  "build_run_id": "48039630997",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 5878530,
+      "sha256": "7f695147e0c28e58d840a09fdec86e249bf412b5bdde259b392ffddd9b2eb7b0"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5528774,
+      "sha256": "be616e65c79a77ba2e6a5a46e713abbc8fdea85edee2153c77cbbde5b2cac8a6"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 5853249,
+      "sha256": "5b924ffc90ce3545f478e969fcaebcbbdf72e2a04890313bd9959a4ec24558cf"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5537791,
+      "sha256": "860bd73d3bd7f24a73304f541212b936368e102317b5b9593202fdee3f405714"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5312121,
+      "sha256": "fa2b109a2fb7a4572439f11fc1fcc25e71b9521ebb447cb12842919d16c14782"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5656322,
+      "sha256": "837d36e81428625e97422cc5b665252f99918a367460f2d762b23833db156d11"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 5995944,
+      "sha256": "cd12c5e2c71c8ca2a2db0dd5da206c9095d8f92fcc0103b0ce9ba82f1557d3b2"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5395743,
+      "sha256": "cd45b517d8d88c6fe358c12ced7e4fd06bc8190506abacaf45dc3e884cf8e02a"
+    }
+  ],
+  "release_commit": "8ec469c0a606b65a09c85e7bdb5e06e5f16f03cd",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "fritzbox",
+    "access_provider_type": "fritzbox",
+    "capability": "deploy",
+    "display_name_key": "plugin.fritzbox.displayName",
+    "category": "other",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "fritzbox.exe",
+    "icon": "fritzbox.svg",
+    "sha256": "",
+    "usages": [
+      "hosting"
+    ],
+    "priority": 100,
+    "description": "Import the HTTPS certificate for the FRITZ!Box web interface."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "FRITZ!Box",
+      "description": "Import the HTTPS certificate for the FRITZ!Box web interface."
+    },
+    "zh": {
+      "name": "FRITZ!Box",
+      "description": "导入 FRITZ!Box 管理界面的 HTTPS 证书。"
+    }
+  },
+  "icon": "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"
+}
