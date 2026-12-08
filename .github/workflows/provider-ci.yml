@@ -38,6 +38,17 @@ jobs:
         with:
           go-version-file: provider/go.mod
           cache-dependency-path: provider/go.sum
+      - name: Reject local Certimate core replacements
+        working-directory: provider
+        run: |
+          go mod edit -json | jq -e '
+            all(.Replace[]?;
+              .Old.Path != "github.com/certimate-go/certimate"
+              or (.New.Version // "") != "")
+          ' >/dev/null || {
+            echo "::error file=go.mod::Use a temporary go.work for a local Certimate core override."
+            exit 1
+          }
       - name: Test provider
         working-directory: provider
         run: go test -mod=readonly ./...

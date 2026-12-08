@@ -4,10 +4,10 @@ A provider plugin is a standalone Go binary that Certimate's core loads at runti
 
 ## Run a standalone plugin locally
 
-From the `plugins` checkout, build a neighboring provider repository into a local plugin directory. Initialize its submodules first if it uses any.
+From the `plugins` checkout, build a provider repository from the workspace's `plugin-implements/` directory. Initialize the provider's submodules first if it uses any.
 
 ```sh
-make dev PROVIDER_DIR=../plugin-provider-volcengine-dns-acmedns01challenger
+make dev PROVIDER_DIR=../plugin-implements/plugin-provider-volcengine-dns-acmedns01challenger
 ```
 
 The command prints the absolute `CERTIMATE_PLUGIN_DIR` to use when starting Core with a test data directory. Rerun the same command after editing the provider. To use another development plugin directory, set `PLUGIN_ROOT`. Run `go test ./...` in the provider repository when you need its tests. Provider CI checks the source PR.

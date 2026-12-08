@@ -73,10 +73,10 @@ A plugin may declare a **new** access type (add `schema/access.json`) or reuse a
 Initialize the provider's Git submodules and build it into a local Core plugin directory.
 
 ```sh
-make dev PROVIDER_DIR=../plugin-provider-volcengine-dns-acmedns01challenger
+make dev PROVIDER_DIR=../plugin-implements/plugin-provider-volcengine-dns-acmedns01challenger
 ```
 
-Run `go test ./...` in the provider repository. For `make test` in this registry, initialize the sibling workspace provider submodules or point `CERTIMATE_PLUGIN_WORKSPACE` at those checkouts. [Integration tests](integration/README.md)
+Run `go test ./...` in the provider repository. For `make test` in this registry, initialize the provider submodules under `plugin-implements/` or point `CERTIMATE_PLUGIN_WORKSPACE` at a workspace containing the checkouts. [Integration tests](integration/README.md)
 
 ## Releasing
 

@@ -38,10 +38,11 @@ var (
 
 type Version struct {
 	providerrelease.Record
-	ReleaseCommit string                 `json:"release_commit"`
-	Manifest      plugin.Manifest        `json:"manifest"`
-	Translations  map[string]Translation `json:"i18n,omitempty"`
-	Icon          []byte                 `json:"icon,omitempty"`
+	ReleaseCommit   string                 `json:"release_commit"`
+	Manifest        plugin.Manifest        `json:"manifest"`
+	HasAccessSchema bool                   `json:"has_access_schema,omitempty"`
+	Translations    map[string]Translation `json:"i18n,omitempty"`
+	Icon            []byte                 `json:"icon,omitempty"`
 }
 
 type Translation struct {
@@ -79,6 +80,7 @@ type Summary struct {
 	Category        string                 `json:"category,omitempty"`
 	DisplayNameKey  string                 `json:"display_name_key,omitempty"`
 	Description     string                 `json:"description,omitempty"`
+	HasAccessSchema bool                   `json:"has_access_schema,omitempty"`
 	ProtocolVersion uint32                 `json:"protocol_version"`
 	MinCoreVersion  string                 `json:"min_core_version,omitempty"`
 	MaxCoreVersion  string                 `json:"max_core_version,omitempty"`
@@ -344,7 +346,8 @@ func (snapshot *Snapshot) add(version *Version, buildRepository string) error {
 	snapshot.Catalog.Plugins = append(snapshot.Catalog.Plugins, Summary{
 		Identity:   Identity{version.ProviderType, version.Version},
 		Capability: manifest.Capability, Category: manifest.Category, DisplayNameKey: manifest.DisplayNameKey, Description: manifest.Description,
-		ProtocolVersion: manifest.ProtocolVersion, MinCoreVersion: manifest.MinCoreVersion, MaxCoreVersion: manifest.MaxCoreVersion,
+		HasAccessSchema: version.HasAccessSchema, ProtocolVersion: manifest.ProtocolVersion,
+		MinCoreVersion: manifest.MinCoreVersion, MaxCoreVersion: manifest.MaxCoreVersion,
 		Repository: version.Repository, ReleaseCommit: version.ReleaseCommit, Platforms: platforms,
 		Translations: version.Translations, Detail: ArtifactReference{digest}, Icon: icon,
 	})

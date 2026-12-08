@@ -2,7 +2,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-const workspace = process.env.CERTIMATE_PLUGIN_WORKSPACE || fileURLToPath(new URL("../../", import.meta.url));
+const workspaceRoot = process.env.CERTIMATE_PLUGIN_WORKSPACE || fileURLToPath(new URL("../../", import.meta.url));
+const implementations = path.join(workspaceRoot, "plugin-implements");
+const workspace = fs.statSync(implementations, { throwIfNoEntry: false })?.isDirectory() ? implementations : workspaceRoot;
 
 export function standaloneProvider(provider) {
   const directoryName = "plugin-provider-" + provider;

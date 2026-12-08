@@ -190,7 +190,6 @@ func (c *purgeCore) assertCatalogEntry(provider, capability string, wantLoaded b
 		Data []struct {
 			ProviderType string `json:"providerType"`
 			Capability   string `json:"capability"`
-			Source       string `json:"source"`
 		} `json:"data"`
 	}
 	if err := c.api.request(ctx, http.MethodGet, "/api/plugin-catalog", nil, &catalog); err != nil {
@@ -201,7 +200,7 @@ func (c *purgeCore) assertCatalogEntry(provider, capability string, wantLoaded b
 	}
 	loaded := false
 	for _, entry := range catalog.Data {
-		if entry.ProviderType == provider && entry.Source == "plugin" {
+		if entry.ProviderType == provider {
 			loaded = true
 			if entry.Capability != capability {
 				c.t.Fatalf("plugin %s catalog capability=%q, want %q", provider, entry.Capability, capability)

@@ -73,10 +73,10 @@ make init PLUGIN=my-deployer          # 从 _template 生成脚手架
 初始化 provider 自己的 Git 子模块，然后构建到本地 Core 插件目录。
 
 ```sh
-make dev PROVIDER_DIR=../plugin-provider-volcengine-dns-acmedns01challenger
+make dev PROVIDER_DIR=../plugin-implements/plugin-provider-volcengine-dns-acmedns01challenger
 ```
 
-在 provider 仓库运行 `go test ./...`。在注册表仓库运行 `make test` 前，先初始化 workspace 的独立 provider 子模块，或将 `CERTIMATE_PLUGIN_WORKSPACE` 指向这些 checkout。 [集成测试](integration/README.md)
+在 provider 仓库运行 `go test ./...`。在注册表仓库运行 `make test` 前，先初始化 `plugin-implements/` 下的 provider 子模块，或将 `CERTIMATE_PLUGIN_WORKSPACE` 指向包含这些仓库的工作区。 [集成测试](integration/README.md)
 
 ## 发版
 
