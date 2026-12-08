@@ -1,0 +1,100 @@
+{
+  "provider_type": "pfsense",
+  "repository": "certimate-go/plugin-provider-pfsense-deployer",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "116a8fed762ec87534b7104d50252f172c3e5711",
+  "build_run_id": "48040091533",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 5831931,
+      "sha256": "b6935ec6b0287af3f2d6db5149eacc4b42f3293ea902287c23d51007e51341a7"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5500474,
+      "sha256": "7e12131dde4da37c1b675271488f76c9b903f53251c9d6f01448425ec308ef5a"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 5796880,
+      "sha256": "29f781e6480478cd57b6e907d9f3e6e0f7fe9761babb0a9f679285684a5ac5aa"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5506703,
+      "sha256": "133aedfff1d0fb3672b008ed7700c46237c8a9527fe90abbdc7b28ae98e94e2a"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5240515,
+      "sha256": "12a8df9c5f90584ed2aa0f0fea65dacacdfcd3c3429cb5d02a0accd665c844e3"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5603118,
+      "sha256": "0b7eecff813e3c271852e31b830a06a55f62605a56f97fa1e8407f8ccd778482"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 5941343,
+      "sha256": "0fdd60d81b6cd0d300d44ea34725b2c083e5d6a767465057f9ccedc20a8d4ef7"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5348270,
+      "sha256": "76b824930fbeb1dab68427d25138d8197a4dd595840451b9369bb5ae048c92e7"
+    }
+  ],
+  "release_commit": "eb8c1b841ab010f547512b01bea45693445bfb26",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "pfsense",
+    "access_provider_type": "pfsense",
+    "capability": "deploy",
+    "display_name_key": "plugin.pfsense.name",
+    "category": "other",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "pfsense.exe",
+    "icon": "logo.png",
+    "sha256": "",
+    "usages": [
+      "hosting"
+    ],
+    "priority": 100,
+    "description": "Deploy a certificate to pfSense using pfREST."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "pfSense",
+      "description": "Deploy a certificate to pfSense using pfREST."
+    },
+    "zh": {
+      "name": "pfSense",
+      "description": "通过 pfREST 将证书部署到 pfSense。"
+    }
+  },
+  "icon": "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"
+}
