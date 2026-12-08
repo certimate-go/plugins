@@ -1,0 +1,101 @@
+{
+  "provider_type": "vercel-dns",
+  "repository": "certimate-go/plugin-provider-vercel-dns-acmedns01challenger",
+  "version": "0.1.1",
+  "tag": "v0.1.1",
+  "source_commit": "27bf2b8a82bb555645ec635bf792f878361f63ca",
+  "build_run_id": "48009820705",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6234887,
+      "sha256": "41a2021c6f515909ceb1146e230682e55f69b06b153a071eea91b2c0c69e46f7"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5828912,
+      "sha256": "fad94440012fa3b89be94065de412ee86b573e9d1d13c9e9c4eaaf2c50f426d3"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6183600,
+      "sha256": "b1bebaf801367574d57898903e9410f6ce56ba6f23a7de3a4972eacd28d3af8e"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5846758,
+      "sha256": "514ea109f1e97cfe577d688832b46b60ff4f27dd82efd2abc7c8a4d8c60dd7a4"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5576667,
+      "sha256": "1ffb9e297ce92559675731ed0d8e09df3545d0676a7b334923f09615564189db"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5951161,
+      "sha256": "de3d61083b123640b4a22f307d117b92f81e793b01cbc4a4023c6ede81770095"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6348490,
+      "sha256": "2c3cf66cda7b6c6b8c644e58ee118a7ff2a8b93e1473187b300a29e7d7e57bf9"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5700660,
+      "sha256": "274445fd31ad0a4b60ef5326ce1386c72493b1fd562d1456282c2483fcd83ac3"
+    }
+  ],
+  "release_commit": "7343ccb888ef62bfaa011628f3475584510a00e1",
+  "manifest": {
+    "version": "0.1.1",
+    "provider_type": "vercel-dns",
+    "access_provider_type": "vercel",
+    "capability": "dns",
+    "display_name_key": "plugin.vercel-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "vercel-dns.exe",
+    "icon": "icon.svg",
+    "sha256": "",
+    "usages": [
+      "dns",
+      "hosting"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Vercel."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Vercel",
+      "description": "ACME DNS-01 via Vercel."
+    },
+    "zh": {
+      "name": "Vercel",
+      "description": "通过 Vercel 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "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"
+}
