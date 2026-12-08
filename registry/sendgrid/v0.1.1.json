@@ -1,0 +1,100 @@
+{
+  "provider_type": "sendgrid",
+  "repository": "certimate-go/plugin-provider-sendgrid-notifier",
+  "version": "0.1.1",
+  "tag": "v0.1.1",
+  "source_commit": "9c38d0b4f57ff4a0102f87ead451c91b9a9e6de7",
+  "build_run_id": "48041420596",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 5852021,
+      "sha256": "7644d943edfa2f178dcf453eed6bc47cd28eb48201eb1b1db54521dd23c8005c"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5504655,
+      "sha256": "c84b6d2dfac5678b97977613641e1859e846cd71433a63a51d2649699693fa9f"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 5806499,
+      "sha256": "2dc393a9e29e747942ffd187c9c52fa8ee8d17f119354c607026a7038e1cef5f"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5501501,
+      "sha256": "22e5914a90b451a0399fc84d6c7c9557a2f77f87287dc275900a60114327dad0"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5262375,
+      "sha256": "156f8797f1999ad57807f5af36d610fb6fc29b05f775f16cd5bd655bbfe9c554"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5615265,
+      "sha256": "225c959ee8285d57170175d4b67f70fbd6123ccdaa178a05efd177fb5ee7902a"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 5945285,
+      "sha256": "b619a760626611849f82b3c25c0f89eebdf04dd084e4d62ae7cf004bdbc97eb7"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5351955,
+      "sha256": "1fdc4d763369a26882eac94f11b852b97e91286b3018d22980ea89afb7edff18"
+    }
+  ],
+  "release_commit": "5718d1a17758f57d0b2c36132f5798e1d6d3d237",
+  "manifest": {
+    "version": "0.1.1",
+    "provider_type": "sendgrid",
+    "access_provider_type": "sendgrid",
+    "capability": "notify",
+    "display_name_key": "plugin.sendgrid.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "sendgrid.exe",
+    "icon": "icon.svg",
+    "sha256": "",
+    "usages": [
+      "notification"
+    ],
+    "priority": 0,
+    "description": "Send email through the SendGrid API."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Twilio SendGrid",
+      "description": "Send email through the SendGrid API."
+    },
+    "zh": {
+      "name": "Twilio SendGrid",
+      "description": "通过 SendGrid API 发送邮件。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAwKADAAQAAAABAAAAwAAAAABNOznKAAAEh0lEQVR4Ae3WsW0WARQE4f+MQ2IyGqABMmiECDqgCLqgAWiBCggJSJCQEG2ADxuQV3IL81307rKd3ZHuuMSf48OXm/M8jyKG4zwvLz5/K0a/z3x1fzkQCBIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChIgQLB0kUeAAGPhChI43n/9+SuY+z7yu08/Hp3n/WvqOI7L5fuTx6nMD8Ne33549PBj6f1u/NH9/w1+3lkQfvwChcsX/XIhgBWkCRAgXb/wBLCBNAECpOsXngA2kCZAgHT9whPABtIECJCuX3gC2ECaAAHS9QtPABtIEyBAun7hCWADaQIESNcvPAFsIE2AAOn6hSeADaQJECBdv/AEsIE0AQKk6xeeADaQJkCAdP3CE8AG0gQIkK5feALYQJoAAdL1C08AG0gTIEC6fuEJYANpAgRI1y88AWwgTYAA6fqFJ4ANpAkQIF2/8ASwgTQBAqTrF54ANpAmQIB0/cITwAbSBAiQrl94AthAmgAB0vULTwAbSBMgQLp+4QlgA2kCBEjXLzwBbCBNgADp+oUngA2kCRAgXb/wBLCBNAECpOsXngA2kCZAgHT9whPABtIECJCuX3gC2ECaAAHS9QtPABtIEyBAun7hr29uzjSF47iNH0Vwl/04jmj6f7M/Xr79mAbw6vXzy9XVnQXJ5/ebZ0+vk8n/h/YLVG5f9gsBjCBNgADp+oUngA2kCRAgXb/wBLCBNAECpOsXngA2kCZAgHT9whPABtIECJCuX3gC2ECaAAHS9QtPABtIEyBAun7hCWADaQIESNcvPAFsIE2AAOn6hSeADaQJECBdv/AEsIE0AQKk6xeeADaQJkCAdP3CE8AG0gQIkK5feALYQJoAAdL1C08AG0gTIEC6fuEJYANpAgRI1y88AWwgTYAA6fqFJ4ANpAkQIF2/8ASwgTQBAqTrF54ANpAmQIB0/cITwAbSBAiQrl94AthAmgAB0vULTwAbSBMgQLp+4QlgA2kCBEjXLzwBbCBNgADp+oUngA2kCRAgXb/wBLCBNAECpOsXngA2kCZAgHT9whPABtIECJCuX3gC2ECaAAHS9QtPABtIEyBAun7h/wD01iJV6bYJ9wAAAABJRU5ErkJggg=="
+}
