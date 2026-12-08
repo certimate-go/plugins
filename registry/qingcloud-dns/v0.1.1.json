@@ -1,0 +1,101 @@
+{
+  "provider_type": "qingcloud-dns",
+  "repository": "certimate-go/plugin-provider-qingcloud-dns-acmedns01challenger",
+  "version": "0.1.1",
+  "tag": "v0.1.1",
+  "source_commit": "081392e63bea15869f84a71b64a29b4bd857356c",
+  "build_run_id": "48009805334",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6560273,
+      "sha256": "6906b1de8392a386d4e8ce9a9a807881f31aad84222cb02c9984ea301cf6ac6a"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 6173070,
+      "sha256": "634bbfc9c8faf1a930d1abc0d0ecea47d96a9a2dbd87453e1d45e9c699fa8a10"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6530347,
+      "sha256": "f8bde4f07ae71ed639b0ba1c34d5ebe93edd04234731456165fe35deb91605a5"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 6170419,
+      "sha256": "cca067e1099b55a5e9710dac0e0f9d7bcc38214c9e4b089409e294b6efb6850b"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5897031,
+      "sha256": "69d85570079ff69c53228290c58e60f116978205268c71ad74adb56a450872e3"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 6267286,
+      "sha256": "c18289e9582e2315f378e9936d0c5d5ffb69f88ae8063fffaf1d940d76d43543"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6684646,
+      "sha256": "d3dbc703f51ab36c09787c4e1449d976caefc2297c2acc54546686697a57a7bd"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5990674,
+      "sha256": "be57f31558a5ccb42a8715fe16dc6bf80d6fd6c155a82ed9939cf218d58b4724"
+    }
+  ],
+  "release_commit": "8b5129a5acb3ba60ecee5629f928d95472e3bdbf",
+  "manifest": {
+    "version": "0.1.1",
+    "provider_type": "qingcloud-dns",
+    "access_provider_type": "qingcloud",
+    "capability": "dns",
+    "display_name_key": "plugin.qingcloud-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "qingcloud-dns.exe",
+    "icon": "icon.svg",
+    "sha256": "",
+    "usages": [
+      "dns",
+      "hosting"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via QingCloud - DNS."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "QingCloud - DNS",
+      "description": "ACME DNS-01 via QingCloud - DNS."
+    },
+    "zh": {
+      "name": "青云 - 云解析 DNS",
+      "description": "通过 青云 - 云解析 DNS 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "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"
+}
