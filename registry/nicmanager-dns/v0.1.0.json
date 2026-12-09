@@ -1,0 +1,100 @@
+{
+  "provider_type": "nicmanager-dns",
+  "repository": "certimate-go/plugin-provider-nicmanager-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "288d9b3fafff50ad3ce36215b3e3b9fb8052fae2",
+  "build_run_id": "48221585330",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6196447,
+      "sha256": "146590638bf501a6da512eb531cc7c9e4cf80b8b1d8ef16dcd3c242d1d5873f0"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5810529,
+      "sha256": "21ff0ed528fe229d734fbc6fadc11b8662a6ca312b95d4fe9c617473560c6602"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6196009,
+      "sha256": "da896f8174bf94dd986361f75dee75a8b479aabdf1ca192a638ede3e1dccd05e"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5833625,
+      "sha256": "cf01072e1e04fe0bafc4fa7f2b7bdd21e3775cb16661d5c573144dd15fc1d350"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5591723,
+      "sha256": "3da25ebea320cb808f9b75d4fc2cc8212c2506305892836fccb503581ddf26ed"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5942956,
+      "sha256": "17a80ae4d7a1af343e45a47933dba6672dde799867c539870f05f3cf6c52ad81"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6304236,
+      "sha256": "2f0050d303918df7afd53bd51250061b6c6ece0a4012968a557c75dbf021361d"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5650721,
+      "sha256": "7c4654203f0016a95f5aab53d6bdfb5ba065cac5a660a1ec3d0d3388f48bdcb3"
+    }
+  ],
+  "release_commit": "2f92070cd70be09420e55cf5a89aef7a26727429",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "nicmanager-dns",
+    "access_provider_type": "nicmanager-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.nicmanager-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "nicmanager-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Nicmanager."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Nicmanager",
+      "description": "ACME DNS-01 via Nicmanager."
+    },
+    "zh": {
+      "name": "Nicmanager",
+      "description": "通过 Nicmanager 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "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"
+}
