@@ -9,6 +9,7 @@ import (
 	"os"
 	"path/filepath"
 	"reflect"
+	"slices"
 	"strings"
 	"sync"
 	"testing"
@@ -84,8 +85,8 @@ func verifyWorkflowReloadLifecycle(t *testing.T, ctx context.Context, api *b1Wor
 			t.Error(err)
 		}
 	}()
-	var manifest map[string]any
-	if err := json.Unmarshal(original, &manifest); err != nil {
+	manifest, err := plugin.ParseManifest(original)
+	if err != nil {
 		t.Fatal(err)
 	}
 	writeManifest := func() {
@@ -124,14 +125,13 @@ func verifyWorkflowReloadLifecycle(t *testing.T, ctx context.Context, api *b1Wor
 			return
 		}
 	}
-	assertCatalog := func(description string, present bool) {
+	assertCatalog := func(usages []string, present bool) {
 		t.Helper()
 		var catalog struct {
 			Code int `json:"code"`
 			Data []struct {
-				ProviderType string `json:"providerType"`
-				Description  string `json:"description"`
-				Source       string `json:"source"`
+				ProviderType string   `json:"providerType"`
+				AccessUsages []string `json:"accessUsages"`
 			} `json:"data"`
 		}
 		if err := api.request(ctx, http.MethodGet, "/api/plugin-catalog", nil, &catalog); err != nil {
@@ -142,10 +142,10 @@ func verifyWorkflowReloadLifecycle(t *testing.T, ctx context.Context, api *b1Wor
 		}
 		found := false
 		for _, entry := range catalog.Data {
-			if entry.ProviderType == provider && entry.Source == "plugin" {
+			if entry.ProviderType == provider {
 				found = true
-				if entry.Description != description {
-					t.Fatalf("catalog did not publish the expected package metadata: %q", entry.Description)
+				if !slices.Equal(entry.AccessUsages, usages) {
+					t.Fatalf("catalog access usages = %v, want %v", entry.AccessUsages, usages)
 				}
 			}
 		}
@@ -175,13 +175,19 @@ func verifyWorkflowReloadLifecycle(t *testing.T, ctx context.Context, api *b1Wor
 	case <-time.After(15 * time.Second):
 		t.Fatal("deployment never reached the target barrier")
 	}
-	originalDescription, _ := manifest["description"].(string)
-	updatedDescription := "Lifecycle reload " + provider
-	manifest["description"] = updatedDescription
-	manifest["version"] = "0.1.1-lifecycle"
+	originalUsages := manifest.Usages
+	if len(originalUsages) == 0 {
+		originalUsages = []string{"hosting"}
+	}
+	updatedUsages := []string{"hosting", "dns"}
+	if slices.Equal(updatedUsages, originalUsages) {
+		updatedUsages = []string{"hosting"}
+	}
+	manifest.Usages = updatedUsages
+	manifest.Version = "0.1.1-lifecycle"
 	writeManifest()
 	reload(false)
-	assertCatalog(updatedDescription, true)
+	assertCatalog(updatedUsages, true)
 	select {
 	case err := <-result:
 		t.Fatalf("reload terminated the blocked deployment: %v", err)
@@ -203,16 +209,16 @@ func verifyWorkflowReloadLifecycle(t *testing.T, ctx context.Context, api *b1Wor
 	if err := os.WriteFile(invalidBinary, []byte("invalid plugin executable\n"), 0o755); err != nil {
 		t.Fatal(err)
 	}
-	manifest["binary"] = "invalid-binary"
+	manifest.Binary = "invalid-binary"
 	writeManifest()
 	reload(true)
-	assertCatalog(updatedDescription, true)
+	assertCatalog(updatedUsages, true)
 	assertDeploy("invalid_package_keeps_working_runtime")
 	if err := os.WriteFile(manifestPath, original, 0o600); err != nil {
 		t.Fatal(err)
 	}
 	reload(false)
-	assertCatalog(originalDescription, true)
+	assertCatalog(originalUsages, true)
 	assertDeploy("restored_package_saved_workflow")
 	var originalAccess map[string]any
 	accessPath := "/api/collections/access/records/" + accessID
@@ -231,7 +237,7 @@ func verifyWorkflowReloadLifecycle(t *testing.T, ctx context.Context, api *b1Wor
 		}
 	}()
 	reload(false)
-	assertCatalog("", false)
+	assertCatalog(nil, false)
 	if _, err := deploy(ctx, request); err == nil || !strings.Contains(err.Error(), "provider '"+provider+"' not registered") {
 		t.Fatalf("uninstalled saved workflow did not report the missing provider: %v", err)
 	}
@@ -247,6 +253,6 @@ func verifyWorkflowReloadLifecycle(t *testing.T, ctx context.Context, api *b1Wor
 		t.Fatal(err)
 	}
 	reload(false)
-	assertCatalog(originalDescription, true)
+	assertCatalog(originalUsages, true)
 	assertDeploy("reinstall_preserves_saved_workflow")
 }

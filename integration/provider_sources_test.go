@@ -14,6 +14,10 @@ import (
 func stageStandaloneProviders(t *testing.T, directory string, providers []string, targetOS, arch string) {
 	t.Helper()
 	workspace := standaloneTestWorkspace()
+	implementations := filepath.Join(workspace, "plugin-implements")
+	if info, err := os.Stat(implementations); err == nil && info.IsDir() {
+		workspace = implementations
+	}
 
 	for _, provider := range providers {
 		source, manifest, raw := standaloneTestProvider(t, workspace, provider)
