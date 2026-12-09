@@ -1,0 +1,100 @@
+{
+  "provider_type": "nodion-dns",
+  "repository": "certimate-go/plugin-provider-nodion-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "1fd0f634166da9501bdabf30074fc9bcd1101c77",
+  "build_run_id": "48221409842",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6195967,
+      "sha256": "4a80d19361008cc1729bf94df8fe5805920d411a25299387a1028bd9e49ae608"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5827301,
+      "sha256": "441cd733c8c6c6390fdf14b6ac02694e9ef6c9eb0aed7695ba50c8f51e91633c"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6199173,
+      "sha256": "c91e2f160e9a8b8410721b767eefda9fe4ccd0bccdc094ae2d5e4c84d7d878d4"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5848751,
+      "sha256": "c241ee7dd72e942fb5fc5204603be3afcf078dcc1e1d097c9db1342be3ea85c9"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5586648,
+      "sha256": "bd1d96555e5cb3db417e7424c0b06e178ade23d863108db9f2b9c336e69ac944"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5940475,
+      "sha256": "cb2ee85d1189b4e9326d8513305b28c258cb7fef206bdf07523ce1031afad8c4"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6319749,
+      "sha256": "c8d825acf1f3ccfc3c69df4d3e1adc15ae181c36c4fc68329aa29f5b5828493a"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5651104,
+      "sha256": "c59dbec169479111c49202a809201fb2f7deb5517bb97d590b0e5a56b58007fe"
+    }
+  ],
+  "release_commit": "86cd72121369689318988be87460c266022c4601",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "nodion-dns",
+    "access_provider_type": "nodion-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.nodion-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "nodion-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Nodion."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Nodion",
+      "description": "ACME DNS-01 via Nodion."
+    },
+    "zh": {
+      "name": "Nodion",
+      "description": "通过 Nodion 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAEo0lEQVR4nN2ae0xbVRzHv+dCn5TXKI9SKMyVhwjskcw4mLiQCYGpmTEuLj6W6aKSGM2WaWIWkyX+ZUyWTOOIc1lm3FyyLW6axTnQsQVFNxYxG+IyDIUCc1BetYXSdvSYc3lZegsttzfp5fPXvb/ee8793nvP73zvr4dgAQ63+xFC6B5CaRUAEwAdogMnACslpIFScixepfrz/z+S2Q1KqXLC6zoESuoAcIhufCC0XqvQ7COEeOaEMBEu7+QlSlEJGUEIrmgU6homhr/z7EnITQSDXTP/FjFRbExw8N2SwesUDJ8PXCnHBraMRTB4DdxMdpI1hNIqbibFyh1TrJTzxA+3ruNMaxOGHHYUZebira3PImtVmhRd6ci420WlEvHxpdN+sSStDsdfex+J2riI98dBIs62Xg2IjU040dhxU5L+OElaBTDw76hg3GYfkZeQwoxswXiBIUdeQuoqt0OjVPvF1ufkY8vD6yXpj4Qz2NusnTh34ypszjEUG1djV3nNogP3vn0EF/9owZDTzh9fU/oYYjjhe9c1eA8nWy6jd9SGNWmZ2LW5BobElMgLud7VgQNnvwDF/OHGZD2O7n4PaoUSYrDY7qHuy0PwTj2Yi+nUGnz1+gdI0Ggj+2qdaP7eTwSjf3QIje2tEMupXxv9RDCcky5cu9OGUAlZSO+wTTBuHR6EWHqGB8LKfKKEZKekCsZNKeJnalOQ2T49ITnyQl6t2BYwUHP0GXiyeCPE8lJZVUCGS9bGo6JgnTRZ63ZfFw6eP87P0OV5JdhfszPkwbgU3UP/4OCFE+gdHkCRMRcHnn4FGYmrQj6fmcaQKcl6CGkJSbyQjasLlxQRjmnM1RtgTsvkhbBUHY6IZU2IZL5eEZJp7Bm6j3G3C62Wv/DOqU9gnxiHFHDhnrAwBa9802gXNoeDYzIzjfkGYdOYF8RMRq2QN7Y8A41S5RdbazKjsmiDvIQUGEw4uvtdpMYn8fu1azfhox1vBjWNYuHCHejeKR+/7VngjYTITNIjOW66JJCfngVFzOLZ3vNguk2Pd+m2ly2Embi3Tx7mnSrj86Zvcfq3HxEJmGFkE+0vnbf5/QttzTjccE4aIUeunEdHf/fc/pTPh2PXLqK9zwKxnLnRhOa7rNg5z3dtP+Om5Q4iLqTl7/Yg8em7KIaWmSexkPZ+S+SFqGIUgnFlrHA8HCcQrA3lEmNqWUKEnChHOGzOKxXtBB4vEG6jJHuNFDa+FmXm4rl9VawCe6ufhzndCLFs31CBp9aVzV8U4fByeTVvUkMl5GfHJrcPn9uDvlEbhp12mFONiFNrFj1n0uuBy8P/oYSRcUfQ4zhCsLd6B14sq0L/qA25+gz+eyQcJCuZss/UfV9/yldSZmF3nV2wrGb2Iz994yeCwUpDrBojKyG/93QKxtu678pLSKJauHCXoIl8JV5SIdUljwbEWKZ7olCakmmsJK0C2LlpKxyuCd43MTuj1yVif+0LfHVSCsi42+WIotUNy8XJXi0r5I+VY2s7IHMoIQ0rZ8FAPFtlQ2g95Aqh9UzDylpUQwjxsAAI/YxfQhT9+Ni1zopggYCvHrkuPPsP7H/JvlCN1JUAAAAASUVORK5CYII="
+}
