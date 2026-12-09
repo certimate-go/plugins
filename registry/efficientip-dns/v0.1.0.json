@@ -1,0 +1,100 @@
+{
+  "provider_type": "efficientip-dns",
+  "repository": "certimate-go/plugin-provider-efficientip-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "053f462484255257e5312db01c1b81153c85c524",
+  "build_run_id": "48219821507",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6184756,
+      "sha256": "21830cb549d7baa10b956474066fcb9cd252e0ba73b483aa333aa2e8df0dac76"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5818446,
+      "sha256": "53305af22f512ac16449031cd179fa9a7bd2e8075eb75915cbe9809146ac8a06"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6183715,
+      "sha256": "7b3e941e230ee1f700153da8789d67d47407ccc629625cfc17a8969afe18acc6"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5837302,
+      "sha256": "714160e9730ed8be171f082b5dc78cbf939a58984df06306556690825312b3bf"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5616982,
+      "sha256": "bce6b9fc6000bb10dd9ac164ee21d4a608f28e2af779429d3d5cb349ffbcfe6c"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5937772,
+      "sha256": "f8ee9b9fddef028a0d0c62ca2dc83c5711022d4f27f7167596f2013382daf139"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6317815,
+      "sha256": "1c8c3b659bb27d9562d4943f84e4ee4deb8d94d4f12ab21e70edb091d0b9663f"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5651350,
+      "sha256": "243cf7d9c9cfcad64ebb0e670464bdb881cf32810439e2f83f2b5efc9be33d58"
+    }
+  ],
+  "release_commit": "1a7267c63be42711b7f3f381f0819e6423222f29",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "efficientip-dns",
+    "access_provider_type": "efficientip-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.efficientip-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "efficientip-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Efficient IP."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Efficient IP",
+      "description": "ACME DNS-01 via Efficient IP."
+    },
+    "zh": {
+      "name": "Efficient IP",
+      "description": "通过 Efficient IP 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADVklEQVR4nOVbv2sUQRT+7pHOrdNapVi7BBTsTLWFWbEUPDsL0UaQIAiiELj/QLGwM0LsDjcWWyW1KdJlqwh2wXrsZS6zcDfe7s7vm2O+4u52dm7ezLdv3szN925UvNxDytgYqlDn1Q3dRoum/It1JaC+HvA+gAcAtkwarfOq/TgFcFQ05Q9EitH8FKjz6jmADx7snAN4XDRlg8hA7Yc6r754GjzHNoCLOq9yxEhAnVfvAYwD2PtpElN8gkSH3gWylwH4hMg8YD+wzXFMXkAi2ofGPUREwNYK7N5GRARkSBiExEFIHITEQUgchMRBSByExEFIHITEQUgchMRBSByExEEA2Ars/kFEBExXYPcEERFwFNgmi+l4nIRoEXIavEaEQfBOIHuHRVN+RGwEFNcu6VslPS+a8gliXQaL66lwS8hYLsGn14uiKXcQuzbYQkhYuwDuwhyXAM5iFkY7CUgJhMSxsaxQSFdcvbkJYNNit3dis+bPTUWbPvwGcNqVtDGS8gPa5IhXDgUTHlTf6sSCOq/uAzgQsrqrQMx3vM9kIkhi+0ooxS7VIj6IY5F/MAhR79jh4CHGw+X/KzlHgYRRXnjhWSYbD5Eg7vvMU8jkRA0S718RBmPh3v9BlIdI0lgYLwnDLt1tCAea5T6w3T4IAvAooOHW+MI8FNe2D0H3B92McE7AQ4TH7sC1yYCznnvLyJnlRZjkBzDNe8vK5HV908BeX78zhbqzMnLMdKchC3hN4KAlZSqDUrnnAywEARniRWZBDAv1Y4hh9cQwVfLIw+D6YoQJTNpQ9mLSNKrCtFFHNNtw5mWkYdSmnmvo2GUpHIgwU7JIsRGV+7r1dNrwNtVooBFmsATpxgnTnZyTnSppdsSkjq844WKLDFqjtd6UWC9BMMP6QDkIuniyrj1DNRga2yVJCssc7gL7vnM2cN3VXuZo98naegTg+0DFIeN96PrOL+n61KBtXZtynVliCCfgm2VjzEAiXxBLxFn9Idyjr2+TNkGisTSu6xkTzXIbwrOhh0D8Rej2qrK4zY5xr0sq68lRcLnRYnKeAs11YEfRE0w2PkwMvlcem8tR0Ik9Oh44lfMURrI8Lo6o34jTYtv1nnvVZ5O0GPE/5qeOjst5wJss875/kvX2+4C1T8oAAAAASUVORK5CYII="
+}
