@@ -1,0 +1,100 @@
+{
+  "provider_type": "hostup-dns",
+  "repository": "certimate-go/plugin-provider-hostup-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "6414089d001f48dfaa0aebbdf6d06ad758b54b71",
+  "build_run_id": "48220272323",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6181758,
+      "sha256": "8ef99c0169efa0d79b1395465ae38aa19860654678365d55b2a84ee43364c92c"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5828909,
+      "sha256": "daaf86f8ddfc5d94fe78ccd3845abb65551fdbc8b06744af9f6da433988bb49f"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6175157,
+      "sha256": "6a740aec0ce57b31e9bde5326627c9515962d16993ca23cd0b680eeb5348ac81"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5846276,
+      "sha256": "7007f0be7a36dad96eb938ab2cd9c1902f86556c31e63cd72c19813487f99889"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5571929,
+      "sha256": "ee7ea74cd70257db166bac75703dce60362c8df9fe84de70272d196d2e6fb27e"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5939848,
+      "sha256": "f092bc28fa0d255748411a527277bfd2871bd3a9bf7785007ae3fe2c464cbe15"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6306189,
+      "sha256": "4c58f422d38e8ef3e6735981fa7110efea4a8d75c844ee3d54e8d6ced294839a"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5653178,
+      "sha256": "98bdcff0d6e51473950b117c238daac01de500156561e158d7c81793c6c56169"
+    }
+  ],
+  "release_commit": "ca340252449d019b2439d355382cf17d51e347a6",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "hostup-dns",
+    "access_provider_type": "hostup-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.hostup-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "hostup-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via HostUp."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "HostUp",
+      "description": "ACME DNS-01 via HostUp."
+    },
+    "zh": {
+      "name": "HostUp",
+      "description": "通过 HostUp 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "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"
+}
