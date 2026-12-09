@@ -1,0 +1,100 @@
+{
+  "provider_type": "netcupv1-dns",
+  "repository": "certimate-go/plugin-provider-netcupv1-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "a3429881103121d5fb97148cd2ecadc9dcf8107c",
+  "build_run_id": "48221146107",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6204781,
+      "sha256": "deb756466785e0b1f46d24ce5bcecce6d78394cdfc437514ae30d80aeb0b305e"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5818502,
+      "sha256": "89abdc4b06c87f0e7182a3e104715361e2fb18e5b4b5160ebb91dc03cf0f3640"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6192224,
+      "sha256": "dfa906b33e867af5ca73fa099ca1e672a1465a9975b05901282f0ccb3f832475"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5850959,
+      "sha256": "e799156909b1577526c22ee37544773b50ad36a072d43e5b37831376a25f9cfb"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5588152,
+      "sha256": "cd886951ff9d7e252b088e1dddedc68513cc1f3e7039e1a872d185a7df991ff5"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5926619,
+      "sha256": "e343c6c0750cbb2a2f83ec5f7cd2fc9e4aa1df400a1b707567c9533d94ba8dae"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6331233,
+      "sha256": "38f00b94d14d64e0fafc6111e9b07ffd53177ce2bb7eb9e5c084e4b1cf8732a2"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5668819,
+      "sha256": "4cddbe01f831eb0a02c29a9cca4d041f35008b90c1dcb548bd8e968165196f44"
+    }
+  ],
+  "release_commit": "1d3e1ad29349def79846f295cc6f215b98bdeee7",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "netcupv1-dns",
+    "access_provider_type": "netcupv1-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.netcupv1-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "netcupv1-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Netcup v1."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Netcup v1",
+      "description": "ACME DNS-01 via Netcup v1."
+    },
+    "zh": {
+      "name": "Netcup v1",
+      "description": "通过 Netcup v1 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADK0lEQVR4nOWbS2gTURSGvzlO+rDWtyKCglHsQnCj1q58gC4EF4IiCuKiZCGCdhF00aW6LYigKIQuFEGKIohupCtBKKKoiCBSqvjAR62otS9TGjnhpsaYjjHG2pnzhUAyufcO/5+5c87cmePxG2KJZA2wBdgONAFxoJ6pyQDQDXQB14HOdKptOKiDN9EPsURyOnAQOAwsIZy8BE4BZ9KptsGSDYglko1AO7CKaPAYaE6n2u4EGhBLJAXY7cTXEi2G1ASgI51qG8tt9Asaqfjz6gXRo9ZpUy79cgTEEsm1wK0I/vPFjoRNueng5Z3w7kRozpdyTmjUE6POeeWAIfE4raoZz8X5pyEOdX8TIleKS3Ksicdp3iIuw7PKdnHprVWa1IAV2CWuiVDdn/aaPb2WnWtW43kTXkpUjP7hEZ68ecejV28Yy2QqPXx9YSZYEotm1nN63y5E/r0Bigp//uEjx6/d5GLXvYqOLYQA8TziC+bR3ryHYzu2VXZsQoROuaPbNrOxYblNAxQRoWXrBswaoGxsWEHVtGmYNWBGdRWL58yqyFh+OZ2GR0e5/+LVeBisq66iYdHCwD49vX18GtQr0Ymp8n2WzZ+bHS8I3e+CGXXZyPBfDHjW28f6EyfHv6+PL+V2a0tgn9YrN7h892FJIfbqoWbWLVsa2K5SOYiU00l3LnlvfZW0s4J+xd7v+7+SuqWLupODMAX5PBS4kh19AyYTwTiCcQTjCMYRjCMYRzCOYBzBOIJxBOMIxhGMIxhHMI5gHME4PiElQ+anm6VemQulPiGlvXkvAyPfsp8zmQx7z10oa5ncJ6Tk34cYG8tQ45cnRTCOYBzBOIJxBOP4lRhEw8/BC5cD2zx48brk8bTt78bLR8Pg2y/9lIMXSyS/TOESmH/NgE6BHuzSrQZM3r3oqUeXuOoqq1xXAzrdo+PWUM2d4urqfjzvYoeTqj2XB5x1ZSRWeOw0kzXAFRVqSVnwY1wRKp/LFVJKbqurolIT0kSXdGEBpRQ06AD2R/RIGHLaVOM4nvXSWSnW2jVUE46EPES+dBoai4knqHo8R8jK5/WKSFP7ksvnvwOnudpmflatKAAAAABJRU5ErkJggg=="
+}
