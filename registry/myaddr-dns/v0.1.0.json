@@ -1,0 +1,100 @@
+{
+  "provider_type": "myaddr-dns",
+  "repository": "certimate-go/plugin-provider-myaddr-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "a5eec244c7ebd35117f0668b074918f263122102",
+  "build_run_id": "48221335004",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6198643,
+      "sha256": "c2010c6bc533e1cedae1a4133674cdb14892502021ab2f4e44283481d7b56c46"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5827405,
+      "sha256": "1b5e422436883a30fa63f02f7da1d6b2a9de3c0fdb63fd6b727c502da562f451"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6163782,
+      "sha256": "d34e2c968b29f3b03b951d8d9504fb51b1ed00c337fdb76993458db4c8bddfcd"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5850451,
+      "sha256": "10387f34d17ebd896c06f0bfb8f6d6a5e32c4274d05bffdec48ef085cbc17842"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5580621,
+      "sha256": "87f7efc842ba8fad1975cc37bf384a6bd8fcc5e1df714a1012f3a1e7b3493fe9"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5929528,
+      "sha256": "fe7c531137f0cd095a996c7cec362ec4a0730c9d27f6c1ac9326cafb43a092e3"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6299724,
+      "sha256": "c5ead284b55474af5a50b6697f221458a79ac3e70d61e622b176f793db95ea34"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5652586,
+      "sha256": "b7c416ae345aa61d072336271a1c953d4bd3cb30d737928657186dc90e9241c9"
+    }
+  ],
+  "release_commit": "2def3ccf3bea6bf991ca0945c74e2c052d570a9d",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "myaddr-dns",
+    "access_provider_type": "myaddr-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.myaddr-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "myaddr-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via myaddr.{tools,dev,io}."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "myaddr.{tools,dev,io}",
+      "description": "ACME DNS-01 via myaddr.{tools,dev,io}."
+    },
+    "zh": {
+      "name": "myaddr.{tools,dev,io}",
+      "description": "通过 myaddr.{tools,dev,io} 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAEwklEQVR4nOVZWyh0XRh+Zjsk53MjcrigXIxJyJVDokTuKENKUlMO5VBCueBmlCKFq0kR5oaSUooLlBym3BAypZkLERI5hTR/76o9zdn4vq/fnllPbc1a1trt91nvecnMZrMZHEMA5xDAOQRwDgGcQwDnEMA5BHAOAZxDAOcQwDn8/8VLOjs7ERoaajP3/PyMsbExcEHAxsYG4uLibOYeHx/hDfD/Fy9JTk7Gx8cH/Pz82Pjr6wsZGRngxgckJSXZjIkAuVwObgiIj49nQtvPcUNAdHS0zfjz89PBJ/g0AXK5nAntjhSvJODh4cGjl4SHhzvMRUZGwusJqKmpQVNTE/R6vduXhIWF2WiAJyZA5Gq1WvZIMgxeXV3h/v6e/W5vb0dMTAxaWlpQWVnpsDYqKsojrSAYDAbMzs5ieXmZaUlISAiam5shOQ3Y3NxEcHAwi+30oRTnh4eHkZOTw07N2jzshSUNiIiIsJnb3t6GSqVCbW0tdnZ2kJiYyIS/vb1lZEuOgJWVFQQFBVnGRAR9MKn2zMwMCgoKoNFoYDKZkJCQYGMCFBJF0nQ6HVvb09ODu7s7tj8wMNCylkgmsn8LMmdtcTqR4uJipKWlud1MAlLKm5ubi4uLC0smSPN1dXWYmJhg/oGIcwUiKzY2lhElGQJMJhMWFhawvr7OBKRTCggIsDk5eyFE4UUQCa7Wi/8nraHn7OwMRqPxVyKH7LuLEdKG09NT7O/ve0yIM4LoIWFfX1/Z3rKyMmRnZ0OhUCA9PR2/BdlPb4bI+R0eHloIIbgi4uXlBU9PT8zhlZaWQqlUIjMzk/kMqUD2t1dj1As4Pj52MAESvre3l520p5ridamwVqvF7u6ug/AEiiBTU1OSFv6vCKC4Tl7e2nEREeTcxN9vb29Qq9XwOQIMBgNaW1ttav7Ly0vMz88jNTXVUhrT6Z+cnEi6NSb8dAM5wYaGBubYrO2dagbShr6+PpbdiaAcYG5uDqurq5AiZD91glQLWLe/RFL29vYs44GBAZbuWts/aQjlFhT2vFYD1Go1s2t74Ulga3R3d1sKKRGkMY2NjR6X2JIjQKPRMHu2PlWydUqX7StEMoW2tjZmGvZNkvr6engdATqdDouLiw45Pdn60NCQ0z3OSlwpRgbhuwVk79PT0yz9tZ+vqqpym8YODg46qDxp0NraGgujXuUEtVotxsfHWeijk7y+vsbBwcG3iQ71AKgMFnMEqgcoQZKMMzT/AEaj0VxRUWFWKpXmpaUlj/acn5+z9fn5+eaOjg7z+/u7WUrAn2waHR390XoS3FPC/m/I6A84hgDO4Q8fwtHREQvNFGrpai4vL48PAvR6Pbq6uliEoW4TQWy3jYyMoKSkxOVembf7ADr16upqdkXvrC9BNcjk5CQKCwt9k4Dy8nKnTVlr2BdrPuMETSYTs3l3wotwdb0nwItxc3NjsXl3oDW01ucICLK6uXIHcoZ0QeNzBCgUCoeS2xloTVZWlu8RQOjv77dpwTlzgGK7zifzAJVKxSpTKtlJSOs8gC5lqGSnuwtXkHl7GLTuVG9tbbHIQEhJSUFRUdG3124yXyHgTyGAcwjgHAI4hwDOIYBzCOAcAjiHAM4hgHMIv/0Bv43/AAp6BItzPuCAAAAAAElFTkSuQmCC"
+}
