@@ -1,0 +1,100 @@
+{
+  "provider_type": "anexia-dns",
+  "repository": "certimate-go/plugin-provider-anexia-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "0833ecb524e615c970d337932438ca7f8f018a2a",
+  "build_run_id": "48218769295",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6206747,
+      "sha256": "f4f4d973ad1b2ace0003f685296f34b13763f84033f49eb698591e6a924f7822"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5820718,
+      "sha256": "b11c5a6f1a32c57ee7043e6aa7d6a0feca0e292e5726b0ccfcedd940441a2842"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6174699,
+      "sha256": "4fae7735009df633566b05eb720a232352cbc56c0eeeda328fc99be3bf7d8689"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5844595,
+      "sha256": "5358476cf1fad291361a55bec971773f50e3c795c61394ee5cd2ac45fc33e01e"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5583424,
+      "sha256": "e5136962fb0e63a0c2c8813ec1aee4ff8a0192bff5e8b59d987ebdb5a543dfb5"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5921712,
+      "sha256": "8d1997ed7122fa49f19fbb1cbbb7af1ffbb64a09dc511c18f87d10313491e862"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6301878,
+      "sha256": "6c79bcade3374aa507c8a1820407690b0d91d738ffb1267fc1a166ac24050257"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5644311,
+      "sha256": "ebcabb9ab58c688e07ae3690a4564b04c8f6575a753dd7ab17836c2c51acd159"
+    }
+  ],
+  "release_commit": "00d913b24d7b1c597f8dfcc58f55ab87a4a5f4e1",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "anexia-dns",
+    "access_provider_type": "anexia-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.anexia-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "anexia-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Anexia CloudDNS."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Anexia CloudDNS",
+      "description": "ACME DNS-01 via Anexia CloudDNS."
+    },
+    "zh": {
+      "name": "Anexia CloudDNS",
+      "description": "通过 Anexia CloudDNS 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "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"
+}
