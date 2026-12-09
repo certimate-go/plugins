@@ -1,0 +1,100 @@
+{
+  "provider_type": "webglobe-dns",
+  "repository": "certimate-go/plugin-provider-webglobe-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "8093b1fc08ac17507c0b8abb8c8d5d0341bd6f68",
+  "build_run_id": "48226206638",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6198665,
+      "sha256": "25a41732f26c2dc65ae8030f9b1f353ca96b36d6bc5de85cd78f393b5d1a044e"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5823733,
+      "sha256": "5bc215ef5517c27a1e16323d89b3fb6a541a9927c8c9533de5bf975684a062e5"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6176423,
+      "sha256": "39b72aa80d50c7a66f2647ccdc0a1e283345ccc86a0963403d4a34c01712b776"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5859117,
+      "sha256": "b7ca22de6e391d15f4807e34a849ef249bd87a9a7e5535fe066c88217f3acb13"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5588345,
+      "sha256": "47777a3880d6da53ded134acf886fb94a0b57cca8d5b144b610caba8d2b05ef8"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5941043,
+      "sha256": "ea3daec6dfb9df8f1757b4c26132b1e9a1594b8d5837e438012dfe1a415c769c"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6318704,
+      "sha256": "800bd01d76a9feab466ed842f244f606115195382645e4063203ccb336f7e109"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5650937,
+      "sha256": "2f9bdb2f9c1a771cf59879047b39a6e84c6a7b23197d6648627bdbfb70d7e4a9"
+    }
+  ],
+  "release_commit": "fbd359ba8ae7512b392d7668fe5cf810981f211a",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "webglobe-dns",
+    "access_provider_type": "webglobe-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.webglobe-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "webglobe-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Webglobe."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Webglobe",
+      "description": "ACME DNS-01 via Webglobe."
+    },
+    "zh": {
+      "name": "Webglobe",
+      "description": "通过 Webglobe 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAIyklEQVR4nO1bbWwcRxl+Z/bjPvx18Ue5lBTXiaO6xA2VoBVS/xRFJEItNiLhB+FPaUqQ5VA1CahBJWojihSElKCCCUakDZFaIZWiOmorNSV8SBAKBQTITYPSOHUapXHSxI5r3+fuDHrXN3uze7N7e+eg/lge6ZVvZ+dm5nmed2d2Z89k0yP3Q5xBIeagEHNQiDkoxBwUYg4KMQeFmINCzEEh5qAQc1CIOXT54MquifuKFt+5IgF9hEA35/B+gcFvrsxZewYOb5m9ER3enbsruT/X+zDTza/YqUwflmn5uXPUKj27Jz391F/TbxRuRD8v/W1ypX1RPwQaDLIPyGoso2l+DJL86eGNtx8T9Yh4GLq6+8XxTpNvVzWWt8n8okW29hwYfnk5g/rdzNDHrGT7X5iZzqrOa8WFf2vFhc9/5iPHzi+nn4njbw2xa/TFoPMoxPDQwBecz/XIlxlASuPtHQZ7afpLR+5pdlDH2WimlFk1GUQeYSda16NAWHc55PkCmSAmJxiqOixHhiaOnXYEokhKRR6JY4jPiO5bM0ebHRiUS08Cs9pUp4hdcoNretap23Q/5ICn7TARjr81RLWVmX01bVQI+8EBVuM80eiY0FHOyKi/XJD2g+YXR5vJAsf9Iqyp6ScoGwrkQdqZhLtUrssoMeIEIq3xpxodmN/RQOJWyQnVd6L1Qw6QBACGCkIE8ZflyBDF6zsK8WazwHG/rWVETvMg4kw3q4Mt5Dc3kgXoPkDV/SAh/CJQnOFVDfqJy8ClMuqSx/tv+XJYHddx32fCWVa/NqOcmKNc+247dTKCXivAG/VcFyjaS5FJwIbIK0IuPwadHSQ03f0Ds4pO2EZyJ4pYr4sXJk/dSUy+hpg8sI5KCKLDBE3o5KAoqEdcPlZNnjJw4N8d3PxVccw7M0yQrkdcgJbzWbxpqtePPkWfcNswuRv1hLBWsyco3tyUGZkKI49IaN7ylA4b/rXt1wNBA3Pu6NB9AUUWeAZmFYHrtbmKWRD2vUenfjFAMmxY2Wa4EGc3D378n86NUM4mD6sc97suUKhMmF0t9MdBA3t19f4RSCc9pO2bbmJhrsvuO8d2CbTC9ezvL2zcGtSP636CL0VUIQy+C/84AmAWEIApmbTfcT95/EtoSBZQcDpwRBAhZYE/3f3EPasFZ08GXvt+96MJcVY8D1Bx8t2c103ZcT95GasydKfSfcb7PYW5AkcR7ERrdOIVMDPVp8qCpG0/BEEIEUK47xFgYGzoYEoH5ZKIxFXknXM2bD+97VcrlO7LEJdD30rlqFTEnaasohNWa/ej/qc9lqejYde5SgheIq77NfsB5xers2k94ogyI070ZPT9osxZHk2jH5LVmxoP0klitXS5hINvjpaICxjzF9efeOeznxTHxOCPyfUjCYFzxm2lg55+wMO4dASzICpxgQ/KZLtYr/9z5vq4ewJFEELIglSyIApxAa6ZoGn8edd9u/Js4SMdJgS6v+/mbYcDBRg4vGXWnwVhxGUc/dbeEXSfE7Ku5qRfhEoW+KEi7pASt9Hc6sMscN0XRBWEVUKg+/4NF1rzzULpyArTOxeEES8y4sQtabbDdT9hLIUKlazg/b1cEA5yXZCX0VW+tmtBp9tqKiLZECEw/O4rBcAsyNvwS3EcRByBxBEJyuHPl0lfjfthQnS2E6ulu67rfmyl01tbGEsSg+M8AFGFoCk2ptpuo6rOcQ8wiuvysf3eLAFDAzciCGEPrOV+kkHEHVhFeLzwBw+JqELsW/vgN1VNUlUhZkGbwX9Wj7hAweYAc4vewjAhKmKQbOcpTvRzLpkQ4ogRfgZaNVvpfpgQQe6HbotfmGMH6xEXuDQ9D2DqS+GHSghEwgA+nx8DQr8T6DoSF5dIRPdVZbxMvhc0dhp04hOHv3gasyCMODrvuD+fqxZGFIJw/uamqT2H7l11/Dk5C2qIV4DutyUtx30/woSgGh+7/1OD7zX1YmTh/NzRMOJJjcDMxRyAoVcjohCO+xWwVOanHuKKp8IHzMlQwkHlBU37eRhHGnay9/kH/tRC2Qk/cfmY532zeJAQshhlG/ZOvvCMOMQXIp42FO4P8pma8YUJQdMM7HPGBD7yLuvV2NVFtkMmjq4LXHq/FHyd+4VACCFaEnvlSQk/22nvvb7ThJX3um9IUf+6dzY86vGj9SrgXNBlcE8WuFgsAOgScdUyqBBi0x+/XvN4688CJF/WU477d+iXagcWIgSSp93sZD33I78clbfNBGauS8/LKIIsBCJYiL2qPjALOuzSc7Lz+Fe4H7jMKYTA9M9dMmveQzQtQM+B4ZflLHCwWARi6E40IkTvbV3VbTIfLq/59Kggj+4/pF2AO1LeCTyKEKSDR3K/odfjchZcyeHrgSoiC9GWGg97y7yRjs2lieZmQfXajzbjL9UFKP0j8f2ovGjUipgFs0XyNn5mZZtwUwcMlRCuGEKIihi9Pea36/Uz2/5Rt47HfSQrIkwICm/LGx439AcS6zL8EX+ZSghlViTNUPcF8NU4ZgGmPzGwHUWlECHKp8zd0RlBYwLIWUB8y16YEIhsT/KHUfu5anR63/BGFILbpCH3m/qJTDYFP6GGtrSjY2jRhNC1cVxOo/ax4dbX/n5z4uorTnsGsKhC8AKJLHLTApz/0avP6Bo5K0SQhZDFEEJgNOK+wMjcm4/J5GUohTBhWrXhccMF2EjH5jALnC8bGpeFWBqcV4h1K40Tjbgv4CxjOfI6fkYhVGLIQrDL2g+a+X0RhSaAW+iYBW4jAUKIW+lm+sBNVvsdfYtcFiQEADl5X//6wPuL/8nP5LKkdLcsgl8IXrYh267d3oz7CHQTH2NzUwl3K1wlBC+Tk4+nv7ahWR602S/iknbv00NrV7WS3QMd/LeiHEXhC4Xx3nbS2Sx5/6XQ942z3eyMfggseNc9kSOv21e0HZ/rvvOe5fy0jvz/f4ZiDgoxB4WYg0LMQSHmoBBzUIg5KMQcFGIOCjEH/bAH8GHjvzeNh4K0H59WAAAAAElFTkSuQmCC"
+}
