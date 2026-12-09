@@ -1,0 +1,100 @@
+{
+  "provider_type": "ispconfigddns-dns",
+  "repository": "certimate-go/plugin-provider-ispconfigddns-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "a78ea7e26a248c11e21e9e23d6d6c19801844a89",
+  "build_run_id": "48220977711",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6189394,
+      "sha256": "47a3372d7b24c6ce217dfa08de871c49eee0e73979b205fe21a44ac9e7007676"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5806833,
+      "sha256": "d37f12050553aa2751dda8ef2c08df32968392d0497b149473ed121b6497a398"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6190932,
+      "sha256": "87c6feb88eaca6c7701c4107d08f29d85921b981ef59b92f57ecda959f996503"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5841696,
+      "sha256": "c48359b6ad5e49e91e75983b953a6cfa9022ff6f5153079d7a92ba38ceeb4dae"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5592847,
+      "sha256": "2ac18e8a3b3666108ca96171f1453d5bae08b9e14514918642757008ccb77ed3"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5933780,
+      "sha256": "eb6a1d1622144c971b3704caa2d28c480ffdc1fe960addfa03193f2483631d3d"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6301513,
+      "sha256": "f5ede6fb37d4889e9f287977989dc851001154a297ad02476f5413ff09265110"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5658717,
+      "sha256": "776808e4a06606318b89b30fcd45bac9a66ba27e82c28b041f443594e27d275f"
+    }
+  ],
+  "release_commit": "a32cc9955731e81a2efdbdf67269223166828e5a",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "ispconfigddns-dns",
+    "access_provider_type": "ispconfigddns-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.ispconfigddns-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "ispconfigddns-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via ISPConfig 3 - Dynamic DNS (DDNS) Module."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "ISPConfig 3 - Dynamic DNS (DDNS) Module",
+      "description": "ACME DNS-01 via ISPConfig 3 - Dynamic DNS (DDNS) Module."
+    },
+    "zh": {
+      "name": "ISPConfig 3 - Dynamic DNS (DDNS) Module",
+      "description": "通过 ISPConfig 3 - Dynamic DNS (DDNS) Module 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAEk0lEQVR4nO3dMW4bRxSH8UcjvVV4Kw8g3UAC9gCmbsCcIHKTJo2SC0S5QKAUadxYOYGpE0TqvYh8AxLYbhvrBAyeMlQkWabI/VPct+b3K2wBNs2F+WFmdndIDmazmQFtvWj9SICAoCIgSAgIEgKChIAgISBICAgSAoKEgCAhIEgICBICgoSAICEgSAgIEgKChIAg+W6Zv1QV6cDMRmY2NDP/+aX2tAjq2syuzOzCzMZlU/vPCw0W7YmuinRkZidmtrvuI0UvTP31L5v6bKWAqiLtmZk/6M1zHyF64dLMjsqmnjwZUFUkn6bGTFN4ZHobPpzW7i2iqyL5Oudv4sEjvIl/ciNfjkB5oeyLJ+LB0iPR3RHI1zzEg6d4I7eL6puAqiL5mdb+kw8F/rOfm7kdgY7z78Cy/BKPDT6+eu2Log9LPwz43/c+At1bVQMrGHlAft0HaGPoAXGbAm3tcjcez383/it+zndu0X+nbS/jKAFdlU3tV67Rc1WRPrd9LFMYJAQECQFBQkCQEBAkBAQJAUFCQJAQECQEBAkBQUJAkBAQJAQECQFBQkCQEBAkBAQJAUFCQJAQECQEBAkBQUJAkBAQJAQECQFBQkCQEBAkBAQJAUFCQJAQECQEBAkBQUJAkBAQJMqntK7F73++O5p/cUcLx7/89CMfNbzNAZnZnvDdrDtrPhasiCkMEgKChIAgISBICAgSAoKEgCAhIEgICBICgoSAICEgSAgIksHHV69nLR97yJfufhuqIl203RHBCITO9gMdVEXSnh1zk7KpJ7ZGVZGGm9hXpUxhWL+pmfl0Mi6beqz8Q1WRNvK6MoXFsmtmP5jZh6pIk6pIbbf6bsyLXD1ixvS+KtJVVSTf9hvR1APiTCq2fTPziA4sngsPSJprsREv/cUKGNF4MJvNfME1yUMmYrv2d7GUTf05wCL6umzqnfki+uSZnwzrG4mizBin/svNCOR8sZbnW8R3+NRdgGcegaZlU+89PI0f5SES8Z10/Pzeit0LKF8J9auXRBTfmw5P7d+WTX316IXE/AdE1A+jDT/fdY7nbOGV6ByR132+0cPDqla516X65M/3MJ6v3srw08Syqb3wQzO73MghIuIHS0zzqHNwd9pa+m58XukP83w7ytXvCJ+mgfh8wPBYLpa5oXt7Go9uVEXyM6pf2zy2bOqBdYy78ZAQEPr9CWXKEM6+7O4xAkFCQOj3FCY6WnHzeERD67G+B+T7h7fVpQUQYQpb69tZsFkE1F8TC6DzgDgNby3E/1vnAWV/dX0APTS2AKIE9MU2ASx0vszG+q0JKE9jIc4qeuLUgggRUHbc9QH0xB+R1o1hAsobln7r+jiC+xRgQ33s/UBVkc62/ALhoj3Jvq001PejhRmB5sqm9k+k4Kzs8T3JoeIJGdCdiN7y7pAb51HjCTmF3VUVaScvro/z23q3yaWvdyItmHsX0IOQ5pv6la/IjGyab0+M8yeUhbhV8U0EhLhCroHQHwQECQFBQkCQEBAkBAQJAUFCQJAQECQEBAkBQUJAkBAQJAQECQFBQkCQEBAkBART/Av18xUT0yhPFQAAAABJRU5ErkJggg=="
+}
