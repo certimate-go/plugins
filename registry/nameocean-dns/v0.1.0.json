@@ -1,0 +1,100 @@
+{
+  "provider_type": "nameocean-dns",
+  "repository": "certimate-go/plugin-provider-nameocean-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "4ff131b20ee5eeea7fc528a9e45a0b3efc5f87c8",
+  "build_run_id": "48221698695",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6207830,
+      "sha256": "ac69b749a58ddb4180c3a883e5468db50bda27b43c5acbd5f929b6bf0b232e58"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5826135,
+      "sha256": "452c1c5d0c80b45788b93561f84f16d7728faa44e9853432da8a2420af9f2839"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6178141,
+      "sha256": "1b1daa8e4656e06915fb0b84fd1d578611de8e98ac0f9114232c64d647185d3b"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5824634,
+      "sha256": "a4050f4eb2e6903cae791c841c57c1343a4f4d195bcc09c1aeeec59c81992f5d"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5576443,
+      "sha256": "92d3e25cf1af17d50bb289181cb9b86c44763b00f7f312ea067e2a1c49876058"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5933309,
+      "sha256": "44769296fd0c3e9bd9491cad780177120a1c61ffc8f7fbe63cc3b9b5804f1ce9"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6305233,
+      "sha256": "a2d5d7c739390b39e38ccd66cd0590270b4805d9b8504f17e569ae9566d04c1d"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5654096,
+      "sha256": "6ff5561b650b01cb5c8d16dfc4c7501cd02b072aaae5f00c851fe5da8c9ebf96"
+    }
+  ],
+  "release_commit": "bd633027e70399db8be06321937b3f66c3610062",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "nameocean-dns",
+    "access_provider_type": "nameocean-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.nameocean-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "nameocean-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via NameOcean."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "NameOcean",
+      "description": "ACME DNS-01 via NameOcean."
+    },
+    "zh": {
+      "name": "NameOcean",
+      "description": "通过 NameOcean 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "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"
+}
