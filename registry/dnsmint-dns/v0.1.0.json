@@ -1,0 +1,100 @@
+{
+  "provider_type": "dnsmint-dns",
+  "repository": "certimate-go/plugin-provider-dnsmint-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "4ac97ace58578568194ec91918771f3990fe9f5f",
+  "build_run_id": "48219526131",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6167391,
+      "sha256": "9b2d633a527539dc9713cf82926c4067501e07179e07b47c452e5f15c7ac41ef"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5795162,
+      "sha256": "3c8face58a317e18d10e6c20a53034c97e19058721c0dd8fa91a0460c5c8199c"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6172640,
+      "sha256": "87f0bcb2536e61dbd11e5f51af50253a46aad0725290a47cdaee3f097ca0c701"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5826093,
+      "sha256": "defb6d0789787fbee006cdf7dd2b27c50f19748382d8e4536f31b73c703f3f42"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5564288,
+      "sha256": "ee4b84d57be3e2a1c5c4494a7dbc3d0e10ab2cd1cae20c0f40025a80c97ca21b"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5903498,
+      "sha256": "96e0915d20692e2c2c0c092fc290504fbeec1784b5dbc917805bcfa91888c558"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6309831,
+      "sha256": "60e8196ae335c2ae459dd3d9d8cfe32857dc6958104e115e86ca6974581ef9f9"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5648050,
+      "sha256": "1c5477bb244a14cd2123fe0fd2ec9c18f4425743c7a947c0c06f9f90506691a8"
+    }
+  ],
+  "release_commit": "dd930c10e07990298c5be35bed479cdbadad754f",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "dnsmint-dns",
+    "access_provider_type": "dnsmint-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.dnsmint-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "dnsmint-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via DNSMint."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "DNSMint",
+      "description": "ACME DNS-01 via DNSMint."
+    },
+    "zh": {
+      "name": "DNSMint",
+      "description": "通过 DNSMint 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAADdklEQVR4nO2YXYhVVRTHf2ufM3caTfx4cMqXwKbCmTT8gAp8cAxfKkWCizgPOmMj4tMgQjFRch5qJCgRehGE1AhjbB5sVKSnMWIiMgxSp4g+8GW6zgglfoz3euesOIrJ8dx7zzl7zHvH7u/t7r32Wv8/55691z5Qp87/G6EG+PHg48sd0RdR/y834375TMfopWlhYGgId/6Fxz5SdNsdLQLjiGxu25w7WdMGjhzBaZ1o/gSlo8R0wahuaO0aOxqXx1B74gMyvkj/yIH566k1AwnEpzJhalR8YhPl3wFv/RwKkwvx/dIx4k7QePkXvFNFEqCKjBxs/kyFDaSnoMhriztzJyIyIqFvrFtAg+5HeTlB4muI7uK943viAs8dau5G2Y89VyYNLc9tujhW/i/keQZX+xOKD5iJyof0vtoVG6m6iakxy/V1zb2DYQP5758HVqZObaQnLkSQOUwVlXmR0uEqZpFdYtrig2TYKvddVNQZjjGAix2x6/I+u4CcZX4E2de6ZfRM1bbRZVty47467cCf6VfrwEQ+11P1c2BJ1+jPvjqr05nQgRv5sY4V27hZEydxOhNaUXzVeqFkJnRg/ImxjZXEV83AHROCrCn1YovSH4hvbyf2lA8b0PgFZbBa19aZO1/wZUmwwwicFeUrhe7WzouJxEe3P9ER1EaKnGMKuxOwPTTYmXx9+Ak0LP8O5OvUKpS9VAkT+uV5PrhBtxh0fUmexVWEHewePESVkLIzb2Zn49x48n6103Xq1PlvkMiIl81wM/8OqhuBhRVe9AnQH8C8Td/gUNkKvWtfB3oQFlVou4soPyGyl77Bj6dmoHftYYRAfFJ8jL7Eu8dPRWbeWrcT9IM0ghDdmeSO/W94uOArz4I5S3qG6TsWvop6q1wKs/6+dW9Ox1UyV+Ym3Z7v6YXMUuxYFhnJz37aQnzAoxRnPkVCwgaMNGFHdJ0WbXNBkRlJQ6vWTt8vDNMcwzTHMM0xPFQGfN/qPlby7mCMbS7SrA0bcOQ3y5K/RkYmHwly2ZhQMs7vdgZcvgX+SF9TDkeG3v/8MsLJ9Kk4gXc0OMFtrpTHruP72ZQmPiXT2FdyRhu6Qb9JkWuYwuTWFPFlOs0d2Saa8i+gfgvGlI5RrqNyht1fjFSskM06tBRWINpW9uOxBt2onKdx6enb9/I6dXhQ/AMx/jhJ3gBlVQAAAABJRU5ErkJggg=="
+}
