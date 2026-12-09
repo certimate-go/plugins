@@ -1,0 +1,100 @@
+{
+  "provider_type": "ispconfig-dns",
+  "repository": "certimate-go/plugin-provider-ispconfig-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "b3acdeef28ca01859fa00c7d01158fe75c2d3dd4",
+  "build_run_id": "48220575625",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6188252,
+      "sha256": "1d8253692430314f85444f6894c3f1bcc8d7def00324ad73eee572169a126a1f"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5803692,
+      "sha256": "676ff23cdd41d635ed74cf06bd0f34297a2b1c87c911d2aa89d10f5478197fd8"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6170859,
+      "sha256": "1b187294d76ad937cc4b2fc71d06aa0a4d4f44327f590d25e8aa5bdc944a4e73"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5821350,
+      "sha256": "c55c8a35764827b5139940aad3d80fafcf4f6c61be9ad764088f4ff72b623356"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5566540,
+      "sha256": "e79dd0d05fc3e885eb84ffb055224c5111c6c1c9f4c35a8b9bcd631d34c9e865"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5923928,
+      "sha256": "0ea0e829633f16b1963c1bbbb5457002b05a2258e8682b887820a2423ae22ece"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6298805,
+      "sha256": "4cc86f6b2f929d67dba0eb40de2c79209a757b0fb02047c99ff7158671f3dc20"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5655857,
+      "sha256": "d2a1c2b38a3e4af46e7ad5c32b01a8ac7e3a6777698516250b657d32a242be1f"
+    }
+  ],
+  "release_commit": "5f10e45010dd014dfe953dbd1057ef1bb168f811",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "ispconfig-dns",
+    "access_provider_type": "ispconfig-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.ispconfig-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "ispconfig-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via ISPConfig 3."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "ISPConfig 3",
+      "description": "ACME DNS-01 via ISPConfig 3."
+    },
+    "zh": {
+      "name": "ISPConfig 3",
+      "description": "通过 ISPConfig 3 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAEk0lEQVR4nO3dMW4bRxSH8UcjvVV4Kw8g3UAC9gCmbsCcIHKTJo2SC0S5QKAUadxYOYGpE0TqvYh8AxLYbhvrBAyeMlQkWabI/VPct+b3K2wBNs2F+WFmdndIDmazmQFtvWj9SICAoCIgSAgIEgKChIAgISBICAgSAoKEgCAhIEgICBICgoSAICEgSAgIEgKChIAg+W6Zv1QV6cDMRmY2NDP/+aX2tAjq2syuzOzCzMZlU/vPCw0W7YmuinRkZidmtrvuI0UvTP31L5v6bKWAqiLtmZk/6M1zHyF64dLMjsqmnjwZUFUkn6bGTFN4ZHobPpzW7i2iqyL5Oudv4sEjvIl/ciNfjkB5oeyLJ+LB0iPR3RHI1zzEg6d4I7eL6puAqiL5mdb+kw8F/rOfm7kdgY7z78Cy/BKPDT6+eu2Log9LPwz43/c+At1bVQMrGHlAft0HaGPoAXGbAm3tcjcez383/it+zndu0X+nbS/jKAFdlU3tV67Rc1WRPrd9LFMYJAQECQFBQkCQEBAkBAQJAUFCQJAQECQEBAkBQUJAkBAQJAQECQFBQkCQEBAkBAQJAUFCQJAQECQEBAkBQUJAkBAQJAQECQFBQkCQEBAkBAQJAUFCQJAQECQEBAkBQUJAkBAQJMqntK7F73++O5p/cUcLx7/89CMfNbzNAZnZnvDdrDtrPhasiCkMEgKChIAgISBICAgSAoKEgCAhIEgICBICgoSAICEgSAgIksHHV69nLR97yJfufhuqIl203RHBCITO9gMdVEXSnh1zk7KpJ7ZGVZGGm9hXpUxhWL+pmfl0Mi6beqz8Q1WRNvK6MoXFsmtmP5jZh6pIk6pIbbf6bsyLXD1ixvS+KtJVVSTf9hvR1APiTCq2fTPziA4sngsPSJprsREv/cUKGNF4MJvNfME1yUMmYrv2d7GUTf05wCL6umzqnfki+uSZnwzrG4mizBin/svNCOR8sZbnW8R3+NRdgGcegaZlU+89PI0f5SES8Z10/Pzeit0LKF8J9auXRBTfmw5P7d+WTX316IXE/AdE1A+jDT/fdY7nbOGV6ByR132+0cPDqla516X65M/3MJ6v3srw08Syqb3wQzO73MghIuIHS0zzqHNwd9pa+m58XukP83w7ytXvCJ+mgfh8wPBYLpa5oXt7Go9uVEXyM6pf2zy2bOqBdYy78ZAQEPr9CWXKEM6+7O4xAkFCQOj3FCY6WnHzeERD67G+B+T7h7fVpQUQYQpb69tZsFkE1F8TC6DzgDgNby3E/1vnAWV/dX0APTS2AKIE9MU2ASx0vszG+q0JKE9jIc4qeuLUgggRUHbc9QH0xB+R1o1hAsobln7r+jiC+xRgQ33s/UBVkc62/ALhoj3Jvq001PejhRmB5sqm9k+k4Kzs8T3JoeIJGdCdiN7y7pAb51HjCTmF3VUVaScvro/z23q3yaWvdyItmHsX0IOQ5pv6la/IjGyab0+M8yeUhbhV8U0EhLhCroHQHwQECQFBQkCQEBAkBAQJAUFCQJAQECQEBAkBQUJAkBAQJAQECQFBQkCQEBAkBART/Av18xUT0yhPFQAAAABJRU5ErkJggg=="
+}
