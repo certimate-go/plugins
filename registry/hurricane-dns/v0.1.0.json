@@ -1,0 +1,100 @@
+{
+  "provider_type": "hurricane-dns",
+  "repository": "certimate-go/plugin-provider-hurricane-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "02d59566953fe198ff7387a5533adab1dc1eeec1",
+  "build_run_id": "48220965314",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6180234,
+      "sha256": "b4af6c4c5c7206c3e3291ca739a9192e590817cf728566373c53cfaff289689a"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5802008,
+      "sha256": "e5b4f0318d4b27821214572840d16d4b1b0f37ccfe486f3fee4b58ba472ba988"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6176800,
+      "sha256": "4e480edcd88709bb3889d1d442b0cdf5a9a3ee3fea0c7c71962b6e2d9879d2c3"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5826615,
+      "sha256": "c591f73917c67f6bf828ad2909da23527721101989809e80842a90182eedcd8b"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5567485,
+      "sha256": "028f8b1239766fc0675a20675739f133e0a205b36f504c669f10218c598d28c1"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5934160,
+      "sha256": "a7066ba69e2515d5a4e7e00b9c013b06494d145206aa27c73352e26fa92d675d"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6301236,
+      "sha256": "e15a931f05891f25f72c60963d072adb852725de6aa8f517149614dd792ddf3a"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5659074,
+      "sha256": "35ace30e70a8d3ef4a6ff44b7c4f043718285872bb6a850714ea186fc98bfece"
+    }
+  ],
+  "release_commit": "63d24a499d554a25475f55e701b84c4a472e9a1f",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "hurricane-dns",
+    "access_provider_type": "hurricane-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.hurricane-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "hurricane-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Hurricane Electric DNS."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Hurricane Electric DNS",
+      "description": "ACME DNS-01 via Hurricane Electric DNS."
+    },
+    "zh": {
+      "name": "Hurricane Electric DNS",
+      "description": "通过 Hurricane Electric DNS 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAACWElEQVR4nJVTX0hTYRT/3ctcPZTUxCiRrLHsYcKK9pAWg/QhYoN6kMyHImTR4D4YhITQi/lURPXQHyhYD+uhhY25WhBY5sscBRLaFLuV10lyc8wV6+Z13rsT91OHdyXUgR9853zfd87vO9/5cbquE1aMiDAyNoP7j4cxmBSRns2B4zjsrrWhpake59ub4Ny7g8VWjVtNoPwqoLOnD/0DH3CurRG+Ziccu6pZ0skvc+gfGMPDvrc4fcKNa93HscFqWc6g6zrl8wt0qPUGHTt7l+S5H2TE/oaZr1nytN2io2fu0MLCIovxRoXOK09RuWkjIvc6MJEaQTwex/z8PNLpNKLRKEZHR1mxmu1b8CIYYGwvX48zdnj3XiLbvkskz31nGYeGhsjv95equlwuUhTFxGQqnaHKhi6a/CwT/yCcgL+tEdVVm1mViooKWCwr7wNgtVpNvmE7a7bilG8/gk+SsAwOf0LwarvpgCRJiMVibJ3L5dgzjM7LsgxBEACOg6+lAb23XwLW+gskf1umbyCRSFAgECj5brebVFVla1EUS/GJj7O07UA3mbkBWFpagqZpptj4+DgURQHP87Db7aY9vq7GBlHKMKdYLDJ4vV5GvbwPrOsrJk5nUFdrg+VIowPPXqfQ5LazCh6Pp5wUHA4Ha24+n0c2m0WVzYbnr1JoPrjnz29cC0mSyOl0UigUonA4TIIgUKFQMH0jNE2jjq5HbApVtbDuFK7ip6LS4dabdLE3Qsbd/x/lk+ZRXiOmRXT2RJhoTGIqEian1hdTKUG5nN8kRUz/g5x/A+5iAYK5fBAXAAAAAElFTkSuQmCC"
+}
