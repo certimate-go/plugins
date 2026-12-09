@@ -1,0 +1,100 @@
+{
+  "provider_type": "loopia-dns",
+  "repository": "certimate-go/plugin-provider-loopia-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "5f24f6bf2eb35f67981e714fa11926a94f82ffa0",
+  "build_run_id": "48220920073",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6269400,
+      "sha256": "14f643432300fad454182326dd42743e1a37d254e86153721a41fc1d8dbef9bb"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5878403,
+      "sha256": "78b2653a11e315808dbcb15cd015ef13ac45bdf7d5ab496b5fb6db98f1769a7e"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6242286,
+      "sha256": "0411e5f0cb442d6b30be8d7bbe1920cbfa0fa36141c0889ffa4fc309c656c48a"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5885038,
+      "sha256": "761ed297438546deb92e5eb636cfdad73115b7d3409dbc91afee9bce74f2c527"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5633567,
+      "sha256": "93f24522b956a47bc9654c9589dfe480bbeebed632e677dac61e139e328d4fb4"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5982097,
+      "sha256": "c4934f397be8a00c34067f430ae4ce6da5e7d040a416fe3c877b53131eb3bead"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6388764,
+      "sha256": "7a9366ed55bf0b33dcaf68e5f0469fbd583505abc03b0917c9840cc6542f1d2e"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5711915,
+      "sha256": "b10c9390f1418baced6015df46a0c30c9ab4229faa5e16d1f5b94b0eaf3525f4"
+    }
+  ],
+  "release_commit": "eec1a032ea6c5eec028e2a3f74c297e0353bea28",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "loopia-dns",
+    "access_provider_type": "loopia-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.loopia-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "loopia-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Loopia."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Loopia",
+      "description": "ACME DNS-01 via Loopia."
+    },
+    "zh": {
+      "name": "Loopia",
+      "description": "通过 Loopia 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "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"
+}
