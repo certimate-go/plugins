@@ -1,0 +1,100 @@
+{
+  "provider_type": "glesys-dns",
+  "repository": "certimate-go/plugin-provider-glesys-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "4b74d43d805834181220e58d1bf5f4176ea34af0",
+  "build_run_id": "48220076736",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6183388,
+      "sha256": "a8a111b50cb0e7aa5652665dd8a19d2f5e949ac57b0a95988dadb472490866f6"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5812731,
+      "sha256": "00fb30c8a9ff33bff44f5d4f8bbffcad72931e2ac6ac76c11a0b88e51c993552"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6165031,
+      "sha256": "ec3b2cb10abf7b1a17a022b15c7f4b7afff0cf7cea1cbcb91fbf62ad34dff134"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5849333,
+      "sha256": "a9586660306827b8d290dfe81314889e74b16c2d91b59af4a814e43ed2c8c04a"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5582514,
+      "sha256": "b6d83234280a7961ddf030fdc8aba1a4d18406425fdc0c9724a7fa55f09226f5"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5916328,
+      "sha256": "093984cc400b9e519a68e8c60dd04f31bda2ed7bba4b6af9d752709538b9a5b2"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6316129,
+      "sha256": "864ab613e6f0ec30a84a90c5a9bf10fbcb4dfdcb093a41b6deae17ff0bd1cb4d"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5637148,
+      "sha256": "e149546a5de969ba92a288b40f16fc83f4bdb456211886b885212dd6fdc22bc9"
+    }
+  ],
+  "release_commit": "4c8ce33e34eae6a6ebb5515b2e00e681580ac8aa",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "glesys-dns",
+    "access_provider_type": "glesys-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.glesys-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "glesys-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Glesys."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Glesys",
+      "description": "ACME DNS-01 via Glesys."
+    },
+    "zh": {
+      "name": "Glesys",
+      "description": "通过 Glesys 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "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"
+}
