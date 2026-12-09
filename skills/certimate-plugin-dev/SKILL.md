@@ -33,9 +33,15 @@ For purge, use `ExpirySeconds` as the host's expiry threshold, paginate listings
 
 When migrating an existing provider, preserve saved provider and access IDs, JSON fields, defaults, and behavior used by existing workflows. If a DNS provider gets a new canonical ID, put its previous DNS provider ID in `provider_aliases` and verify it still resolves. Core-only migration or registration changes need a concrete compatibility reason.
 
+## Add the provider logo
+
+Every plugin needs a logo. Use the provider's existing artwork. Start with the provider's official website or brand assets, then search the web for a copy you can verify as the provider's logo. If you still can't find a suitable asset, ask the developer for the original file. Do not draw or generate a logo or use a placeholder.
+
+Track the image next to `manifest.json` and set the manifest's `icon` field to its filename, for example `logo.svg`.
+
 ## Build and verify through Core
 
-From `certimate-workspace`, select the actual provider path and build into a temporary plugin directory. `make dev` uses `jq` and runs a read-only Go build. It stages a package containing the manifest, executable named by `binary`, and any declared icon.
+From `certimate-workspace`, select the actual provider path and build into a temporary plugin directory. `make dev` uses `jq` and runs a read-only Go build. It stages the manifest, the executable named by `binary`, and the logo named by `icon`.
 
 ```sh
 provider_dir="$PWD/plugin-implements/plugin-provider-apisix-deployer"
