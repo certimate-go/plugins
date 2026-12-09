@@ -1,0 +1,100 @@
+{
+  "provider_type": "subreg-dns",
+  "repository": "certimate-go/plugin-provider-subreg-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "6dd408b252de33ccd0a6f94f612edc451e0c50cd",
+  "build_run_id": "48224036919",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6291816,
+      "sha256": "57da2fbb9a8a28f63267fd657c8e394622f0684064fb27bbee0b52bd58564d9d"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5915556,
+      "sha256": "6e1f09d9e183d0e7433f236548fe432bb45cbe192be8bcac28572b6d8291a741"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6275947,
+      "sha256": "bde675cc996f9b47a6dfc096ee7068215d439974767d0e507bf6044e97f06d86"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5922371,
+      "sha256": "077507f8ea9f60e584a42f941ae7fe483ef003e3882a0099d2e8c1cdf6feba20"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5676265,
+      "sha256": "4c9cc4c4cbc31d369c8b29f14277df06e83d5557b36321171e899be2c2cb16b5"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 6016471,
+      "sha256": "f6421b7f23f669909b25c1a43a0fa0e7aae129c9981fb094e034c1d9c84d9376"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6420470,
+      "sha256": "af1162d0a9b4d42514e9e0b13a51431e9b6fd617fc28f968b81884a0d6a246d8"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5754060,
+      "sha256": "05084cac4480c1f53d69bf4ee598e08a65e422f29446fff383a090603dae2f00"
+    }
+  ],
+  "release_commit": "9e22511367599ec7bcdc349c94f449ec783b585a",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "subreg-dns",
+    "access_provider_type": "subreg-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.subreg-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "subreg-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Subreg."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Subreg",
+      "description": "ACME DNS-01 via Subreg."
+    },
+    "zh": {
+      "name": "Subreg",
+      "description": "通过 Subreg 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABZUlEQVR4nJXSP0iWURQG8J9mhFI3qkFBbGmopalGlwzukg6uIuFYRENEEUhNNQTRKi2tLRF80vSG0JYgDQVhkxAGTkVcqOgPFOftFb9eo08PXLg8l+e5z3PO6bObqso1XMI7TMmp9O+C/AS3cQ9H8CDggR2SH2ISI3L6qCprWNiZQFVmMIfDcvrUoMH7HJf+HuR9uIuJLnLUKXzvLcAtrMjpeQufwIv/R6jKXpzBxRYe2DjO93JwDmtyetXCNxBxrvcSOIjONjSnt7iCC9sjVGUIx5ofHsmpbtQ/6tfmZaAh7sd9nMAb/MQ3VQmhRTm9bgncxJduB0sYw1k5rTbjO16vK/Oq8gHPEPbnG5fTQexrHCzjq5yiw39XVfbgBk5iFEdxVU6PuwUiQqxrZI6Hl3XOnN4370GO05FTvYGb9Udg67dZnMYhDNdj5A5+4GnMoLWRLYEtoUHERC43vTmA9XozWw5+A9LWY3wo5FH+AAAAAElFTkSuQmCC"
+}
