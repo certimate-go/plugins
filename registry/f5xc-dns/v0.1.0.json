@@ -1,0 +1,100 @@
+{
+  "provider_type": "f5xc-dns",
+  "repository": "certimate-go/plugin-provider-f5xc-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "8f7f52cebdf61834e7fa97423f668710efd41969",
+  "build_run_id": "48220102396",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6190835,
+      "sha256": "1a2658253602557476680c211341b0e1ccc23e02f1b3fd26aa19a7c3401f377a"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5822483,
+      "sha256": "814989efe0f1dc3c885a0c5eac3fd2520df0ac3837ba8570ecdb7ad0a65389ac"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6185929,
+      "sha256": "6df745367afed7dee461b02fb1decbae036bc31a39fbea67b2345f6323eeceda"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5830695,
+      "sha256": "ad1162ec62d73ba8b5818dfaff212cac5778f8f72894ebec464445634d102934"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5583490,
+      "sha256": "5de86670d5edbc0812526b48ffa00b656302d5c32e1f9818f1b357d9bdfb6fcf"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5942251,
+      "sha256": "6167f1bf290bfe745a6a5d269c1dd0cbbcb381367e797a530244098f62521968"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6298476,
+      "sha256": "0765e955c7b45de0c679d541fb9b89cca63a804e7b57e765829aeafd429782ea"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5662176,
+      "sha256": "0374ab6bde7d26ca58f80101600c45c36433682208f6359b24cd504794fef231"
+    }
+  ],
+  "release_commit": "cbd282c765afd7089ecddeda99f7dbc01db7b51a",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "f5xc-dns",
+    "access_provider_type": "f5xc-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.f5xc-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "f5xc-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via F5 XC."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "F5 XC",
+      "description": "ACME DNS-01 via F5 XC."
+    },
+    "zh": {
+      "name": "F5 XC",
+      "description": "通过 F5 XC 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAE8klEQVR4nLVXa2wUVRT+ZnZmp7vb7VPbpkof0BJEtCnQ0NBADRhSCiiGWogS9U8jVm0iivzApiFqmhhjzGKjjT8UHwkxBYkICmJSW6uURkgrRAKmSltqQUu31O7uzO7ONfdOZ7qP2Uehfsnsnnvn3nO+e+6595zhNj/3EpKB61g/scpTIDxhbY63gKjqjMyDqEFNVjkokhNNW8q4ZPQKiQa0He0kvKoNIzwzockzxmflmX4eEP1TeP/Ij0TlA3h+60PcbRFwHesnVFESHGOCEqdE/GJsjwiJVq3DumwxhKUlEEqLIJYWQ7l4Gd4vTyHw+9WEROhCqE4zb3CRMfBBRw/R95nPSIOjYTscj2+CUJAfpZh4fHA3v43pz79i7bR9jVr/Pzeh/uuBOu6G6p6E/9IfUN23WHzsqqviYhJoC1m5vb4W6a+9CEtONmtPtrwDueccpKrlsFavgq26ErBYmOK/yjdDXFSAnNOfxfRC8MY4AoNDoKG6/ZNPDRJC6J7rxp17GpD+coMxOTA0iqn2Q0xWLlwG2g/Bkp+L1IZ6+E52gXh9SHn04TibALYQ+ni7epktPSYEfYAWcIDjyUfCjDP2o9ejVzR6HZP7Dxht26Z1SAZK34BhyyBAXa9zSd21M2qS6vHEVUoDVFxYAGXgEty73wCfnQE+Mx2W3Gwgzcnaluws8BlOKN1n2Rw9KAXa0F3PFJUWRRkg0764BHT3e7/+XtuiJKDbFOh+6J1i2RLz0YrCTgQFZ7dFbY3hfllmiwiMjLHgTARqmxu5u4LYdtRCvG8RpFXlsC5fhmRxrXhtzOinBHzdfZA7f4b3eKcpIY5eoMO5K4n8y69kLvBfvUZu7n6dDOdWkEnXRwnHBycmifvN98hI0Ro2Z/ZZSTj6Y9+6QXNlfS1s66qimHoOf4OJV1qZTI9cKHJ/6mABmAzkM+cx/syeEG8Q8DSreY5+x57A4HDMydRwpHE9+pOFVFmOzHebjTa1zYdltQgDiZDo8jGDraYatpq1mj1VBUuwBgHFPydl4v2lQFCrA+aCtH0vGLKgFRMzXpAV8xlWq2n3+BNaHhFKCiGWFEJYXAxpTQVSVq9geSIm8YUL2D+1LWiVzExukGXcDmhKZmn52y5MuQ6yPGGvq4Fj52OmWZSSo2OCo2PhW0BTqBk4cW5FCb2gKJEbG56Ccu6CyYAgiMfLRJ7maB3EH8B8gh63v7c1wn/lz7B+5eIVoz7gaQE5+yZGEFqjPcDZUpD1YSucz+6IS4KeLN/p7rA+uadPMyc5wYfWasSXfAxkulpg37IeaXsbWRDGQ1jZFgzCe/gkE6ltFgO0etXZmoETxag+ofAe7Z09BVmulrgEHE/XGfLEq60sY+o2efpD87L1gSWQNlabKrDk5UT1TR/sMGSawLLa9pvOpaWd9UEty9468LFRP+oFqqAPdLbuhbUgz1QJrRHoftPMFhwZg3x2AJ4jp5De3GSkafu2jRCKF0DuPW+4XFq9gvX7B4cw9VY7u+4paJkesyi1wApxaYlWxdybBz47E3x+DoS8HFbT8XdlYaKpBfKZfkiVZZDWV0GqKGPnmkuRwKc6wEki/IPD8A/8Bt8PvfB8ccKwEfmxwsUry+cbZmU5HzmIDtADZD5BdUYaNyVAQV0Uuk93Cqor1jeiEGuSfj+YfaYlizv6ONWhK/i/Ps//A6X9cpJxr9SYAAAAAElFTkSuQmCC"
+}
