@@ -1,0 +1,100 @@
+{
+  "provider_type": "neodigit-dns",
+  "repository": "certimate-go/plugin-provider-neodigit-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "d6464e9556215e40aa24b872cd664c903f3e2d99",
+  "build_run_id": "48221968080",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6183423,
+      "sha256": "d3fb74493fbd206df694fec12bd6c33ea9e2c9b7cf542208acd5163e3dccd277"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5825593,
+      "sha256": "b5c993ee8dc748ec69a3f8731e5512280eff0b6e8ce52e7beb427041618c4ea7"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6178354,
+      "sha256": "eb77f115181d22b6f5b4ff87c484fce922175e6b17c3ed30bbe04ccc3918f1ec"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5835669,
+      "sha256": "732adbad78eb1b593314799ced1c659e54cc8ddb2c4b4440324c9463b3fe7c2f"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5586175,
+      "sha256": "3a40182ce7f7aa980a8a09819d3f258189bd69916a1361ddbf4c6b15208b898e"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5936458,
+      "sha256": "b33a80e9ed4994f3ebe231b311d264da98553b053ff5a385390a915ca22906dd"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6305773,
+      "sha256": "24342f64eeb42d7cf54ac6f0fff0a932e6418038deced6d8d1d534870c0fd2b5"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5667181,
+      "sha256": "2946c2a18dc9ecbbf989b7a65c19728b04d3053e67a07ae8ac96e2bcbbf4fe25"
+    }
+  ],
+  "release_commit": "af8ef19fcf344dc7d7b788b881663459bdea1947",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "neodigit-dns",
+    "access_provider_type": "neodigit-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.neodigit-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "neodigit-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Neodigit."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Neodigit",
+      "description": "ACME DNS-01 via Neodigit."
+    },
+    "zh": {
+      "name": "Neodigit",
+      "description": "通过 Neodigit 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAACjklEQVR4nJVTXUiTURh+vm/73FjTIdsiIV2WP4uhw1ai2Sq0IhbiIkKqCxEyMigDIeimG8EroaQLKRPSFDFNDXVYWc6wLkrEnwhnWS5LRQua336cc+fEGUymGdV7cd7zvD/POe/7nsNRSrGZrCCgXIJXJ0JZOjo0ncdLOJqh39kVJ8ctKYe5cBwXSUBAJUMYL3rsf3bR3t9vooTyRqNxoiymcqqlrf0Ei1GpVK7i/LwSlYBWhvlwsghPXCVqXl61Xa/rf/5iH0tm9li1WlTwcJhMGe8ZdrlcqttNnc1Lq8hfI/DCpy6fqbDbbD37N5ZikCePJmxB+RFD4pmwLUiJpOnJYB2hUIUI6tFx9934eMpvjeBBjsF8k209QWRGuhYWFrSLflzgnZjNauhtsm7WyJysnDEtYkNXDxBo4rfHzwpSIRD2O3/6TnINtKO2xlZ7vtByuicNersEXHAG8/qPgU/pFiG3LhPGe5Gky0HsqWrsfBMkRBKtVLqlA9ODh5kjDSkDuciqWosUNp0u5BIMKxQKn+h2K90er4Kf/DCpw3/K8rJfxrRWq/nBR76BfyWQyWR+pg+ZD4zwyUkpTgY4cOuCKEXolI3CRsfxXOj1bZXjEZ+XeLCPgYffuoqqcb/7Dppb5/y4UVHf6Z10o32FIGmVIo5QKAIEurfz3l5RFKN1Cbqv6ig84OboYvqp3uJhSkiohBJLcaPi9e7sCYdj159K4DmelJ2zFsQI6Oa3QTNWfvxyddiZjr1f/pZcetZ6hSUzLGWLFUevuSyipuVVW0H86o7vHDdCKCVrDQ6LPjV1ypJpuBQtxdOwbd1vHMNEoQOfs80w24M+pckThIEQCHIJnLFR6FMJ6GJfIZL1Fy+sAB1b37/9AAAAAElFTkSuQmCC"
+}
