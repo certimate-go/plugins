@@ -1,0 +1,100 @@
+{
+  "provider_type": "dondominio-dns",
+  "repository": "certimate-go/plugin-provider-dondominio-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "6d2038df3de51fc15a2287f2a97848809cef5471",
+  "build_run_id": "48219783687",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6194720,
+      "sha256": "67141231198eb02a465d08d6fc9a83eb5e41efea0aa9e98f0b96f59dc7d7f29e"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5825476,
+      "sha256": "3d1b9715745e19dd48807c0d1987dff0c3f1f6d6120df33237df325f4ed35e14"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6184484,
+      "sha256": "1216a5d9917b46c2dba5505e818a97dd6918527e18e7bcddb008232e2f26a09b"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5846265,
+      "sha256": "ca67103cb23c53842e283491f7d4fc109a2ad731790b73ad47f384b62814ac54"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5585941,
+      "sha256": "9801ba305dee61b1e6930c8cfac4e191fb797feb128317af764c37075210d4f9"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5932527,
+      "sha256": "cdf61b284e192b9cab9fba0b3b0e0d42dcbb9eae045d79e594efa1996611dded"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6317393,
+      "sha256": "b3515f9430dd7279349a8dc5fec61e55aed3e6d078e4a258d011e1ac41bf7447"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5682076,
+      "sha256": "a30330bab08d79b5e20e7f5f8f4c5d738da336528b9afaaac5790aa553da6a6a"
+    }
+  ],
+  "release_commit": "eef7aa394e5ebd80a719125f79e7386c6662a2e7",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "dondominio-dns",
+    "access_provider_type": "dondominio-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.dondominio-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "dondominio-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via DonDominio/MrDomain."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "DonDominio/MrDomain",
+      "description": "ACME DNS-01 via DonDominio/MrDomain."
+    },
+    "zh": {
+      "name": "DonDominio/MrDomain",
+      "description": "通过 DonDominio/MrDomain 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAFX0lEQVR4nLWWf2xV5RnHP897TntvC7eIPwARoxkECRrTKCRiomxL3CabiZl/mPk7BuM/4h/GGFBjovHH3GLMMqeL1mXsD0dGskEWfwHRzhQhWokiVqy2tvYHBUopvb23955z3vdZzjmXAu2F1Ba+N0977n2f532+5/n1vjL6yX0L6v26TYhew3ShchC0XYV9at2uQmA/mnP9m0NTMZWgde1nvjHTd14do4r+1zl5tWbF6y1nJOA+W6ucS6huDog2ZFds7KhKYGznPVpb651TDiiRij7or/z73yYuGbCKOs6p4HxRfdPuvvupyQQ0Vopg7BDYYkI3+X4uRNzTdtfvHjmVgA3AZJF5N0JYhkI/qAHnpi5hCZydmi68FLTcft04AVWLy3fBZXcijX9As/Nxw3vRaCyOBfH66SVCxUMRtNCPujIaf85oYwG77aQUCAQjaNdbSO4KvJVvYC67Cx07jOa7wWlSJlg3WSKLFg8hSx7ELL4fHe1FC4fASXX9ihglF3x020MVAhbJXoQO7IDgCHh1mGWP4q34EzJ7MXqsDS0NHC8mYv1xiWNUOoCoQy6/F9P4AuJlEhtcWKknW1XCMHzuRBGaWrTYj/ZtHS8OmXst3qp/YK56EqlbiOa/Q+NUhfl083ESgh7dk4Zz3s/xVm3EXLIGHe2A0iCIVO2MjC8NYfNvVklh+xpX63uSbGwy+D/dAl52Qh9b3IH30YMfosNfQ3kIXICqQ4t9eIt+jbfq1BZ3vVtwbS+h5SFk9k9ATBqRk3B4uLxRCtt+lRIQg47sxyxbh7d03elnSvkIFHvS/7aUbCr1i5C5jZN1C924tj/iDmyH7Hykdm4laikGh8udUnj/FykB4sIpoaWD+Kv/hTQs52zBdr2Ftr2MRiNJXaVpUUYKUdGc6FGbpAD1sbvXgR07awS8y+/Au2ET5uI1aFhC43njHBlD1qiNUFeReCjVL8DlO4h2reVsQnKL8Va+DHGXhMOJP+NFceIntJYLEmV3oJlo1wOTCmcmsF88iY52I34uLezIxQTiXj1JKimR3FJc91aiD26FsYEZO3dfPIP96hUkc1H6TqoEYaQmyb2NJkja5zJnOfZwK+GOW7Bdm6b/5t/8mXDfi0jDsjSi8f42Il+IQpPMc1dFogCNSkkPu/Ixop0PEP7vDtzg7h/n/Pt/En3yMDJrKYqX7lvxMZwPh3yI+9KcIXZlJHM+ZM7D9W/DHdyJt+AGZOHPMBesQHJLwJ9V3bTnP0Q770dmLU9GPBqP5xPoHQpa/fHcn/k9kr8ya3FCyPZthx+2Ipn5UH8JkmnAa3wCc+H4KYs71ELYfCdkF0JNbpLzcqR81RW85qu1yRE6NVSiVbcoIa0uxI32QMf3yILV4wTckT0E238L/lyk9oIk7BPR+l1Qfqyp/V0/bb8f2WrH1cVganLo7NhrlC6N7Cd496Z0RNddCrY8yTy0Smtn8Gys5KdzYIa97kDq5ycnZfDOTWDzSMOVVZ3H2LonKn069O0L8XOlBmbmn7qLcX0fYjv/jS324s25muSqNwlKy7fQMyg3b96cFpYf14CLD6KZIHMhYfd7ycVTclfhYudVotraJbR2uQ0bmtqbj//mSxy/mcLGrTonfXbxm0/YU6G53bC3T59f/3r7709e8mvEngUO9jTP0D1kaOnwGczrQ+ub2v8y0dIfOAbzcqcazRyOnqM+e/tr6DzixTfgR9c3ffNlNU3/7X01n69eoo0LG0Lia8l0ULaGYgBDYz4DeUPvsMfRotmB6ivrm/afuGhWIzA4Yn/5dlv2r0j2RlGtnQ4BFUZQ+gX2O/hYCT94/I3O9qkY/x9Rkse4KwI1WwAAAABJRU5ErkJggg=="
+}
