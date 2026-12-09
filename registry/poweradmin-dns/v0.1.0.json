@@ -1,0 +1,100 @@
+{
+  "provider_type": "poweradmin-dns",
+  "repository": "certimate-go/plugin-provider-poweradmin-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "b17741ab33c5038e42e490669c6c8825aa1208da",
+  "build_run_id": "48222031767",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6240233,
+      "sha256": "9ff2f31d58c0f85e078cf34a1ff30a0bf90fc3ef4cd8480d26017f8db123cbf4"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5861027,
+      "sha256": "4e239bb7d5714f1bf6cc1ec7cc1951e406d75d6677dff3b3132c6fba9099c168"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6246248,
+      "sha256": "883f0d4e68ae64c9c583e53e6811bef5de66c183a64b7c98c1b42fc825d1e32c"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5895553,
+      "sha256": "cf87a2c7ebc9a5b5839b9a65be5a53551fe9a6707389b4292917f899f7261ab6"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5637052,
+      "sha256": "23e893c3d28ff670725c7087835c13bd4425e679556e571f9789dc44ed81037f"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5974965,
+      "sha256": "54cdc578d1fe56409ae93ef42a71ef85e385e017f7ec62eb848974c8470837e0"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6387251,
+      "sha256": "b8c579f0b22e2ac8ff993361fbc75addae55016b610d40a7591ce3ac9aa8e022"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5715164,
+      "sha256": "761d3ada052743707ffffe0f84a948c900f6ee0a46b8e32ed02288083e7ff529"
+    }
+  ],
+  "release_commit": "ba600fc4352c97f044d9562aaa20ef89a045b417",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "poweradmin-dns",
+    "access_provider_type": "poweradmin-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.poweradmin-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "poweradmin-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Poweradmin."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Poweradmin",
+      "description": "ACME DNS-01 via Poweradmin."
+    },
+    "zh": {
+      "name": "Poweradmin",
+      "description": "通过 Poweradmin 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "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"
+}
