@@ -1,0 +1,100 @@
+{
+  "provider_type": "nexdns-dns",
+  "repository": "certimate-go/plugin-provider-nexdns-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "b268ec002e69990d0cee71831df5f5f6247a17c3",
+  "build_run_id": "48221251314",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6194999,
+      "sha256": "127b33da339d912c4801a94a3e56d241e12263e222419a5f803130360ac5edc2"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5806986,
+      "sha256": "40759acefa6cdf497b1864de252cf891c00364d80efa80a87ed01d050d768c86"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6209056,
+      "sha256": "f1cb93bcf325e05b1c3049e670672bc62fa5233197c4bf104c80c3c68e83df79"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5850100,
+      "sha256": "c9c03b2178d06fe249553802022656f1a447ab3d73c3c8a2b45ec85df2c66152"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5613751,
+      "sha256": "31b9fc56e2175466a9936d40fbc7e6ef359f9a43d9b14253b249111c223e9d78"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5920482,
+      "sha256": "f75b9aca1947b38da198cc3221a4c48fcac6e0ef3305c92a320858afd17b36a7"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6320343,
+      "sha256": "bda5247ab4ade6ed47faa7715e5bb0d7ab391fabcf6dd550f3986ad59200324a"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5652917,
+      "sha256": "d14eca2f3b08afcb2c5eed3a7b071e02f40bbb979525df486edf46e0c515c608"
+    }
+  ],
+  "release_commit": "accc4e7023d41c67d37d8bce2176c87b4e760759",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "nexdns-dns",
+    "access_provider_type": "nexdns-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.nexdns-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "nexdns-dns.exe",
+    "icon": "icon.svg",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via NexDNS."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "NexDNS",
+      "description": "ACME DNS-01 via NexDNS."
+    },
+    "zh": {
+      "name": "NexDNS",
+      "description": "通过 NexDNS 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAgKADAAQAAAABAAAAgAAAAABIjgR3AAADLElEQVR4Ae3bUU5TURSF4VvjJHQazgQTHY44HEmcCU5Dh1E5N5yUlAvtemjF9f99uYRskbX2l92QwG65ud8vvrANvMMmN/jagADgEAQgAHgD8PheAAHAG4DH9wIIAN4APL4XQADwBuDxvQACgDcAj+8FEAC8AXh8L4AA4A3A43sBBABvAB7fCyAAeAPw+F4AAcAbgMf3AggA3gA8vhdAAPAG4PG9AAKANwCP7wUQALwBeHwvgADgDcDjewEEAG8AHt8LIAB4A/D4XgABwBuAx/cCwAG8f+v59z8/Rd/i9x+/l9u7P9G/SYbT72f3+Vfy5a8+W3cBvn39uNx++XD1Iv/X/7AOwFiECM7nWAlABAJYG/ASnIZQewFmdBHMJraf9QBGbBFsL398FgFgBBXBaOH5CwNgRBcBHIAIBLA24CU4QEC9BRxi+3Ywu8ACGAV4CUA/BUzxx086AvQFmBjICATwqICKQADzDDw8iQgE8ATA+JCGQABHAGgIBLABgIRAAC8AoCAQwCsACAgEcAJAO4I3/2vhZ+znKiPjp4PGV90FGH8XcKlXI4I6AOOPQi6J4FK4/tXXrQMwihTB+ZwqAYhAAGsDXoLTEGovwIwugtnE9rMewIgtgu3lj88iAIygIhgtPH9hAIzoIoADEIEA1ga8BAcIqLeAQ2zfDmYXWACjAC8B6KeAKf74SUeAvgATAxmBAB4VUBEIYJ6BhycRgQCeABgf0hAI4AgADYEANgCQEAjgBQAUBAJ4BQABgQBOAGhHIIAzADQj2C039/szO3CssAEvQOFSk0gCSNoqnBVA4VKTSAJI2iqcFUDhUpNIAkjaKpwVQOFSk0gCSNoqnBVA4VKTSAJI2iqcFUDhUpNIAkjaKpwVQOFSk0gCSNoqnBVA4VKTSAJI2iqcFUDhUpNIAkjaKpwVQOFSk0gCSNoqnBVA4VKTSAJI2iqcFUDhUpNIAkjaKpwVQOFSk0gCSNoqnBVA4VKTSAJI2iqcFUDhUpNIAkjaKpwVQOFSk0gCSNoqnBVA4VKTSAJI2iqcFUDhUpNIAkjaKpwVQOFSk0gCSNoqnBVA4VKTSH8B+OCaTnCQVfQAAAAASUVORK5CYII="
+}
