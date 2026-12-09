@@ -1,0 +1,100 @@
+{
+  "provider_type": "excedo-dns",
+  "repository": "certimate-go/plugin-provider-excedo-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "814dd0fe6f76ec968126ed0593ab5f5f890d65bf",
+  "build_run_id": "48220311112",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6200731,
+      "sha256": "4bf08351f5da5f1e10e2ab6ac7681aeef396a7b0472a3c9000e28ae420df7b5c"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5832567,
+      "sha256": "1ed8d4287352267ba4fc6fe44d83594c9a693a8c28faed044cc150c021f18261"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6194315,
+      "sha256": "470a912beef327f44559293340c9e053ce3245871b925040e6f162ef292fff52"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5861930,
+      "sha256": "10571049262d73aaf617c677da68ac49fa0fcd6860d0a1d253d439c8f4844079"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5601730,
+      "sha256": "a86269918217cc1d15e16c34f205db6f4a4369d2da8a64f61815a4651505c74e"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5950464,
+      "sha256": "a85a7f8e73ea21e5846c11ba5f51ee2ac96e5773cc2bdb68e04a158e76fbc75e"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6320207,
+      "sha256": "042838494653adc66797d23d4271e55afe7caf855cf9c13be808111e9342cfa7"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5686990,
+      "sha256": "cac7841879684d2207e1a24ea063175210cea4cb77f8ce4d147f7faeba7147cb"
+    }
+  ],
+  "release_commit": "349c9147ab916a7dd883af2b1fc8e318207ccbf7",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "excedo-dns",
+    "access_provider_type": "excedo-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.excedo-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "excedo-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Excedo."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Excedo",
+      "description": "ACME DNS-01 via Excedo."
+    },
+    "zh": {
+      "name": "Excedo",
+      "description": "通过 Excedo 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAEY0lEQVR4nNVbPWsbQRAdTRtIkyKd06RIE4gFqQ/jIie4dIKkdEgKg8EfYNeWawciGQwuHJLShTsf0TbGXB0i8gPSRGXKENUOa83hFZZOuzO7e/IrElnandUNu2/ezowa18vwDwAegDtep0mWwwJAFXkGABeMqSMEgC3mumeqyF9CzaDvcMyc3sE0yT4DQJcxWe+aK1XkD6Em0NpXALDEmP41TbKPegdAmmQ7ADBgOuGsDifQmmfM4zssdz4ab76hD1zRAoAexMcBre2KEQC00yT7O+GANMl+AcAGDXDFmiryXYgEWmubOX0rTbLv5R9ofkKs3mEa7hAbBwWtwf2OXeI8mOoADU0MmiDAHfosXoSMDGSbe+77xHVQ6QDCFpMPNM5DkCLZPBGQ3ua0D3Dam0QQq8DDku/waDB+k2miTRwHtjsAaMIH5oJNz5Ghx2R8jT2T9KwdoCEQSd4iA9lYY06/ETtVA3CeBYFIKiPD+5oYf5gm2bt5g9DSGFckacI6VUX+1HUizeEy/o3YsRmINoMMkcTFpYsTaOwl8+E13lade84OABJJe4LIcOQw/oh5wSnFjvU1HV0sC0SSRksV+Zd5g2gMl/Gnih1vDvAgkiojAxEml/Fnih2vDkhvRRLn0qRxOC0yEOOfAh8zxY7vHQC0EDeTpNEz7wwG40MIsVOFxqtt/gVOFfknwbV0QOH1D2V1mgKxMzfeB3GAhiryH4Iv36f/WwKx8wQEQJBjXUCKLcHDW4udoA5Ix2dPIpIgtNgJvQOAhAf30hRc7AR3gAYJEK5ICip2ojjAg0gKJnaiOSAdi6S2QCQFETsxdwAQMUlEknexE9UBRibJJx/MzewslAM0SJ1xM0kmBhKlV5sDhJmkEkMSWnBfHfAMAB4J5uu5j+E+OkCNc/nHgrRWlOozhjBqFDK4aa1ofQi4YKXrWWiSzcV3gBpndrg5gipsS2oMURygbqu3oTCRSVooByhZ9dYW2vaJTz5AX4aE1VsXNH3uMvRhhM6mT9KzqTHsLoQD1Jj06miSOvTRkoM1tqoBXZgkmSSxSMIaH75PHVs7RnY4ulLEmsTOkJKaN716+rXg5ijqU8QaxM5Eo6IGvV4X1hyzKA5QMrEzmpXONtLro5jN28hYSCJ2OlXpbGGjJkskoctgVeTfBGKna5PWojHdWCIJI4kdzfL7DuP3BZHBSSQ1bIqjRDCS1vTnJunZQhX5b0FOweoXLRg4s3OH8R3RFkQGK32AgTM7ogKmsPBqJZIwoNjZ81HAFHanzRVJGEjseC1kCLvTKkUSBhA7/RCFDLLZ9y2ScMYE7335nrApaNnVzzTfAWrcqMgRO8MQ1VsTZHuV6YQmCbnZDlCyRsWNENVbz33Ld0QSli/ojPTqZPxIkWHix12o/6FYec4891Ya3zcEdwb9jMelPkB6kyt2Bj77dVwh+DHHUimSkLo9OWJHL7wC9WOF6QT9zAeN62W4ZkzWGv9FSMZ3AfUa/+Qc4f/ESdkcxoAgLgAAAABJRU5ErkJggg=="
+}
