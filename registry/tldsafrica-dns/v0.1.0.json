@@ -1,0 +1,100 @@
+{
+  "provider_type": "tldsafrica-dns",
+  "repository": "certimate-go/plugin-provider-tldsafrica-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "6b6454018e6424fc313451a5c4844b4ab7981c45",
+  "build_run_id": "48225940579",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6285748,
+      "sha256": "cf97b7348790653f1b5a1b3d174fdbe962556b6dd1a91d62ac650430f9e4cfc5"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5917097,
+      "sha256": "a4f5f12d243c23b5ef050fb8697da91af25aa7d282fa8e3b6fdc9c6ddc471568"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6281453,
+      "sha256": "0b1d32131f9a440d022bfdad4833b8b7e8be417b86be828125e417ee8e23c3e4"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5922066,
+      "sha256": "203b9879a3a9aa9236cc58b320d12686a288912fa12e7d8761bb6b8b1420e308"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5675659,
+      "sha256": "f108b6e33826a7feeeead826d2d626e67043f6ba77aad26b9b6c9fd86e6e920b"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 6018293,
+      "sha256": "e34219a4bf0e22f5ad21b9f0a57974a258f65b9238c407052475382a1c8106c1"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6405557,
+      "sha256": "6fbff84668d87474dc7a2b55172c81f1d070943a22614b04974e0ca6155e8bc7"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5753879,
+      "sha256": "4a42486a04a8d88c89f3bc5ff9cb950266677eae17f01225ccad36364385d1a8"
+    }
+  ],
+  "release_commit": "e3d017484d1f50b7a401c38f7c4783e4b9775c10",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "tldsafrica-dns",
+    "access_provider_type": "tldsafrica-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.tldsafrica-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "tldsafrica-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via TLDS.Africa."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "TLDS.Africa",
+      "description": "ACME DNS-01 via TLDS.Africa."
+    },
+    "zh": {
+      "name": "TLDS.Africa",
+      "description": "通过 TLDS.Africa 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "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"
+}
