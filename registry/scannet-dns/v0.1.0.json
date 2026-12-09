@@ -1,0 +1,100 @@
+{
+  "provider_type": "scannet-dns",
+  "repository": "certimate-go/plugin-provider-scannet-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "77314af020919350fa24a2c9f8f841b2f29b7c3d",
+  "build_run_id": "48223932061",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6207895,
+      "sha256": "34672638f6c819ddcadc0998dd3a029f0643eed2b4937d30f936d686256f2d4d"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5834496,
+      "sha256": "590ca6c56f3062b4cb7b9a6f55ed91ff1da137a8e141507950f18c82d88a23e6"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6197524,
+      "sha256": "4571aa00171a226c2ec74520a8ae7203efc727e4fa63d65f95c41cd404118bb1"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5862207,
+      "sha256": "63aee9bfac47a7f9570bd0f93f3e05e453cf16d06cb0c5a207fec41ba7dd4a81"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5576959,
+      "sha256": "99e2ef53ea7e2370231691c22d272d23cecaa428de51fea5b9edf1368b783af5"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5943745,
+      "sha256": "ed6c0ee4bc31bea7aaf4e4e45571f108358448e3f178c6ec84b966f55caacde2"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6318072,
+      "sha256": "66bb93df065a598def0f423d8b23addf05f0da2a1f8436397abae7ee0badd807"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5656828,
+      "sha256": "3ecd2ea10e92a042b77c59ba29cac5f5b763ae40febb3978f6408bc43b4cd2fd"
+    }
+  ],
+  "release_commit": "faf50c8a064f8582cfa7b78d4b6f870ac6b5e40a",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "scannet-dns",
+    "access_provider_type": "scannet-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.scannet-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "scannet-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via ScanNet."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "ScanNet",
+      "description": "ACME DNS-01 via ScanNet."
+    },
+    "zh": {
+      "name": "ScanNet",
+      "description": "通过 ScanNet 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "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"
+}
