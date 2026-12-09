@@ -1,0 +1,100 @@
+{
+  "provider_type": "selectelv2-dns",
+  "repository": "certimate-go/plugin-provider-selectelv2-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "683a7226db0812aee2079b6ce58c9e7a9e72164e",
+  "build_run_id": "48222536886",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6291086,
+      "sha256": "7c9f5d27269addbbdb0ccace16966f8e2e10e188a436b860842af880359cd23e"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5936862,
+      "sha256": "bee6ff8095a7f20e452fcea70b87b3db3b35af3b09f370f4c9b017e858141a4c"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6304541,
+      "sha256": "20b976912fb8aa781051b2a6a98c9f1b80b4dc43f3a3d81f99bf5d52f968e30e"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5938024,
+      "sha256": "131f86b40468229de6e16760960dc73e40b9e12072764b6e7a3a7491b69b48b9"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5686004,
+      "sha256": "576127d66741be3528585e82961153610a3bd6f74cdff93bc109652f60a326bb"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 6040887,
+      "sha256": "de245f4abadb8bbc0e9bbb00aa78b4fa48c1b13ce82263bae929cd445761bb3e"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6436859,
+      "sha256": "e3288c4785d2ac5bccef066ff1a79c95ce0b4f4b01985522f1aa47692f8097ed"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5748937,
+      "sha256": "aade449f7a2cdb4d8308be45affc994f7c32100c48344694bc3d498844c6c522"
+    }
+  ],
+  "release_commit": "79c578b215c1960d52846672aad3777143d97a4a",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "selectelv2-dns",
+    "access_provider_type": "selectelv2-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.selectelv2-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "selectelv2-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Selectel v2."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Selectel v2",
+      "description": "ACME DNS-01 via Selectel v2."
+    },
+    "zh": {
+      "name": "Selectel v2",
+      "description": "通过 Selectel v2 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAFE0lEQVR4nOWaW2wVRRjH/zO7Z89ZUftAsfqAoEYppoZrIpIobUFLpVGMkIJ3mlaqxRsUqZeY+EBSQhMTL6ghmmBEID7YKEoxUqpEWxMURWt9aC3YEtHygoae25wdM3tKtJdz9pzd2XO23d9Te3bnm51vd75v5v8NGSqv4PAxFD6HwudQ+BwKn0Phcyh8DoXPofA5FD5HzUuvhADBIIgWALQgEIuCxxkQiQCcT0EHEAI662ooixdBWVEOOnNmyluNgQGwz9pgnPjR/Nv1Rxtycy9ACNTyUmibn7bXnjFEd7Qg0dnl2pdB3HIAvXEuQjubpdmLNG6D0fMrJkUQVFdVSh28INSyA+pdVfC8A9RVldAer4cbaBvrEHjoAe86gM4tdm3wFwlUrzWd7D0HEIJQ8/bs2zGWdRPhZDp7FjyVBpVFCwHV2lx83wGwI+3gZ//8L7ITAnLZpaAlJdA2PQZSUGBpR2vaikj9Ju84IGAxN43+U4g+/yL43/+Mv8i5+Xvim06EO7ugli6D1vhMWntiLSEyjfFLjwemACGg112b9pbI1qaJBz8WzsGOdphpzwptw8NwCpUy/unT016PtbwChMNZ2RQ532yXBvEFQNezsjvOBiRALB7C6O2zZZd1fAl+/nzae5T585D/KaBYmAkG7dnlHPHd7054yej7DfEDHwLDw8h7EOTRaPpOSm9DrLfXlu3ETz+DHWqD0d0DY2AQxpkzUneNqhQrFy6k7+Seu2H094O1d2T94PzcOcRefxNuQWUYySS6ix2hvnePuSVGKASvQGTtBrXaGvNNZ0ri+PdgbYdhdHdnlh697gBSWAh9zzu22vK/hhD/qDUpggwO5lQVIjL1ALXiDmhPNji2wz4+CPbVMXP1aAY8FyGyBZHAfesQuH+9NHtiVchaP4HR1+fKl0HcUIREoAu+/JJco0Iea96ZlMcmhSao6wisvdfcv8skceIHRLc3Z720zo8oKtB1qEtuhlq9Jq0anBWMIfzgI1KyB8npCRFdN9fu6soKKIsXOjIlMke4ps5xXCB5OyITCoFeMxvq8jKolSttmYjv3Yf4B/snqQMmKpwsvSUZMzJQli4yvGado3hAPOGAMZCrroR6+4qMAqgIiEJJmlLFUf7HWcTfex/h2o2WoqmydImHaoOEJOd2YSFI0RUgBZeDHTnqyBHh+gYEGzenvIcWFcEJxOkUUMtKQW+4HnTBvAnT3HDV6pxXfHP6BahVd4IWz0l5XQQ349RpxzGBqIGU151UkVU4RCxN0zlAe6IBkS3POuoj+Ny20aqziAsjmcJcD2yozV8QTBz/Ln0HxXPMXG8bXZ9Ych8JjuYmyQHUUWvxAKd/z0gNEjneDlpdzfgfxdsf+QKcbo4onMK5pX4vCL7QlKweZSqH6bqpLQiNYRRj0mLCYWWISFkIEYJLDrZmtYRNHPt6vPojUuiMGVCW3YrA+mpLO6IsJipOTiCyVoKiNC4OMdjif0EtG0Rx1Ok5IgpJmKWsXW/Za2xj8KIvGYeoKCTCPj2UrNa4jOhD9CUDCsmINXzs1TfgFrG3d5t9yILCBdjhz6XMz9FGGSJPbTEVY5kQt7fDooSt1T9qeX4gFaI6HHttFxJd304eVThV4US5qQTK8jIoC+bDKr2xL9qROHnS3BG6CcmnJGaeDZo2zfyXiwKreMMuF0K8cVhaMDJQLknenlKKUC6h8DkUPofC51D4HAqfQ+FzaL4fIN/8C8H46wUNaLB+AAAAAElFTkSuQmCC"
+}
