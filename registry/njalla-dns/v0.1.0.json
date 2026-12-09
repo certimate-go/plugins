@@ -1,0 +1,100 @@
+{
+  "provider_type": "njalla-dns",
+  "repository": "certimate-go/plugin-provider-njalla-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "1e0e434922e5e8d481fa73a36525ad9987cf4d20",
+  "build_run_id": "48221254123",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6171482,
+      "sha256": "07ad83d14ec60b5182ec637a7b488ce7c51454bc115db9e8d5871278f9fbae36"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5814605,
+      "sha256": "64c8eddd2fb28604e6f55ba775eb58ce22c764b87078e292d0c0a0a6291811be"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6158559,
+      "sha256": "c3baf3ac7093a3988e221895bc00b151005e682d00b4edcfc37fd6230c42eb7a"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5821536,
+      "sha256": "64345d7fe02d5252f273860a703af6cfe0bb99053a962578053dd4d6dafeead0"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5563958,
+      "sha256": "6d7f471c7339338f175a00095b6c7414c7453ec3c254e15492ad015582d6e833"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5931536,
+      "sha256": "93b12b4723deca5a52f6d4fdcb08c2a63a261d8742a0f7d9c3eed54ab75d8824"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6300242,
+      "sha256": "30ee2cf57c747d1f4cfe5fdf6834a3ef7b4f920e0c4b7bfc4a3049cab273de46"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5667298,
+      "sha256": "94b25cec93c564f74536e27561db4c2d9c7adaa88056f29f6b94f5c9ce5173bd"
+    }
+  ],
+  "release_commit": "e46dc516cb86e52770bf621c1748e40099a0f117",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "njalla-dns",
+    "access_provider_type": "njalla-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.njalla-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "njalla-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Njalla."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Njalla",
+      "description": "ACME DNS-01 via Njalla."
+    },
+    "zh": {
+      "name": "Njalla",
+      "description": "通过 Njalla 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAABoAAAAeCAYAAAAy2w7YAAADIUlEQVR4nL2WS2gTURSG/zOTGmJ9t1IU01YbFDeiJPYBaQwKPlA3QhRBfFWxULVSUXAv7mx9o9BuFFyoG3VhUdG0QoUmUZAqCLEao+ALuzHapJk5csebaW2nsWlT/03OP3Nyv7kz88+9hBxU5q6dB0XpAXA7FurYm8t/lVyaWaHDAOYA2Fm60rtoUkAly9YWEmi/tCqgHJoUkN3evw9AUcYTqK58uX9WfkGBgEqg4TOYzjben1dQaezLFgAVombGfQBJ4wThsNvtLsgbiBhNstR1nRoAXJd+wTelcGteQM7KVbUAqg3DuPPhWTCqMzUbzjhGx/MCIvBRs5m4RfzGw8EeAh7KhmXlHr9/QqBFld7FxLRZ2sjbUGdn5hwzWsyaBi9mXKA0bE1mD7G4XaZi4Y52AK+k3VhW7Vs6LpBrRe1cYt4p7cdiLXFzWAszcEbWRBodGRcoXaCKt8thjEg4F4lEBob3TOmbehXAZ6MH2LWwak1JTiCXa4OdmeulTehqqtWqLxq9lySiy9LaNW2gPidQelZit/i8iZqAtg9Pn34fbQDVlroEoN/oJWpYUFPjGCuIGNQoa13T1XPIojddXV9AZoDnKukpO8YEcnp8m0HIvEG345FHb7KBhHSdWjIBJuCo1bgjDhCRmQmdBrOSTfFwsIcZD6RdUubxrc8Kclb6PQT4pI3EuzuejAUkpJAxqz8acrGWIJX5mNnLOI0c9C4UbAfjhbSryzy+FZag8mp/OQNiORD6WMQ/bo026Lr25jmBB1dmjjih0HmzJmqynpEGkWybUTPOWgU00HXDsenu2RO2tPr6ZzI5IjMF3x3XAHySdlvFSp/zL1Cp1zubievksYRWkGqzmsmvvk/3mHAKQHGWAF/JcDWmg3+BlKTtABjTjBmDWkcLKDNbhnGobAPaRXFNomZCvauqaoaoFbEUM1h814R0TVcG7/M4FH3+5CuYMgGekdLtewzQV7Vwu1iScwnov8Q0NMDUKDY3CgFicxFhoBu6fhJ50PvQ45dgXJDjxuf39tptse5O8eAtH/5EFAt3iF2tqZy2xBPRfwP9BvegCMd2ViroAAAAAElFTkSuQmCC"
+}
