@@ -1,0 +1,100 @@
+{
+  "provider_type": "liquidweb-dns",
+  "repository": "certimate-go/plugin-provider-liquidweb-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "fded5c827fdc9fd326df0356b010bf9d34dcb6ab",
+  "build_run_id": "48220599713",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6192907,
+      "sha256": "23a1af8887dc5d13675e30727251d06b9d9e12cc258c5d98cddc226e902d0127"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5831246,
+      "sha256": "3b2c670fdc65aaba4085bbeb1de7235fc4fe21b9e41cf4c7a816dd7d0f3a974a"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6192528,
+      "sha256": "34f007d3a061969e86fbd549badea62aa323f0d5de966a47522915035f970150"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5856960,
+      "sha256": "5d946bc366c3ae74035764ee920c747189a479a90669ea742710d6a506958b97"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5578008,
+      "sha256": "b636c3735e93bd67a4391f78c41ffa1d041b90307a0b7cea06e46183d8fd47a5"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5966732,
+      "sha256": "687aea489a8da5b313e0a0102498132ac13dd49c66cf0f5058b80cb0d5320af2"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6317013,
+      "sha256": "2835e2a6b3d961f0f610ab3c14885270498bc9c4aea33b9719463ee9fe6e658a"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5693072,
+      "sha256": "de01b76c82e95f96a224205bfa07d86585c8eae8c24a1e654eb0b8e40ad11db5"
+    }
+  ],
+  "release_commit": "240af77f5c72657a733727b117967dfdeb599bef",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "liquidweb-dns",
+    "access_provider_type": "liquidweb-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.liquidweb-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "liquidweb-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Liquid Web."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Liquid Web",
+      "description": "ACME DNS-01 via Liquid Web."
+    },
+    "zh": {
+      "name": "Liquid Web",
+      "description": "通过 Liquid Web 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAB+klEQVR4nN2aO27CQBCG/xnlBhwAujyUpHaTgipNCqAi4gIpfRSXuUAUmhBuQEHjOony6LgAV2CjsbyRWa0f4Dh48kkWZr1i55+dGa/E0HV4A8vX/G1gjJkA6APooF2sASwAPJ4ML2Z2kETAx+zljJnvjTFXUAARLTebzd3p6PKdZUCT8YLYKjbLPXW73RGAJyiEiIayA7dQijFmwmnCaqXPLaw2u9BJklgzDOUwlMNQDkM5DOUwlMNQDkM5R1UmhWGYfMZxnFx15gZBkFxCFEW115PTqCkTsFqtfhbMW9SdKwuPx+Pc50Kv1/MabwX4njceQkUes57P+56lzPONC/AZ546Fqad9YwcXUOTxqsa1VoDNjSCT0O6OlOVao2XUF0ZuuPzWLjAaxJcH1rNWQJgRVlZe/0xA1gBrlCvGt0tBQVWq9SLblbwXmG8HfIYffAfcEMkrjXGBiFaehVwBUerpfapPoyFkDZlOp1ulMq/yBE45bUyALOJ7e1rKDl9FIbRved1ZQJGnsoe3vHBxieN46zcbEVA1LouMzjMsiqJaR4xKx+k2w1AOQzkM5TCUw1AOQzkM5TCUw/gHAtbQy5rTv++1smAieoBeHvl4cD6X3gMog4iW0vSRJLE0TmgSQWmzR3Kfbbf5fH6VvglpPWhtu42EvESNHf0GbNnl07k8rOQAAAAASUVORK5CYII="
+}
