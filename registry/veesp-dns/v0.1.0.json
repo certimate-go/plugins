@@ -1,0 +1,100 @@
+{
+  "provider_type": "veesp-dns",
+  "repository": "certimate-go/plugin-provider-veesp-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "ea716d61e9739ecabfc6ae3be64308f3f21fbe75",
+  "build_run_id": "48226004382",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6180303,
+      "sha256": "873a09ada44ecfd6e664f6e49278aa37bd9554c264294fbe2aa68eac41bae2ac"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5827570,
+      "sha256": "aeed66ff2f124d118476501f55b59496bbb08912f42e594239f11422f36ec647"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6197970,
+      "sha256": "7a5f03bb8269e110d253a13bc7f4b1f5838978745bd7e501678780b471cdd0c0"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5845994,
+      "sha256": "da58d54ed5da95a7b24c9ba3d1fdd17ec544ce1916d233e2c706ed5fae0647a6"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5587184,
+      "sha256": "84a4eae9121eb70056d9f6cc8c0d62dc09277149c4eaa57a7a4ab2356f4c8f47"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5923847,
+      "sha256": "95bcb4e63da4992c9da0991a329532a4906698de7b021389c9ff42386de22b88"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6321736,
+      "sha256": "bea8fcb3491fddbfc36beea64a2a3de055829fe06f563a609d176be48b214fb1"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5653260,
+      "sha256": "02fe0ddc4e560fc58ff574202c862bcb9349e7d0be2f016846e6e9d47d769f87"
+    }
+  ],
+  "release_commit": "81f25bb12fe5c92ad4e016d3c6dc51678c40c89b",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "veesp-dns",
+    "access_provider_type": "veesp-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.veesp-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "veesp-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Veesp."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Veesp",
+      "description": "ACME DNS-01 via Veesp."
+    },
+    "zh": {
+      "name": "Veesp",
+      "description": "通过 Veesp 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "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"
+}
