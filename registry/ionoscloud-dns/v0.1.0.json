@@ -1,0 +1,100 @@
+{
+  "provider_type": "ionoscloud-dns",
+  "repository": "certimate-go/plugin-provider-ionoscloud-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "623569e32a299fd076e5333bfa8eff23536ae05e",
+  "build_run_id": "48220754902",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6184893,
+      "sha256": "ee1b0d629a31d17eb8488ee82119c73ecb87b4004b1ecd6ab1e451fcae648a06"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5811631,
+      "sha256": "8dff87d61a1839db16bb388604a53527b473f348b69f86381fe5249f47ec7036"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6196240,
+      "sha256": "ed7e4cf25b2e3ff4a7f18894f9fc41ea903b989225584f287f1fe71bfc41b3f3"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5847688,
+      "sha256": "81846d08d1d29ef4cd190e25e40614d68640d779b134f4925c31550fbdcdfdd8"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5604160,
+      "sha256": "49d96e8c2f77d20a9f4ec0c2bd77c01e161caf8814b99619bf121adf132f055f"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5953548,
+      "sha256": "aaa7297a827fabc738df1ed54cd13e305e82aa76be0051d15079df1e842037f4"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6307404,
+      "sha256": "061e8aae96635d4f00dff186f69b0a83949be92373d362d2bf386271914db1b0"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5665890,
+      "sha256": "6c1c4b102b2f8a1cecb24cbb6aedf6ee786bdec5b4240ca193d3516e80710151"
+    }
+  ],
+  "release_commit": "05a42472410dfd6dca4eed18de0b4f5f253dcccb",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "ionoscloud-dns",
+    "access_provider_type": "ionoscloud-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.ionoscloud-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "ionoscloud-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Ionos Cloud."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Ionos Cloud",
+      "description": "ACME DNS-01 via Ionos Cloud."
+    },
+    "zh": {
+      "name": "Ionos Cloud",
+      "description": "通过 Ionos Cloud 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAADgklEQVR4nO2dT0gUURjAPyOCaJO8KOwh2IsE1UGQoIQCNw9JmEmHWHOFJAlWLwWZSKco82CXXAijoE0fHUJTwg6psEUKIXiog3gJOgjrpbCBYC/F23PGvpmY78/7fjdxHgv++C0z4/tmag4c7fsNChp78D5aUQEEUAHIqABkVAAyKgAZFYCMCkBGBSCjApBRAcjsxfrgzIWTMNjbBscbD1d+/hH8goXldbgz8QZKW9vgCzUYN+Mm71+FTMepv/7Oirg1asDMrYIPxP4VNHb78q5/fMuhxH6YvNcH7ekm8IFYBTQk6yF35WxVx44NZWBfIgHSiVXApfSxqo9NJevgZrY6WZyJVUDtwVqn4zOdLSAd0qehqWRd5WxJMrEK2Pm547xmONcFkolVwKulL85rUsIriFWAvcB6v7bpvG5YcAXxXwdMzDuvSQmuIHYBxbUNrQD7LEgrQBagFRC4DtAKkAWErWCwtw0kgXolPDX7wXmN/f/BmeYjIAVUAWZuFb5ufXdeNzTQAVJAvxc0mp9xXnO6uVFMBegCjOcVoAvwvQISAozHFZAQ4HMFZAQYTysgI8DXCkgJMCEr6O7afZsLdUgJsDx+8RZcsfuM7JYXjpAT8GT2U2V3nCt3B84DR8gJKAcB5AtL3lRAToBlvLDoTQUkBZQ9qoCkAJ8qICug7EkFZAX4UgFpAWUPKiAtIEoFN7KtwAHyAspBANOvPzqv6+5sYTHgQV6A5WFhGVyxo04cBjxYCChtbYOZX3Fel8umyVfAQoDFjq9KrICNgJLQCtgIkFoBKwElgRWwEiCxAnYCSsIqYCcgSgXXLp4AarAUUApZwfWec0ANlgIs0zMrIgY82AooChlzYitAypgTawFFARWwFiChAvYCiswrYC+AewUiBBQZVyBCQJQKsB8OKEZAcW0DPm9+c1430IM7+C1GgOXR83fAbcBDlADDcMxJlACOY07iBBhmFYgTwK0CkQIMowpECohSQdybesUKMCErcHm+9f9ArICwFbg+3zoqogWYkBXEiWgBFuO4tT3M862jIF7AuOOAR5jnW0dBvIByEED/yLOqjs1PLcb+AiHxAiwLS+vQP/L0nyXYfUZDD16CF29RwqIhWV+ZoGxvbarslLPYW9j2LirWW5u8EkARL76CKKMCkFEByKgAZFQAMioAGRWAjApARgUgowKQUQGAyx/0FmkuI8xw2wAAAABJRU5ErkJggg=="
+}
