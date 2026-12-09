@@ -1,0 +1,100 @@
+{
+  "provider_type": "stationcz-dns",
+  "repository": "certimate-go/plugin-provider-stationcz-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "643a220ec9d5f5dc71e0641baa6da80dceddd642",
+  "build_run_id": "48221987281",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6280978,
+      "sha256": "c70cb2d3000f6ab92eb78781ffb96f1f3700834ea9d5140079a0d403fd1d5acb"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5912165,
+      "sha256": "39ba6984317be5cdee963683a7509d77c6eab2e308eac5eed1e63424c709835c"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6271678,
+      "sha256": "7f9e3092a3967c5c7d98651e807088dd9c049c549d6859f708137ca2a23f7224"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5916695,
+      "sha256": "92b2a0d5a03954d378bc1d127aefe663a49ae098c4de4be489f3e4b22623ac99"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5670555,
+      "sha256": "10f7373a075cf8346c9dd819128955511dc8a51d9d589fedb15529a66cf5b620"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 6028467,
+      "sha256": "cd8d4de49ce96452985bf6c231e70bc4b36203ca82677d300be5c4740faacf36"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6400686,
+      "sha256": "b8e97794cebcf2ae411fca0892c81678222443ac4e5fc612caa5d9e2c5fac473"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5733149,
+      "sha256": "61a99befa2a98f0b56184b7136d7beef91b41800cbad4a36d7dc32125cc71fad"
+    }
+  ],
+  "release_commit": "e41c4363d6b794f643ab45b3cf5cc15a5bc5a79a",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "stationcz-dns",
+    "access_provider_type": "stationcz-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.stationcz-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "stationcz-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Station."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Station",
+      "description": "ACME DNS-01 via Station."
+    },
+    "zh": {
+      "name": "Station",
+      "description": "通过 Station 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABZUlEQVR4nJXSP0iWURQG8J9mhFI3qkFBbGmopalGlwzukg6uIuFYRENEEUhNNQTRKi2tLRF80vSG0JYgDQVhkxAGTkVcqOgPFOftFb9eo08PXLg8l+e5z3PO6bObqso1XMI7TMmp9O+C/AS3cQ9H8CDggR2SH2ISI3L6qCprWNiZQFVmMIfDcvrUoMH7HJf+HuR9uIuJLnLUKXzvLcAtrMjpeQufwIv/R6jKXpzBxRYe2DjO93JwDmtyetXCNxBxrvcSOIjONjSnt7iCC9sjVGUIx5ofHsmpbtQ/6tfmZaAh7sd9nMAb/MQ3VQmhRTm9bgncxJduB0sYw1k5rTbjO16vK/Oq8gHPEPbnG5fTQexrHCzjq5yiw39XVfbgBk5iFEdxVU6PuwUiQqxrZI6Hl3XOnN4370GO05FTvYGb9Udg67dZnMYhDNdj5A5+4GnMoLWRLYEtoUHERC43vTmA9XozWw5+A9LWY3wo5FH+AAAAAElFTkSuQmCC"
+}
