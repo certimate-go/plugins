@@ -1,0 +1,100 @@
+{
+  "provider_type": "iijdpf-dns",
+  "repository": "certimate-go/plugin-provider-iijdpf-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "8cc0db85b46f74514c81c9df16b5bfb465e4aa8d",
+  "build_run_id": "48220293014",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6517657,
+      "sha256": "0c0aa163818361a42d755aa306a49ae8074f9185cc8e7789ee55cef6c2605261"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 6126242,
+      "sha256": "765f9ca71b7d9d0c26dfb228fb2fa945dfdb002f3d37793ce62195f65dbe5ffe"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6512153,
+      "sha256": "3bbc378c1b2b04d24ef4a9b6726560c15ec5c4a71d0bceb4fbce27e68ce7465c"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 6164271,
+      "sha256": "81576a67d61c97ca9bc9397007c12ad97095ad53f48b17f8355116f5730aa195"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5900637,
+      "sha256": "31f4d0b6c8ab6cfa5589be4fb1d3eb21e74bedabcd3b41dbcc3bbd9d4bbe30f3"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 6249624,
+      "sha256": "b7cd05f381c356d9f2a6eb0f118da962d2f1d3f000f7051be3f1d21f6c066c17"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6650869,
+      "sha256": "2b15013071da039a770ac549cfbbd7eb41bbf55ae7bcbb53a3b01a550ceaeb10"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5958211,
+      "sha256": "a191af8374409cc31534035632e98f86874ae9dbf358d491104693ea0a54b7ed"
+    }
+  ],
+  "release_commit": "c07c72f2a74f1e8d2398f46f063fd39e297ac858",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "iijdpf-dns",
+    "access_provider_type": "iijdpf-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.iijdpf-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "iijdpf-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via IIJ DNS Platform Service."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "IIJ DNS Platform Service",
+      "description": "ACME DNS-01 via IIJ DNS Platform Service."
+    },
+    "zh": {
+      "name": "IIJ DNS Platform Service",
+      "description": "通过 IIJ DNS Platform Service 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAAJgAAACYCAYAAAAYwiAhAAAFHklEQVR4nO3bXYgVZRzH8d/Z3dzpZUtDo8huKqtzEfRyUXhKu4i6CUKyBwaCvOoFEo2uoovqopsiTC8kiEIjGnjowkjK3l9gy4TINDy9iZJ1YUJpmh7N3ROPjmG67p6Zef6eMb4f2Is9Z55nZ9kv88yZmZUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABQQOPEF1LnFktaofpakHm/5lRvps4tlbRM9bU6835R1UlS57qqscz7I20N9HtH8P9GYDA1NMFrGyUtLzDHQkmXVtiHtZK2Fth+qm2/Lrj/10uap/Lakt4rsP0GxVHkdwyWVPx5L0o6WPkcrKjUuU8kzbc6p7IW4ZwtyjmVtQjnbDMy73cXHcQSCVMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlMEBlNDttOjgsF20rpZ0o2SLslf2ynpq2ZndL2kv3UGILCaaSetcyQtlbRY0sWn2GaXpJWSnm92Rveqxlgia6SdtMLRarOkZ04VV26WpCclbWknrbmnY98y7/eVGUdgNdFOWrdK+kzS5QWGzZb0YTtp3Slb+yUdLjOQwGqgnbQuk/SmpLA8FpVIeqOdtObIzu6yAwmsHlZKmlFh/HmSXpKdH8oOJLA+ayetGyTdFWGq+fkya+GbsgMJrP/uizjX/bLxedmBBNZ/t0Wca77iOyTp3ZjXwYZT586uOEcR56bOTe9148z7v6a4yFh0/4tsO5FpRfZf0qHM+/Cp7JginxqnEnOuYz7IvN9TdvBJcaTOPSBphU6f14psnDq3IPN+zSTvPyxpWZQ963GX8q9erZa06Ljvz4+4L2FFmpYfdWJZXmUwS2SfjQ00/ow43cHIcW3KvH+/ygQE1mdd6buI021RXI8e3cXyJjp/2iDpadXXVH+Q9TXf/43HfzM03n1L0k2R5q50tDnB65n3H1WdpBFnX1DlKn63oW2NrgYrThWONNc0O6MnXRRNnRuRVGQp3hqe4qhycn8MS2SfNTujO8YbjXAlv6pXJoord3WBeUKI98SIKyCwGhgc7z5+YNrAjgpT/CjpsUneX9jjPAck3Z15X/rK/YlYImuinbRm700Gt4x0xsJyVsR2Sbc3O6NhWTtJ6tyV+a2eqW6k78nj+lQRcQSriWZn9Jdts4abP12U/F5g2NrwAWGSuMKF13U9xBXGz40dV8ARrGZS5y6cs7PzxXU/779qzm8dDY399yrB2EBD22cO7/91+lkvPLhp3VMT3dXI7yw8JOmJ/EmLybwq6ZHMe5MnYwmshlLnwhFn1eB4995Zew9rpDN25PV9yaB2jQzp8MC/f7Y/JH2cP07TkRTCulbSLeGW2RQ/5ntJSzLvS99n7AWB1VjqXHg64rn8EelYwnL4bOb9qshX/SdEYDWXOndBONLk/wQys+Q0YRl9R9LLmfdvl338uQwCO3MMp87dIWmBpHmSrphk2xDQt5K+DM/sh8dtMu9j3vPsGYGduRr5rb5GfjWgm3+FE7ajJ20AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACA6usfghgRtWeMduQAAAAASUVORK5CYII="
+}
