@@ -1,0 +1,100 @@
+{
+  "provider_type": "internetbs-dns",
+  "repository": "certimate-go/plugin-provider-internetbs-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "2c62185b2972a45f7d56f8e4a1675fd6955bd1e5",
+  "build_run_id": "48220310593",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6212075,
+      "sha256": "a8a8fa01112e6595c05c896988ad1217cd3db36b69c900317218a104be2596dd"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5806834,
+      "sha256": "c1e26a4488ea58f6e501cc50f79fdf12f38107afdffd132de0156357de78f35a"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6174065,
+      "sha256": "d9c1f1745eac39e1cac30a50d7e7001bf59d19e09cb29898923e9416bca82a71"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5861094,
+      "sha256": "3b9520959cfc9fbab7bb655a1e282689d3e338e393a06566cd822a7037938d67"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5601753,
+      "sha256": "077cba78c5e885dd09121330cdc18737c5ee08141d22bdd2a6269e4e21fa015e"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5918686,
+      "sha256": "e62b1ca8d47a3920cae5b8d92d53839e5a5111b5f078d569223dee1826fc1da4"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6318138,
+      "sha256": "d64e415d685b460ff64ef3d4531444e55e8788a4e609476ebee93e3c077571f9"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5661186,
+      "sha256": "807e3bc90c5ddefc4bbec8e6563daebb0db3d3323eda26f4009cc6565e92f9ef"
+    }
+  ],
+  "release_commit": "3380a926d930c117babbba6f04563280c962a8b2",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "internetbs-dns",
+    "access_provider_type": "internetbs-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.internetbs-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "internetbs-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Internet.bs."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Internet.bs",
+      "description": "ACME DNS-01 via Internet.bs."
+    },
+    "zh": {
+      "name": "Internet.bs",
+      "description": "通过 Internet.bs 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAACwElEQVR4nIWTW2hUVxSGv7X3OWfSiUk0jqbSiUQfig9e8W4x8VKwtgitkmcRRR8K4ouCqIilPrSCIJS22EIpEhWlFlrpVbFVsVUE+9CKItImmkCTmIxTZ5KZM3svOZOk6ov+sPZ62f/61/r32rJ02UqARqAEFH67coHnYcHC1xCRGmttnXeuz6iqMcasNsbUiggvgjEWa4PIGPu6DcJUQh4PzFHV4ReyAe8dSvXuDBGaAtAakGbgJSC/ZGkb3qsEQZARkWwiCnSD9iZ853wyQgrIqlIbqJITYZyIHAR+sDYYMpb5Au3AlFHhfpCvgSvW2hBoA6aqam9gjCkCR4FPVWUjoolkQeEM8HOiCrRa0a1OZadXUSPaD+yIouhB4JwjruhPJgzfbJ/edSibLr5ljXYMDIe7rFA4dmcal67NPX1g/Y8XWsY9OporRzfP/N28PR+Hf6SJqdre9z4g1NUI34oyX6HolbMKR7znz1QN3tZj4gE+EqXVeVYD/zbsGzEI56ASk3Ge6bHncKwcAJYLfGcN++MSzeUB/JDjckVpcsoUN/asVMWrkcya5HwkfAysUTgObBPhe/VskpGF09F4UqAMxJI4zV0RVg2UgtqGTzbfv9iT2R2rrBt29pbCh5FUO7vnlG7nnyrwTxGaQgoevhRhWdejukNLWjo73rsxb9bKs2/k2s+1BTcHx982Qr0qJzIN9A/FIwWC5Fj+wYiRXjmVMszOlaN3F0/utxtaOvtS1g2dvDttbXchzZzG3DFVPh/8D6Ymxo91kGDSXgihmG5kzzed2S/WZnu6Fk0eXDN7Yv6dt1vu3T/f8/JX6ZAdHpOb8MqT1X7296TbaF0QUHEsro/iLa825P+yonr7Yf3Mh+Wowxr/y+9Xj1MujS3o6Aj/o/gr5coqjPpruVJUvtqbWQFYET4T9dedN8+QE85jXdMc0cyf5HoAAAAASUVORK5CYII="
+}
