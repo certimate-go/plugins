@@ -1,0 +1,100 @@
+{
+  "provider_type": "nederhost-dns",
+  "repository": "certimate-go/plugin-provider-nederhost-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "57675645e783c5a4d898bb17104822c1be51e95a",
+  "build_run_id": "48221407246",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6186248,
+      "sha256": "4f6c495ec9cdffda3c73f14f4ff3f1e05b66f94083d1587df591997b559180a6"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5799240,
+      "sha256": "e1d4ea1ae37d711db4aa2b08bc74f9fcea4e42e5a42fcea951be79f584fab512"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6161998,
+      "sha256": "a9733fe9b2cd44bd5bf3c1f92d0a15fdaddd47c6454f24be092135497fd89833"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5821315,
+      "sha256": "2a5b39e4a0cd3ca2d69716d3c6895873d6c39f4676bd850c683fba59f505e390"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5561164,
+      "sha256": "b9ef27372cc6ca0045bfdecdd70add1b91b69d4511faefc2ecac255126c3677b"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5927804,
+      "sha256": "f7f47d94ad295320f0f8be11b80082f363ec5c04e1a49db2ee83cab6c1686782"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6315483,
+      "sha256": "e9c9fe6d98819259ceaf86311792c62476507b565ce1968cd45b9f10e84c5d1c"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5669950,
+      "sha256": "4adda9a789fbe0d050c7429ae687fd45f8eb5d9a678cf01e1ba73931fe1a25ee"
+    }
+  ],
+  "release_commit": "a3a5ef1477a2e14f0da0a7210dee016e2a8fa4e3",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "nederhost-dns",
+    "access_provider_type": "nederhost-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.nederhost-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "nederhost-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via NederHost."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "NederHost",
+      "description": "ACME DNS-01 via NederHost."
+    },
+    "zh": {
+      "name": "NederHost",
+      "description": "通过 NederHost 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAIK0lEQVR4nO3dzW8cZwHH8d/zzOzM7nr9Gidx3po6adIqpbGjRoQioAhVFVTtpRVICBUOSFxAHLnwL8CBCzfucOCCOPDSA0hpoQIhpIiXqglp0loowYmT1PHL7s486HlmWwdQQySPs/v8/Pso1saxtR4/+91nn52d2ZjFxUUHEQKdTgd22BshUicFLVQUtFBR0EJFQQsVBS1UFLRQUdBCRUELFQUtVBS0UFHQQkVBCxUFLVQUtFBR0EJFQQsVBS1UFLRQUdBCRUELFQUtVBS0UFHQQkVBCxUFLVQUtFBR0EJFQQsVBS1UFLRQSYe9AaPDhT8f/j0wW1++569D4T7qEzPYtmFv4GjY3UG7svowFkibMOEjB2wDJhuDycdhsk74umm0hhiNg+uth211vTW4zVW47vtA0YMrukB/A66/AZR9wPjA7a4NfJcF7bYukgx24hCSqaPh0k4ehp04AtuZg2lNwTTaW2GEP2a4QX/4COIvS6C/iXLjFtzaDZR33ht8LKHwl7euwG3eqb5/l83euyNo529ZFyK14weQPvJJpHMLsJNHw+emOX7P92Ik/U+SjTaS1jQwMw/gbPVv/S7K1Wsh7uLGRfSuvoFi+W9V3GH2TsDO0P8fK66Eac0gPfg0Gsc+Fy5tew+QplvxMo2AGXyUJVx3DcXNS+hd/g36V86jWPkHUBbVsoT0/1jhDdqHnI2h8eizaJz8QgjZf04V74MwVdzFyuUQdu+tn6O49U71qEUWtg+ac8lhDJJ9p5Gf/jIaj34GJu9UIe+2mL2wjrZI9hxHMj0fxqN74cfoXnoNbuM2XdRcM7SfdRpNZCdeQPPM12Cnjg57i0aPAVxvE72Lv8LGn36EcuXy4Mlv/LhmaOdg2jPIF15F/rEvbs3K8p/8SiPNkT3+AuzkEWz8/gfo//PPYMFx13Ql7NgsWue+heaZVxXzgzAJ0oOLaD37XaQH/V4SjgGzFDNzaxr52W8ge+JFP/2w3DY7zwHJzGNoffo7SPafrvZvRy7+oNMM+cJXkZ96GbDZsLcmSsnsCbSe+XZYglT77OMVfdDZseeQP/kKkPA8HXjoHJAeOIN84SswWTvqqOMN2pVIZk8if/rrMK1JLTO2yybIHn8J6SOfQsziDTrJkZ16GcnMccVc196PvIP8qS/B+FdSIx3UOIN2JdJDZ5Edf343HXfzcJYe+59Cdvy5WHuOMWh/kFEL2YnPw7Snox34kdXI0Zj/bDVLR7jXw0a5dt57Cunhjw97SziVCLvw0rnTUS474gvaNpAePgc7PhfjeEfB5GNIjzwTTnqITWT7ulw4gyQ98omH8+M+WJ+Pyjr9YR3u6lAdnZhPwK0tj9AAsAXtX9maPhY+duxG9bedc3Ddu3DrK3Dd1er0Jlfs0A980O1KqlPE8olwfLfJWjsat+3MIdlzEv27yzH1HFnQfm/dgcXB+X018jdY0Q9ne/SX/oj+tQso318Kh1f6c/hQbA7/CZI/Ii5phmO6bXMKdnoe6cEzSPcvVE+O/dddjT+u0US670n0r76BmMQVtPXH9T5WvSpY441X3n4P3b//DN23f4Fy9Xo46bSakf3JhCM2PTmHwv/yV19H968/hZ2aR/bES2FXmxmbrW9cbBLuNH7MY3rlMI3rIKSZ8FBYLQtquE6DcO7d+uvfR//dNwdngA8i9gc5jaJ77l/+0aO4/hes33gb/aU/oHXum7B+OVbTz7GdfTDNKbi1m6N3x45/L4eDHdsL25qpLWZ3dxkbb/5w8LAa4ylJgztf2UXv0mtYO/+9cIJsLWtePxx+adOK61VDG9UM3ZwE8vGarg/ovfNb9K6cjzDk/1a9F0f/3d9h88JPgH6vnmvNxqsxj2jJYaPaZZdPVm/8UsP4+r0X3Yu/BvwbtcT0NP6+HHoXf4li5VIt1/bBm+1oht6pGdoPcKOGnf3+Udq/KcvyWzwtBwbl+s1qCWXqOFWrOdijpKDrZwxM0qgtwBBzf51odh7ob4YnurWwaXhlNqKeYwra74fNahvc8vZVuKKeteZocdX73dVVh486IhEFbaqga1L6XVH+7bHkvowf84je5iCeLYWFqXG28E8Kh/7q36hzgxk6or1AEQXt1TiwIeaIFofCGLTI/SlooaKghYqCFioKWqgoaKGioIWKghYqClqoKGihoqCFioIWKgpaqChooaKghYqCFioKWqgoaKGioIWKghYqClqoKGihoqCFioIWKgpaqChooaKghYqCFioKWqgoaKGioIWKghYqClqoKGihoqCFioIWKgpaqChooaKghYqCFioKWqgoaKGioIWKghYqClqoKGihoqCFioIWKgpaqChooaKghYqCFioKWqgoaKGioIWKghYqClqoKGihoqCFioIWKgpaqChooaKghYqCFioKWqgoaKGioIWKghYqClqoKGihoqCFioIWKgpaqChooaKghYqCFioKWqgoaKGioIWKgpaPZhCdFDEpenC9TcCV27seYwBXxHmL/V8m/G6utwE4t72rshYoe4iJWVxc3OZv/fCY9izs2F4A29/k8s4S3OYdwqgdTD4BO3GohusyKFevwa3fRAw6nU5cM7Rb+xeKu9fruTI/S9PF7JlwRy2u38ZuHKeogg4DGwZY7s/s2nHSk0KhoqCFioIWKgpaqChooaKghYqCFioKWqgoaKGioIWKghYqClqoKGihoqCFioIWKgpaqChooaKghYqCFioKWqgoaKGioIWKghYqClqoKGihoqCFioIWKgpaqChooaKghUo6Nzc37G0QQR3a7Tb+DfF2+5Yrl4nUAAAAAElFTkSuQmCC"
+}
