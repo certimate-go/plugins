@@ -1,0 +1,100 @@
+{
+  "provider_type": "dnscale-dns",
+  "repository": "certimate-go/plugin-provider-dnscale-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "831f1f5961e05c69e2953ad5fe71fcf90cbcba57",
+  "build_run_id": "48219426450",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6209510,
+      "sha256": "6d2f882773d033d4342fb8070031d28cdf68c0ebbca792dc29bdce5d74ab299c"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5836429,
+      "sha256": "56ffef3e827323d55c61a12d5afa09ea64f8241debb2c6d71d43958528013f22"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6201041,
+      "sha256": "6181ea9e9fc2466e5be95ec19bac2d3992ea178dfabab776547d82f84adb419b"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5842578,
+      "sha256": "7a74271830b5fae416dd779720940bd73682f529f411bfe1a802f617a6ca98b6"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5607282,
+      "sha256": "160506d6e934ed2a6039dcf699e2b28840469595cd5a12a8a06477d33606391f"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5940018,
+      "sha256": "7c2551e2f1d15245a99ce8918d40e40690e0b8d324bdfdd689812f56f25ccdb4"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6330114,
+      "sha256": "38b5f8885dff2beef18d6454d06262f1ab92fb21a59ecf0bc5419b021df7c21e"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5656750,
+      "sha256": "6a4abc626cd1b91ec47d07f7df19298bb3820146d5d36ab6ee2dc57ee8f1e635"
+    }
+  ],
+  "release_commit": "d6c30da187c7a690d875beb7544886825e0c3065",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "dnscale-dns",
+    "access_provider_type": "dnscale-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.dnscale-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "dnscale-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via DNScale."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "DNScale",
+      "description": "ACME DNS-01 via DNScale."
+    },
+    "zh": {
+      "name": "DNScale",
+      "description": "通过 DNScale 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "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"
+}
