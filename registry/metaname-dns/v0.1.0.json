@@ -1,0 +1,100 @@
+{
+  "provider_type": "metaname-dns",
+  "repository": "certimate-go/plugin-provider-metaname-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "c14e217c1546846f71f3a59cd8890e09864da126",
+  "build_run_id": "48221027137",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6173206,
+      "sha256": "42524bcc53185260da073b0b392d93a2bc16cd9c8d8efd1f2529f4a8db30e342"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5809839,
+      "sha256": "dcb1104939027631e7b7ff73b4b5ea238cf682d2707277d13821b99851cf9522"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6153947,
+      "sha256": "1cb729a3c49aebfe81e130ac086a2b7e10a54eef8628ce7e90c0c1522258cc36"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5830669,
+      "sha256": "ea7b563b8b013c915577b39578c3c254b960ff81a872e32403e3d14507d8fb35"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5553488,
+      "sha256": "3a31b957228d09bc8111516c2a7adcf9c7617ab7e9052198061c94b635516d46"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5913800,
+      "sha256": "cae499f2152f4154d87c2aadf8fd1c259333372e36f4906ceae820d117417c29"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6302940,
+      "sha256": "4f124d973fd0f53f8ba56ea76d9d586af9c292340130f0c2df9de7aec7fc1814"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5652830,
+      "sha256": "ba9c17ca87ba1868b15d51afd6624bf4eea154226c2e21c0f6157238a938fba0"
+    }
+  ],
+  "release_commit": "644b69c4e26760f909e6de22d7326155dcdeebb3",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "metaname-dns",
+    "access_provider_type": "metaname-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.metaname-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "metaname-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Metaname."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Metaname",
+      "description": "ACME DNS-01 via Metaname."
+    },
+    "zh": {
+      "name": "Metaname",
+      "description": "通过 Metaname 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAACD0lEQVR4nH1Ty07bUBA9tm+iENsJTswiDzbAovxCWTYSmwqRyGoi2rQqGzb9h0r8AywidVkJKCoCIaEKtrChdJmkC3dDSb4gwXnZ1UzwTSK1nYU9d+bMmcedq7ypVAIAGI1GUBSFVKiqir+J7/tAEIACNE1jm6DPcDjEs9VVBnQ6HbQeHiRgOjht27AsixM0Gw0IISCCIEAsFsPH3V0Jfru1xQFhRYTpdrv4vLcnMe+rVQwGA6jkzGSzEkjybnsb/X5fgqm9lxsbM5hMJsO6Sh/bttkYZnxRKEBomgRTW6+r1RmMvbAwIUil0zPsJE65zLOh7M/X1rjNaUwqlZoQWJYl2b/f3rJechz0PA/e4yNelcts+3F3JyuYnyZIJJMyc21/X+qF9XUudWllhc+fajXpm08mmUDQtBOJhHS4rotfroul5WUUSyXk8nm2t1st1Ot1iTNMk29KJRY6hBLXdRwdHLCezeWwWSyy/vX4GIauS5xpmuMWfN+HaRhs9DyPp39zfT1zjSRXl5fQhGAMV2AYCGQFxoQAigJd1/Hl8FAGf7u4QDQa5QFOE/jhEONPpfV6PQbRGp+fnaHdbnPvpycniEQi7CMMiU4VhEOkneZrfMpIQLJ92Nnh81w8Lq8v/JOf173iOEH4kKi83/f3/32N+cVFXipNVdEYPyiBn83mOLui/DOYhHyUIHzSVPkf1HP/fSIa0UQAAAAASUVORK5CYII="
+}
