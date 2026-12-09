@@ -1,0 +1,100 @@
+{
+  "provider_type": "namesurfer-dns",
+  "repository": "certimate-go/plugin-provider-namesurfer-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "2adffa3f40c3e92890ea08113123029298ed515d",
+  "build_run_id": "48221024700",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6183363,
+      "sha256": "98132c0a1ae008b9885fec87f84e01273eca0181db2f38255a7d3f753e0b7140"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5829722,
+      "sha256": "90c848b5a9e6197e1d02cc4f00e737539712c0d85379d2986489b697d05fd61a"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6195661,
+      "sha256": "41857fd8662a9e8fff6ae1a14e36e6389dc5a45740d4d9dceb66e6e46401d41a"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5848667,
+      "sha256": "b8517b9642bc541d847808e62c11ae9ce1c80adbdbe8a9615e5b57f84d188d04"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5590109,
+      "sha256": "6154448aeb9dc5445cd977937bb76371b5ea24e313bc7f92af346632ab2c7347"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5938371,
+      "sha256": "094910fb7de3d99baaa9bb5ccbff17351f41fee73fe285fccd8945d0bbae19cd"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6309390,
+      "sha256": "4edc688cb40b0cec17ef31db2c9133bc8d0d820fe135b07a9d4c6871828c3906"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5665804,
+      "sha256": "7c0583fb85da7ccec4cd07a03ac19e01387075219e4c86591c4db8d3c43097c0"
+    }
+  ],
+  "release_commit": "c22d83aa5b7768194250c52b90f2bc9ea91ae36c",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "namesurfer-dns",
+    "access_provider_type": "namesurfer-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.namesurfer-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "namesurfer-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via FusionLayer NameSurfer."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "FusionLayer NameSurfer",
+      "description": "ACME DNS-01 via FusionLayer NameSurfer."
+    },
+    "zh": {
+      "name": "FusionLayer NameSurfer",
+      "description": "通过 FusionLayer NameSurfer 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAFVElEQVR4nO3dzYtVZRzA8cdBmHHRFM09m97UyaGF2Ex67zVqExJRiyJDCAQTRp0sR5qS/oQybTFTJLbIVatsehVaSIv+igLfipQgX2bCtjI3btBauvec8zzP93y/+3P5Xfjw8MA5zznrer1eL5hBGok9gFmZCdpQCdpQCdpQCdpQCdpQCdpQCdpQCdpQCdpQCdpQCdpQrQ8N6Oq1P8Ls62+FP6/fiD2K3aWF+bkwu39vGDT8Cn35ym9h34EjYm5II3TMB954O6ysrMYexWoKC1rMzQwJWszNDQdazM0OBVrMhgEtZsOAvnT5VzEbA3Qf88E33xGz5Q9azIYBLWbDgBazYUCL2TCgxWwY0L9fvRYOH31XzODGx+8JTz+1kw+6vzK/dvBouH7jZuxRrKJaE/eHz8+cCo9NPcoG7TajGZjPfLoUNm96ZOjfShq0mPm1SsScNGgx82uVjDlZ0GLm16oAc5KgL166ImZ4rYowJ3fq+z/Mq6t/xR7FMsSc1AotZn5Fa6JSzMmAFnMzMH92erFSzEmAFjO/oibM0UGLmV9RI+aooMXMr6gZczTQYuZXRMAcBbSY+RWRMNcOWsz8ioiYawUtZn5FZMy13SkUc3Nummza+HDUOSpfocXMr0gEc+WgxcyvSAhzpaDFzK9IDHNloMXMr0gQcyWgxcyvSBRz6aAvXLwsZnhFwphLBd3HfOjIMTGDK4pW0phLAy3mhmA+vZg05lJAi5lfkQnmoUGLmV+REeahQP/8y4Uwe3hBzOCKzDAPDLqPeW7+WLh9++/yJ7IkKjLE3G9dr9fr/d+Ldj3/Srh5ayXk1HPPPhOe7O6IPUY2bZ95PExu3hhya6Cn7XLD3G9629awZ/eLscewiot+6tuszARtqARtqARtqARtqARtqARtqARtqARtqARtqARtqARtqARtqARtqARtqARtqARtqARtqARtqARtqARtqARtqARtqARtqARtqARtqARtqARtqNYP+ibP3LpzZy2c//Gn2GPYXZraMjnUt8IHep1ubn2x/G14/+RHoQF/NfsW5ufC7P69A1+P33KIuVmhQYu5eWFBi7mZIUGLubnhQIu52aFAi9kwoMVsGNBiNgxoMRsGtJgNA1rMhgEtZsOAFrNhQJ/74Xw4/uHHYgY3MjJS//PQMXJl5tfePh1e3fMyf4U+u/ydmBuA+dTSibBhwxgbdB/zeyeXxAyuXRLm5EGLmV+7RMxJgxYzv3bJmJMFLWZ+7QowJwlazPzaFWFODrSY+XV2zFSGOSnQYm4G5k8WP6gMczKgxcyvUwPmJECLmV+nJszRQYuZX6dGzFFBi5lfp2bM0UCLmV8nAuYooMXMrxMJc+2gz371vZjhdSJirhX0v5hPLIoZXCcy5tpAi5lfJwHMtYAWM79u+4kkMFd+BEvMTcF8PIyNxcdc6QotZn7dxDBXBlrM/LoJYq4EtJj5dRPFXDpoMfPrJoy5VNBi5tdNHHNpoMXMr5sB5lJAi5lfNxPMQ4MWM79uRpiHAi1mft3MMA8M+suvxUyvmyHmgT9eP7NzV1hbWws5dWh2X9j90guxx8imojURRkdHQ24N9CxHbpj73XfveHjowQdij2EVF/3Ut1mZCdpQCdpQCdpQCdpQCdpQCdpQCdpQCdpQCdpQCdpQCdpQCdpQCdpQCdpQCdpQCdpQCdpQCdpQCdpQCdpQCdpQCdpQCdpQCdpQCdpQCdpQCdpQDfT20eVvzoXcmt62NUxtmYw9hqUI2izV3HIYKkEbKkEbKkEbKkEbKkEbKkEbKkEbKkEbKkEbKkEbKkEbKkEbKkFbIPUPS1wcmzw5jNAAAAAASUVORK5CYII="
+}
