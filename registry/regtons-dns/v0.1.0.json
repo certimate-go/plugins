@@ -1,0 +1,100 @@
+{
+  "provider_type": "regtons-dns",
+  "repository": "certimate-go/plugin-provider-regtons-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "c93769f3e61af2c0d512bda82486e62cac7e8758",
+  "build_run_id": "48221926283",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6289302,
+      "sha256": "397bf1a0efa32429c152d6a465aa42b4539cb670de79373c6292e9ef7b16cb71"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5913815,
+      "sha256": "5319ba362ecb2be7b16fe9343574ae7feff9ef493b2e1f833862396a1f8254c1"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6305194,
+      "sha256": "c386c143385be022c94bab2429df0dd6a956ed733bf8173e1d312ae707169284"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5922223,
+      "sha256": "2a6bbacbcb41d13af12f77cceec6e5d12ab62a16c34e3e84c745a2a892200a10"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5656747,
+      "sha256": "1af6654b396fa6ff7d9d5089b15d18fef0063aec3e4cc48da0f7d7b852a820bb"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 6002585,
+      "sha256": "c20f9c0184191378866ce1df7e109185020f60affd350d064199006d3946f84d"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6420829,
+      "sha256": "2fe41b5ef095bccbe17cde4f3c8e33071a5653538ea2824ca928722372b609e6"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5755074,
+      "sha256": "f879109fd58714a8427af0788696c0d25bc501e13e344fcdb3fcd6c773698f44"
+    }
+  ],
+  "release_commit": "6f733c4b3676e76c5565dd88ad2996244548f3a6",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "regtons-dns",
+    "access_provider_type": "regtons-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.regtons-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "regtons-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Regtons."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Regtons",
+      "description": "ACME DNS-01 via Regtons."
+    },
+    "zh": {
+      "name": "Regtons",
+      "description": "通过 Regtons 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABZUlEQVR4nJXSP0iWURQG8J9mhFI3qkFBbGmopalGlwzukg6uIuFYRENEEUhNNQTRKi2tLRF80vSG0JYgDQVhkxAGTkVcqOgPFOftFb9eo08PXLg8l+e5z3PO6bObqso1XMI7TMmp9O+C/AS3cQ9H8CDggR2SH2ISI3L6qCprWNiZQFVmMIfDcvrUoMH7HJf+HuR9uIuJLnLUKXzvLcAtrMjpeQufwIv/R6jKXpzBxRYe2DjO93JwDmtyetXCNxBxrvcSOIjONjSnt7iCC9sjVGUIx5ofHsmpbtQ/6tfmZaAh7sd9nMAb/MQ3VQmhRTm9bgncxJduB0sYw1k5rTbjO16vK/Oq8gHPEPbnG5fTQexrHCzjq5yiw39XVfbgBk5iFEdxVU6PuwUiQqxrZI6Hl3XOnN4370GO05FTvYGb9Udg67dZnMYhDNdj5A5+4GnMoLWRLYEtoUHERC43vTmA9XozWw5+A9LWY3wo5FH+AAAAAElFTkSuQmCC"
+}
