@@ -1,0 +1,100 @@
+{
+  "provider_type": "gandi-dns",
+  "repository": "certimate-go/plugin-provider-gandi-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "40b18ea59c010ecd6e1673db1fae9f3bd5bdbfd5",
+  "build_run_id": "48219926747",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6264182,
+      "sha256": "2391d452ea9e84163d0273b14694a06a5c7a15583fe25feeb51704d5e6dd39a8"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5871057,
+      "sha256": "7f6032910d65f05002a8ce9a403c37f111295fb69a775c255b59c2ce7b7e55de"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6240413,
+      "sha256": "d8b09502943e8d16b9887ae896ababfcc88fe0792ecaf7007e176287d95208c9"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5894770,
+      "sha256": "8902a987073c084a73baa9332b152f812be56dcbf7dd1054652f3b4d15503705"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5651131,
+      "sha256": "69f6d4c5618bb4822edc06c540565bfcf47e5558ad0871661846b7c93208ff2b"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5996461,
+      "sha256": "8d4c7996cd50670eac73d540d92803d489bb539ef2d4d948d35a2a5d9d992b5a"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6390349,
+      "sha256": "cae9a484ca2db9510c5edf084dc366cdb2243accc1a02cd6f5d5e1f24c192b75"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5715929,
+      "sha256": "4a8b4da9aa25067f4b6e73b537ca893921e4e7b94666b8f7e21d229a418d8ac8"
+    }
+  ],
+  "release_commit": "21668da194a6f867e63eeae87c316c421a4fb4de",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "gandi-dns",
+    "access_provider_type": "gandi-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.gandi-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "gandi-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Gandi."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Gandi",
+      "description": "ACME DNS-01 via Gandi."
+    },
+    "zh": {
+      "name": "Gandi",
+      "description": "通过 Gandi 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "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"
+}
