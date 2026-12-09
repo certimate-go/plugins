@@ -1,0 +1,100 @@
+{
+  "provider_type": "zilore-dns",
+  "repository": "certimate-go/plugin-provider-zilore-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "8ebf70d49a410aadf766cc133fa4db19c669cf6f",
+  "build_run_id": "48226393279",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6194181,
+      "sha256": "78e0443e644989e10953f24196b31fb7a4439910f6e2ed48f7ec4f7cbe71125b"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5823313,
+      "sha256": "64acee6214a75a025d7b57002fcd5237752febd884990df5aef573e7ccd2f0d3"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6174193,
+      "sha256": "e2ed929eb86d0b4b295ea6fdd5203e16a9e69604a237475fe366976fd7e1a1d5"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5831066,
+      "sha256": "66d864c55fd9a9237fdce8992a1992c5f654e39691c17d09e22c2edf271b5019"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5613828,
+      "sha256": "aefbf4e2788b6eb37bcd88009c4b713e54c03845b164ea0ccf516e8efc2586b7"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5948501,
+      "sha256": "7670679941c66d4ece3486386d978fbb94c93e93409a2392f5eab9215206f8bb"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6301382,
+      "sha256": "0b0c4a4238c309fb0349e060f4a42e3b8a8a056f4eb20090e606120d5f176e0e"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5660596,
+      "sha256": "65e4dbf23cf5d1b80d506378bb34271605e378d40a5b34566630b6139afdca40"
+    }
+  ],
+  "release_commit": "54fd77c9f23605d298d9d9add4f65d40e93c98ae",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "zilore-dns",
+    "access_provider_type": "zilore-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.zilore-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "zilore-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Zilore."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Zilore",
+      "description": "ACME DNS-01 via Zilore."
+    },
+    "zh": {
+      "name": "Zilore",
+      "description": "通过 Zilore 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAD0ElEQVR4nO1WS28TVxT+ZjyJHSd2EtuxHccxaWIcQgjQ8BRUatUW+lDVbqouWLBg02X7D/gD7EFiX6liARIsEIK2ClLLQ6AgcIRCapOHk/gZx3Zsj+2Zi85JYorkxIkRCmr7WSPNzL1zv++c893jK/18fUxgByHvJPl7IUCp/Vp6x7RiJwWI96sE8k4LULY6UdN1dJiM6Gpr4eelgorESgGyLIF+/wQ97enqhN1sRHgpi7nlHCRJakyAEAIjbju+GvSh22J+Y6GsWsL92Rj+nF5EMl9k4gF7O86OBtBuMvIcXQhcvBfEVHJ5+wI0XeC7vX34dKCnZgQWYzM+93vxSb8H4/MJTCbS+GHED00IXLofxD6XDR/1deMDm6UBAQI46LHjM7+X0//b1BweReJYLpbQ2WJEwNGBo71OzooiyzjsdfJFCCXSaG1S4Oto4wxMxmuTbyqAPqToCFee/o17M1GOjFCsaJjPrOD3UAR+eztnaNhlq35L4uii8t14Po2XS5nte6DJIMPVZka6oHKdzU0Kfjq5H6qm4dcnU5jP5rnmoVSG/UEoazpuTs6gRVGQK5cRXEwhRkbdgLxuBijiRL7IJXC0tsFlMfPYj8eGcf72Q74/4nVyFgh/hCK4MzUHSK/3xWbkPL7RAJE/jy3B1mLkrZZcE0KwmpphNTYzyTd7dvG7nFpmckr1dvqovOGAJOHaRBgGWca5Q0P4dqivGk04lUG6qOK4z8ViCLdezLI3CFT7txZAyKplXBgbR6FSwT63jQkeR+K4/HACiixVTRpfKeDuy4VqSc6ODuJwT9eWhCj1JuRKZfwy/oKjlyWgogu+P9brhM1sYpKrz8JV8jMHd/P9hx4Hz3swF3u7/wIhBPtgyNkJX4cFRoOBhXw9uFr7JwtJBGMpnudeMymBvPBFoBeVNd80lAFdCN5ip/xe9gIhX65gMZvn2lN2qEese4O2IJnVY23FCZ+bGxY1qYYFOMwmfBnwcSOJ5go40O3gftBvs/L4ZDyNkqZx9BQxleevmShH3WNtZZEVTYdikBsToKypp0ZEvX65UMLpQG91fLSnCwN2K8bCC3i6mESqoKJZljHidnK5rk2ENiUnSLVPxasf6brA9/sHcNLn5l5AkU6ns3gcSeDjfg/sZtOGpbsbXsDVYKhGCyY6sTUB64sREZ0FMmqJtxy1GkrOsNPGbt/VaYFJMWClVOF/vQezUT4H1O6CbwpQUAe0CB0+6Fp/5mUE8Cya4tSvOn31PfUHirpeC96ygHogsiaDAY1Cqf168737rzqUyv8LwH9dwCuFD5VQpQOMJwAAAABJRU5ErkJggg=="
+}
