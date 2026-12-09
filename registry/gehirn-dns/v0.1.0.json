@@ -1,0 +1,100 @@
+{
+  "provider_type": "gehirn-dns",
+  "repository": "certimate-go/plugin-provider-gehirn-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "8de3a06264fcc72c4d11c47b202da67fa102a219",
+  "build_run_id": "48220211239",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6178844,
+      "sha256": "b84b942fefb8cc5c4e6245224b572b1eddd98ac7f6b3acdfa824510b1aea3bec"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5813596,
+      "sha256": "106ef217b353ef65b8ce3f13eb4d1fb61dba6c3f22d1f1988f9ced4d095be838"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6194280,
+      "sha256": "a6a181a62bb115f68b5ad9b66202aa0b1e50065a7b62223dea12cdcffad28eba"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5832381,
+      "sha256": "7c80412e2a3f8f6eb6c35cbbdacc75369e6646239885d775598ec84183ed6489"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5584437,
+      "sha256": "a301d089102c00c323bc8b08d99f7e9a793ac6e0b9d3c16e2c3b054292d20922"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5941831,
+      "sha256": "a53d987e633c3bd50302c32e74f34afb890ee8e564c5affe785a60ef9e1637a5"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6301737,
+      "sha256": "a0ab5d193a739c326bdc107d3060d301ee83628c34c646fa5ee6e768f6276624"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5651401,
+      "sha256": "1622d6c63a99040dc5d60348969d38101ce93b7874387acc5f04f454cc69fee3"
+    }
+  ],
+  "release_commit": "ba70b0050c3a4488c975bad68c95954345907297",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "gehirn-dns",
+    "access_provider_type": "gehirn-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.gehirn-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "gehirn-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Gehirn."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Gehirn",
+      "description": "ACME DNS-01 via Gehirn."
+    },
+    "zh": {
+      "name": "Gehirn",
+      "description": "通过 Gehirn 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAACBElEQVR4nLWTP2iTURTFf/fV2o/YwdGhhA4dAmYqRoODiKNEEAcHEQkWjCniEKRIsVL8ijiIQymEhCbExbGLQUQyOSVGpNQgDrXY6OCfiCKYxqZ+V15MQkiDi3iXC/fde95755wrgDAgjiTzoygJEQ2A3ATWi/HIrj7pBwgn8wY4BywA/na5ASyieqc4ferbQIBwMm/TUdC7IGGg3hqC18A8MA76QZF5gWwxHtnpAoST+XHgNnDWFhVWgNlSPLLe+Y5AArgGjAKrwAxQkKCbHRp2nI1h3z6/MUMvVEkgPP1R+2hnT4xU1wKm2Vgu51Lb4WR+zH5NPe+8ftpEP1cnjaI0G1t761+/VIHDpemIHZ4AXQEtoN6SvTEUjZ38VXr4Hoh6q4WsblYM9e/GEvYnVHeK8YgXdDN+0DWQ0z38BgBL0uWWEs2f250DM0BBB8QZJC2wv79g+Mcw/wNgA7gK1HpqHugykP0bwNhBN2Mt61TmppbaxC0i8gQ4VM6lL6HUQtHYGdCupyXoZizVFxUWBA4AVs4bwIPK3JTXaQxFY5Ntlx4HrApp0NmulYNuxjJ8HbgC+ICidZ7z5tlbgVuKXhBkD+gjVZl5fj/1qvWC/mUKupmJtq3tUxmpvmyYZsOnSkWkZd/H5Vyq278LoA1i0zFF7znvKn6zvWWXKV3OpVoL1Bu/AS6Uv5d0zT81AAAAAElFTkSuQmCC"
+}
