@@ -1,0 +1,100 @@
+{
+  "provider_type": "scaleway-dns",
+  "repository": "certimate-go/plugin-provider-scaleway-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "565d030ab0ddbdff81662359bd5f4b3a5561920c",
+  "build_run_id": "48221938809",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6262850,
+      "sha256": "b1fc5f8eb0f6c4ad489733fbde152968308d164c3337643cd59af59d86a813ff"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5903465,
+      "sha256": "eaad64d441077f67f8216dacd0a4e3d7b949f5c6a5bb8fe7c44e9102b4183b7c"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6266290,
+      "sha256": "cf99b0746e83915a46d15b4f765f1c66046d9e26866e42fc3fe1cddf801f9c06"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5894461,
+      "sha256": "862a29979a06389b439c1bd5717b360c0e2f410a57c75151a6260808797b6cb4"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5658886,
+      "sha256": "432eb68c23b3a1646eb43367659e5cec9554778fef0bcf1ef9502612dc6b1166"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5991121,
+      "sha256": "182ebaaf9b684d501b72028e1d389d9065627dd24c9ae7d1ba6d6b92012069de"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6389660,
+      "sha256": "2d241a119a2ede9201c5b24dde7795da33ed0e652575daab816ca8d40d39fef8"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5764791,
+      "sha256": "bc4682e9ea8ac78574c81ba822065c085b9a7be7c2ceb887e28e992b5ac615dc"
+    }
+  ],
+  "release_commit": "b40b5f0b8e7dfd9998f5af4542b2b6e3029d6465",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "scaleway-dns",
+    "access_provider_type": "scaleway-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.scaleway-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "scaleway-dns.exe",
+    "icon": "icon.svg",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Scaleway."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Scaleway",
+      "description": "ACME DNS-01 via Scaleway."
+    },
+    "zh": {
+      "name": "Scaleway",
+      "description": "通过 Scaleway 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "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"
+}
