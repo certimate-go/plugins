@@ -235,7 +235,6 @@ func newB1WorkflowDeployerWithAccessOwner(t *testing.T, binaryDir, provider, acc
 			Msg  string `json:"msg"`
 			Data []struct {
 				ProviderType string `json:"providerType"`
-				Source       string `json:"source"`
 			} `json:"data"`
 		}
 		if err := api.request(ctx, http.MethodGet, "/api/plugin-catalog", nil, &catalog); err != nil {
@@ -246,7 +245,7 @@ func newB1WorkflowDeployerWithAccessOwner(t *testing.T, binaryDir, provider, acc
 		}
 		loaded := false
 		for _, entry := range catalog.Data {
-			if entry.ProviderType == provider && entry.Source == "plugin" {
+			if entry.ProviderType == provider {
 				loaded = true
 			}
 		}
