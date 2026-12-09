@@ -1,0 +1,100 @@
+{
+  "provider_type": "ddnss-dns",
+  "repository": "certimate-go/plugin-provider-ddnss-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "60bed428e588644c68ab357ef0386e012da9ffa7",
+  "build_run_id": "48219451758",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6258909,
+      "sha256": "4f6ec2d74a7cd09e3fc3eaebc31b945187952756aa9a74a64ae188cdcd649292"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5885675,
+      "sha256": "c19478c4939926bc99143a5164e6f704463e5223c6d222e90c5e0122bb09494d"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6239648,
+      "sha256": "5405f151192c8efdb4b25e191088c06c3db23884260ae1e959fb2a1795c30606"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5877938,
+      "sha256": "e7e36c604aca6a4489ad04de3dd8ae8190fff16bf0203266ea85acd5bc3331b4"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5642614,
+      "sha256": "0d924ffd490f0ecc75af22c22d05d7c63ac05fb2b4d07fb1998e368223da2758"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5989754,
+      "sha256": "ec2758c998b575b446000b56e37c61d6265bb7541a821f041d3ec7c5d9fe8340"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6383429,
+      "sha256": "0ca65919184ba763c009c3ec1ac54e583552285008ef7fe6d0bfad2d431421b9"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5727739,
+      "sha256": "4f59aa302c5267cf27eca6e83d018dee72df3e45c0f53d49c979948edff15381"
+    }
+  ],
+  "release_commit": "5f5f0b99c6433f0e92ce7dddf90e67fb07663838",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "ddnss-dns",
+    "access_provider_type": "ddnss-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.ddnss-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "ddnss-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via DDnss (DynDNS Service)."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "DDnss (DynDNS Service)",
+      "description": "ACME DNS-01 via DDnss (DynDNS Service)."
+    },
+    "zh": {
+      "name": "DDnss (DynDNS Service)",
+      "description": "通过 DDnss (DynDNS Service) 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAB80lEQVR4nL1Wi7GkIBCcoQzETJZMlkzETDATNhMz8dUwoiI/Ue+6isUPSzc9LYpQxgLtwJbBXYnc2jr/58P97wcgZRO3g3iL3NoRrNXuv08FLDzR2EQuZQttXsCyruIWubXQ7EJ3JF+W6+6lyO+40B1Ppilve7/9kAODc4FIU+TkgpSaVoN3QxhhpjZz80KJ9EhuDCv66FXZBYjDMSpVr78HiSAnPIhcKenIf1qC1tey0MFD9D274MknJWG2W7WgtQTY6sL3OzgRAINbOZWITnsJl1wQ8AJYwJ4Lgr3ogkhce5QFH1gWVXdBwIug2h9dICE1iMx1dsE9e/U2jbsLXgRlwYspudAV5V2Nsh9+2IyImMTUsiAK917LAvU5F0R6OnopNLwYMnAuVIIg0sSI3J67sInp0y6IkHwjDjFTLTld5z6Jw6q3fWFmEWeIkDwJVFqD7KUjlTLsky58Yxd8FjIC/gHmOAtrOYOF4n5YdMENMFqDnWMXqPdQKlw9fbSwiJg8xVFK/6I1fWQsxWaMdo1AfXg/BuaFpGH0yC5QJk5unEFvSmRTMZx3dxpLfqSUNY7PcOzl7p5P9gwC/gMoO5yfGF3LRByqNiilcRgGGMfxfgbMSlzb18/wHyV+wzLGRnxYI31CTCAHSmOrDtyx/Qqxxx9NmTWOPPFdmgAAAABJRU5ErkJggg=="
+}
