@@ -1,0 +1,100 @@
+{
+  "provider_type": "leaseweb-dns",
+  "repository": "certimate-go/plugin-provider-leaseweb-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "5927955eedcc1e0f7bdcecde584d59a9a8b630bf",
+  "build_run_id": "48221369836",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6208115,
+      "sha256": "52ab16ad3078d62b87d7dc5cc346232ef3557fcee90db34e990033812478bcc3"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5801560,
+      "sha256": "453e035e8e3205160587cb749e37a0682b538eaecd6a658c26afa03e54623062"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6163246,
+      "sha256": "e60613012c0d96f2d2c98f6491776e7cdf0b8fa58ce7bed79a82be547bbee31e"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5823957,
+      "sha256": "fb62e82af86799dc7d41039f6ed008d393bf31aa6bbeaa063f64447fc5b3c819"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5566260,
+      "sha256": "b506b86e02e4fba356eca84e1d24a3af6e3e3069e42b7bd3a2a1dbad577ddd22"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5915648,
+      "sha256": "38a6583f79b4e60a1ca692a2b5463e361f57ab152c6992e02313fa74197585ed"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6302164,
+      "sha256": "9c2fa07a8f4639f0da74264cb923af6b97ebb3c32f7422bc93c9b92b693f40f6"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5652235,
+      "sha256": "5772626fc98defb71a574ea2f4405c64b5c10e23fa4f1a4973e6960a467ac31f"
+    }
+  ],
+  "release_commit": "bcf6cb976178349a6bf6aa8ce46ecec5610b8b1c",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "leaseweb-dns",
+    "access_provider_type": "leaseweb-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.leaseweb-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "leaseweb-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Leaseweb."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Leaseweb",
+      "description": "ACME DNS-01 via Leaseweb."
+    },
+    "zh": {
+      "name": "Leaseweb",
+      "description": "通过 Leaseweb 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAEIklEQVR4nN1ZWUwTURSdeYypRBnARNxqF2XR2iJFlMqHLFE07vwYjR/ghyZ+aCIaExMjmPglRkU/VDSiMVo0yuYWibIlkhoXKmDdLeKI2iZSBlmqMM/ckZJKirR0hjKeZHJfX9KZe+7cd899b0iMMSFlIELiQITEgQiJAxESBxLjpi2fvyp35xwvVMavxdfK7mfBHNftCO0+Gfu9+4gKO0u3Ff9qvJYFc/4+iyIEdjy/oCj3+s1K3mkA0/pNDZazW+IIJxvOj99VZMDVe29vIYpML0Gzl5YHgQ0Oaw8IgbrHDcnguOlpU4qv/+X8JEMFynGhyFBjwXF/yPhEABbkjVuVmWI67isZylvH8wuKDjBfbPyCDCS4fjLci+JM2caiVEoqjg8Gx5j4LKBGy3FSRvtcIr3BAAEH2xF6/nJ5dqHx1g72Rydfr4WAIUFXCTZoitZMTtaYMeiBgCChnT566vJBIR3XRKvNhgRd1bLkRWVJC2NrXPOgvH3vKjIwy6ix/ZUOt4MdOaHgPc0kmZt39uj5K+W7RnoTeuKENkOCtnpulKoRou3usLfoc7QoMcuouE+mNML5IwTbLHrMMjCnHpaAQr8GjyS6c6NUDYYEbZVixtSPhIjobalLJnrYcM5u0cNb48eMKQXScXzmHf0/CUB0NTHq54nx82p9jS6sKbBhdEi7ewpBT4Qma8wj6Xs8gQInXbkP0dXEqM2J8doasNo5s83EMIoM1vSkMQ3so2cvlvC/3YTuzJF9GSvSFpfC+Oel1fWD0wLJDdWuMTlzUS1vZXQbGaGp58e0vDkoTDHkW6ZuG4/pmVabChx2jxag6dX7OLajM9Ty+oOe7egMf/m2WQfW8to639sFD/8FApAKnnKa66/nPNzHHgBpQ8poB4yD4rPyqegVpRQdMsHBtNrUEMXPX+0KIMO02pRjUbyw3RLnynfObpnPE9i0bX+15Y1V0No8KnD+2VsgSTr/X+2JNdHqf1aasQ7KWHAopaLqUQbsXcf6Iv4LMroNDMV2dIbJp0dY01MTS8Qoo0KCHFRGeQKrNu2qH07IhlJgT0IGAXEvDJqYWbwgUYqkml5abhVayEiptxKk5Ju5XKm301jqGxrc/4FDrC2l8cyhFBeJnosr64XcUgbvaSYHlBgWW/b2zTmNtcZJeTk7t8inRViFeIirQvV9a4oTej88ZCuxYd3SCw9vn5slJBHsZP0+ifa5FxKDiFBA/frhVTPnTsSwQDsgPIEAikwvoZYf3jJu3en1Pp+NAhG4RuNw1x2CHe66AFUlaWFsqphEkJjH62IRQaP9gWMwEU+fmIYD8vMTEwFCJvT1kfmizD5wrBD6rLsP6tbDXF9XW2jXCd33rjwl7inZWvyz4WoWzPn7rAEllioQIXEgQuJAhMSBAu2Av/gN9/OGvG5n9zgAAAAASUVORK5CYII="
+}
