@@ -1,0 +1,100 @@
+{
+  "provider_type": "wannafind-dns",
+  "repository": "certimate-go/plugin-provider-wannafind-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "90c95fcfafaa4ceff1b0afb56bf5cd41f0e0c63e",
+  "build_run_id": "48226159788",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6192654,
+      "sha256": "821e0c1637426b7f281ed44c4f0053e8f00ff5375c29759b6a9646aa4858ad31"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5831986,
+      "sha256": "835d4b29680c1b08c68df647babb5179deb7af37af38f01b169d359c1c97e74b"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6204295,
+      "sha256": "40e183b41031296ad4a1174664ee226f715d3168778f5432000687b2eea5cede"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5842190,
+      "sha256": "89d837a1f4dd8ab70383776c4e418f229763d1e47544ec60bd8d11fc6a5b13b2"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5575030,
+      "sha256": "87e78f420323decbdfd11db5406c09157706f2a21990c7cabc0b900cfcde92d5"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5927773,
+      "sha256": "06787cac54c47915c29ccb642c576f9791ec705c99493e46c1b0660b20731d02"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6316878,
+      "sha256": "8a0e1441321ec4d2f11833ec3351c8c16468deb8584f6f49bb030a4010541c84"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5656508,
+      "sha256": "7606d3b3161febfeb28ac4847710b4c2b0af9941191db3df1b0c512161298978"
+    }
+  ],
+  "release_commit": "39c5c4a4f4c720646ad417d71b0aa6627e919431",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "wannafind-dns",
+    "access_provider_type": "wannafind-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.wannafind-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "wannafind-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Wannafind."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Wannafind",
+      "description": "ACME DNS-01 via Wannafind."
+    },
+    "zh": {
+      "name": "Wannafind",
+      "description": "通过 Wannafind 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAyElEQVR4nO3SsUpDURAE0PNeYamCrb2mUUmX4AeITdDCdIKIX2CZNn+RFELKRMUy5APS22hnI0kTG0tRnyysYJ9CEAcuO+ydWXYut6iqyjIol3L/jQHF/uU86ibu0MVt3q3gPvkO3pIfo4MWnmODGqaoY4RzrOMJW3mCr+ECw9SGpxYbLLCBhxwWeMUqPn9E/e4FHrGNlzLN19jDWZpC+I4DHOIje1FPsYub8JbooZ0ZrzLjDE1MMEYD8VhHGKT2BP3i/yf6/QFfygQtcOAvna8AAAAASUVORK5CYII="
+}
