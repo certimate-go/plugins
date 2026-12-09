@@ -1,0 +1,100 @@
+{
+  "provider_type": "godaddyv3-dns",
+  "repository": "certimate-go/plugin-provider-godaddyv3-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "9b6f7fba2093549a85b7dfe965f96381e8919b19",
+  "build_run_id": "48220342352",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6181264,
+      "sha256": "971d999e90ce14607cb76e051f5445dd14fb308734c51c7b4bd3dd2cd99e9a8f"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5807660,
+      "sha256": "70bcac3341fbda99d12a1f27fe6e791085cd3713e0148c82eb4b7b54ed84d130"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6168176,
+      "sha256": "28d3cd9ed4853a52837c2621f60d5a6905696bfc80b798bd3d51186e81ea13fd"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5839233,
+      "sha256": "01262b4b540fa1bd13fe2b39ad2387f277a393f500368b14f8da9f154553b24f"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5579799,
+      "sha256": "5e0a92b47337f676f5f1168e2718626f38a87744a81ff5de2fe8300dacabd858"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5929733,
+      "sha256": "c5c8622fad797ac572460ae829bec4ae3b40df3b8ce451037e843457686a6cb9"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6319638,
+      "sha256": "10d5ea118b77bc01540c143ff6e521fa0b771abf91ec14550e6bf466586a1935"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5638777,
+      "sha256": "94249efc88dbc4cae07430593361a38d7221b623a2dbce915c1deec376e98a4c"
+    }
+  ],
+  "release_commit": "f74d89e51a32957e0c3548137a4ec37380d57b66",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "godaddyv3-dns",
+    "access_provider_type": "godaddyv3-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.godaddyv3-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "godaddyv3-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Go Daddy v3."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Go Daddy v3",
+      "description": "ACME DNS-01 via Go Daddy v3."
+    },
+    "zh": {
+      "name": "Go Daddy v3",
+      "description": "通过 Go Daddy v3 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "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"
+}
