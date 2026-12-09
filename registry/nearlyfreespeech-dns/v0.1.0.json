@@ -1,0 +1,100 @@
+{
+  "provider_type": "nearlyfreespeech-dns",
+  "repository": "certimate-go/plugin-provider-nearlyfreespeech-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "7e4fc06aa35cf325febade90b3d663bd18716f58",
+  "build_run_id": "48221175940",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6173377,
+      "sha256": "36d36a82de4bcd8691d30d5cd9ed7ed249b84a00791b479deff85bcb6e9eef1b"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5809951,
+      "sha256": "6804cae7c9e3b1fc3db1680db8f804e370a76e80a68e69216891e3b0ba1b9375"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6185257,
+      "sha256": "a1f33ec2c168995c17fdceb09a2e94910baec43af9b075420bbe07453047e70a"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5833613,
+      "sha256": "fdf784e74f40ff6818ef4826b9b3d128401866927644eaa64ecdeebde161078a"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5586659,
+      "sha256": "49b69336f1c05604f410a5954d4794ad91c85bb657d6e225378d06ad05800519"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5941345,
+      "sha256": "21fa0a6ace64a51a9fea4ca21b90ff42a615c9b692bf1b4c1e23bee5cc985309"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6317797,
+      "sha256": "095d5781513b10c5e6ad786db844002473bbe370e86c7cc6a744755ce23bbfbc"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5660739,
+      "sha256": "c009a3180a1765d023a8c7f3ed4de9723993d780b7ac0d7f79dc98a4de9f61b3"
+    }
+  ],
+  "release_commit": "13d9f701ac6bdd895efc2da7ddac958a9b615369",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "nearlyfreespeech-dns",
+    "access_provider_type": "nearlyfreespeech-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.nearlyfreespeech-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "nearlyfreespeech-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via NearlyFreeSpeech.NET."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "NearlyFreeSpeech.NET",
+      "description": "ACME DNS-01 via NearlyFreeSpeech.NET."
+    },
+    "zh": {
+      "name": "NearlyFreeSpeech.NET",
+      "description": "通过 NearlyFreeSpeech.NET 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAiklEQVR4nKWSXQ6AIAyDN8KtTDybZzPxXDNTi4UQ5acPxrD2o6Aqr0z6pOkhImbWl1e98zoSZogOpwERauBEf1+2NRmObUfdawYP/JGDLA+yeM7+wGSWt+AmPGd/rC2WDWobYC00XVQRzmY2+RXCF/1POIKOQPhPlEfZaRqgVYNDnDJ1L9MAQJp0Aur6TBahRDctAAAAAElFTkSuQmCC"
+}
