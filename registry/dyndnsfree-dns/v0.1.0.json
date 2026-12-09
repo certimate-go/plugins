@@ -1,0 +1,100 @@
+{
+  "provider_type": "dyndnsfree-dns",
+  "repository": "certimate-go/plugin-provider-dyndnsfree-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "1819feb855a4dce774c7400cc786cc6d15f9740e",
+  "build_run_id": "48219660344",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6165987,
+      "sha256": "1997cd2835afa15545e8d0f034f8055fcc84e83407f0fd9bd3ba1afa9f4af79b"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5831361,
+      "sha256": "ebb10823ef8e4e63a00ab8d254dc5c791814e6662d819fbbdd7735c05fb2084c"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6154222,
+      "sha256": "157530f00cd68776ef9a38b90ec0d8d211637d9c8671e3b21335e7a003e658da"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5817754,
+      "sha256": "b7cb13e58ed2ec438ee44b24586bc425754320f67d55e1b6b7293365f1dccd24"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5569014,
+      "sha256": "90bed318deffe5fdb059e4e1f3b00328972722abda51b0abf1b1a608b643868d"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5904489,
+      "sha256": "5be8afaed2f229d9688ab6106121a173a93ff2725da6ecf9e488f69d525464b0"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6307709,
+      "sha256": "43e2befba73871f7d00e52fe3343a6734752608a9db62f009a7f550196705b5f"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5631968,
+      "sha256": "fb14af5aa04fee8f70503a2adc0c23861ebda7e50043849ddcd8156560a5b271"
+    }
+  ],
+  "release_commit": "8bb3dc54cf0b2d7c2af480bb8e1064f42292dd74",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "dyndnsfree-dns",
+    "access_provider_type": "dyndnsfree-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.dyndnsfree-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "dyndnsfree-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via DynDnsFree.de."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "DynDnsFree.de",
+      "description": "ACME DNS-01 via DynDnsFree.de."
+    },
+    "zh": {
+      "name": "DynDnsFree.de",
+      "description": "通过 DynDnsFree.de 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABAElEQVR4nO2WMQ6CQBBFh4kHsLTkCFBpJ51HsQROQDgBUHoUO+y0giNsackNMN/EZEMEYXYTCvd1A/PZvwPMrNf3fU+WSPNqsYZpZdgZIGdgZdgZIGdgZdgZoH83sJm62SlFj6oiVdf0bNv3tV0QkB9FtI9j2vq+sQFv7EByTVO6l+Wk+JAkdCoK+weSSxj+XBwgB7km8Ledf8o9B+RCY8VAp9SsnQ+BBlpjA7c8Fz3ERMt6gK9dilTLeiAto4mWaWVYD0wai1TLeoAOJ0WqZT04ZpnYgFTLwzKivS4FGiuvAKC3Y+DMBbn6PLDyF5ybZlYlkINcE0anIVg6jiXT8AXiXWS9uxTnZgAAAABJRU5ErkJggg=="
+}
