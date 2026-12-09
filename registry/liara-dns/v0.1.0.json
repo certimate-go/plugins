@@ -1,0 +1,100 @@
+{
+  "provider_type": "liara-dns",
+  "repository": "certimate-go/plugin-provider-liara-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "8fb1c1b266e6fa0f4ec1bff7e868f66e0f92c702",
+  "build_run_id": "48220861248",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6218907,
+      "sha256": "12dc318ebc278939f63cd95cfe438aef93ada6fa2623701e917ff782e78de796"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5862963,
+      "sha256": "c193c3ecbfd7cbd6c48decfc9392648e64102d93a73bf85e12ae2cde8b905437"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6209702,
+      "sha256": "0c47876435c8597d20da67f5474f6eda1bcfcbe08d14219b5b0f52aaa094808f"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5851466,
+      "sha256": "701acd3ebb2de1fc9ce5ef2279643531fe9395693b8b799d2cbd1cca5fc5585f"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5602661,
+      "sha256": "97d0757bc78017687dea0082a1f60e5dffc525c54341ccc37a08bbf313e7d328"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5963121,
+      "sha256": "42504d9f21b45afcef5567782194a409ed7324087a9f864729a88f40d19b7168"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6340260,
+      "sha256": "582997df79c4eb42f93c7a9cd1d78134beb713752ea814ac4fc1f0d6d3b892fa"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5668291,
+      "sha256": "fc2cfdf3ea19ff7a33be42e3bd670599f5c15d8c3d25bb57003437483af1add3"
+    }
+  ],
+  "release_commit": "08a5027da33982563f395ddbd3dc3a24ceb3d216",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "liara-dns",
+    "access_provider_type": "liara-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.liara-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "liara-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Liara."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Liara",
+      "description": "ACME DNS-01 via Liara."
+    },
+    "zh": {
+      "name": "Liara",
+      "description": "通过 Liara 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAACoAAAAtCAYAAADYxvnjAAAIaklEQVR4nMVZ3YucVxl/nvPOthaLzpYGuqXKzJWEaM0omxKK8s6NF4KQ3AuZFT8qFDIr9kJQZgZy4YVlZ/GmILKT/2C9UulFJrShiSvslpgPFZxpS9miyC79Msm853nkfJ/zzofbJrYHsu87Z855zu/8nu8JwgMYrdGtmlzKOiQhJxI1YjwkwL3JBDe3v1TffhBn4P0BHFXF0t0OMbQJBBAhSEIgQCASIAmAGAewxL3ten38qQD90Ts3z0viLrGoKoDEChgqYCDZPPU/QmD1HWC3QpWL28dXxp8I0Of3r+ckcKNgPOkAkmZOGJAWrH/XDAsmQiTG8YSp9/KJLw7+b0Db+7s1Wcm2iDHXjEWANJsSgKHEqruIfgeQ+lIIDDhmpLMvn3hq74EBbR/sVgUIpea2UbNhLzDnbNGAoET1jknQ67UJWKb1O+EAmHrDxv82h4VAX3h/9zwV3CXCqgOkWIscxRwaMUlUBgoYzEBoR5PS7YFgv1DZHDaWDz8S0J+/91peQKVDLPLoACap7cyrVT0tM8CleYrYTda4eX3RzJqEAp6NSXLv6qnHB0cC+osPr20QiXZhGQs2VnKWxP6mwVH8OTKTxMmclqJ5ZhwLwubV08uJOYiEyQ+unQGGNgOHe3B6H/WG9rNax2ye+qMdiG6fAmE/W1kcVuktSpaWY2cZsDZB2IDSSIBWuBirrQ6YOSBAYDYC1dODV+eYd7vJfW8+eBlhRTQMyHB1d5g4XAi0++izexUh64A41jfVdLj9HPEQo/e0+3P0sXqfXalvFx0UKcBrx1PKm/JhWp++0pzxwrt/aiFXOpKxNhXQk1jp5sMaisKWcaQZCcE/1bwKWzAsKFvfObW895HDk4mhpOJnxwFKwk/sUBHowoaxgpBZh6ewZsoZCcYkae3V1ZXhfWem9sFujaToMuO5WSHIBXtZZlKHtAC0lCQOmWAT4E5/2KjPjZ8e6IXJax1mbksW20Dc6z5yem6WeP5fu7mkbIshq6mUqSsmBUClT5t1KA1DzIwYYqf5jgEHk8md9UUAT77yXi4ROsBYkwLO4oXJlQNmrAYh2SCDyULAz+3faBFiR1Jqv6QylgaqUqYtVnz5B8Aohlxw7w9f+cJcNa9eOThZCNxgwjzEZLGtvL5qPM56H1Hrrly69LP3d8/NE/bSyomBYGyC5E0TYhRzPp6CykBWYe7vGFG0fn/8qeY8kPnuqHpq52CDM95FgDyNJVjFC/eucFw7BsNXFRGOibH74nLj4qLqHpayjiRoOa0Y+9VMHzLxJjwE/e36fDWf/vO/z6voqGqKuMAJppQNNVCTj1Og2nPdBhADuMO9/kpjrjl8d/T3nIDPEGafV+UcF/B6UYHBIoD5zn4uM7FFLGo+zE2lXh2+DFDPprUnA3SaZaSsj0W22V85fl9tRX5rv4YT3FJ2mDhajCFEESYWl4UPUDblmBSZ5nSb71kCt+8KeenH//zLuY8FcDSqfuv6ficr4B/IkJvMZ+zbYEDAyF9M+mVUtaJyc70AorTn8rOSEPK98RBEUJ4++OH+zdH337qVHxXkt2++df7hD5ZGgNxVsny94D1Pv4P5ZJmyoFEIMIzaK2lgLsdr4O7dE8vuOwaokeBL33v7r51FAM/cGtW+c/vNSwDYR4SqZ8qR4YVrdhOtatD6PMWou41VdSi3TB2lN4dCyWcyD5ih23rjdnseUM6yLQDM4xQY3T1YXgAZly9+aNVzvMKbgqt64q3TJaDaS0J0VI8PZTb/NmoBszaPuOZMUPoiLA67+uFgAaAA4avB5MrOkaK6M4grn6aq56oUd1tT3yCeM6zHaFJxoXg0M77o1gCMKQITCFdhJ7dMZE6/lbhR1TEQiq+WgTJzTa/FxF/sd0Fz1irNrSNbdQ6uS2l7kkfhmEybj9gsrC0HL9CnCpHU4GYIHzH0I9aciTzxheOcqVXqESmYWnpcgDs1uRYhEpN4ZXKA/q2Jklk99JSJjP5kx5T2agyqjjVlAGl2nVOLKRPHWGC8z5IXAkOKNe1q/IgjhdFVVGrEqo58qcSzU703XjOcOoxuogbNmoTKAYkYd4sZjOoR1G3MMsBlVQ/aYQgWkdlFWUtnpiQLTPdgpiVOu7OEUquemTYKJROKxJiYHxEAqhOwESl0v+ZFZSZmGEfubDkICWDWSFpblZ+1jc5cCg6c8f543kabtIfVGvOn+IhKr6s4GmpNfWh6RnoJbT/Wha1aooJ5eoTwk3Tu8R4fs0tb4laasr7gh+71VR9vBFjbifb4oiQYvLm0KiZcEaNfZlOKzjktqBRMCH1JpApmpzyxf7v5yFh0samq8CbodiG+dcRTPG8FhGNM5rGRrjRYwQ9B0ak5NveSdTktaZKYf3fjm4/qHyO0dNXI4Z3/NJi5l5Z31pG8v1mtG9v3P8motXN9nn3AS+fN5aNiNJpHGCPItevf+NxZN+9p6C43Dy989pkuZbKOgBdjztxNjdvEt48PmQ2VQ+IuMRcHav9+yCx7/Blq7D27nPz8WCkL/qVpk1s/PdgZAFa2ALFmE/M0iiiszQv4yXAOYAp3PeVDFOJ2JnF95/RjM9ucudJ/tbw6fLHaqLPkNQDjbP48tGkxRII5jKJ1JmNCPuAHQ1V/hgzcvLb62Nnyb6JHAupG//HGAO+Rcra+987QuEdqmyGKoyxiQ1/UIB0y0U9e/dqx5tXVYwt/dzoSUA12pTH+9bGn10lW6iBgkJSG8e+fpWHuFJV5RsWqfe4Bf1h/5etP9OGIY8pGF42XTJu89oP9G5cBhOqVah4R8FT/btRsgq1uxwCGRQFrR/lfkPI4EqPl8ZuVE4PfPnm8zgBrKpQolpao2JxaSKTnEOAyEDf/+OUnmx8HpJL1X1w9GoQ26sVnAAAAAElFTkSuQmCC"
+}
