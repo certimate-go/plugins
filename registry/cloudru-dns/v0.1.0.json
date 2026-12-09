@@ -1,0 +1,100 @@
+{
+  "provider_type": "cloudru-dns",
+  "repository": "certimate-go/plugin-provider-cloudru-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "1ba5128554a9f8b3750df69deb43469fb44d1de0",
+  "build_run_id": "48221341951",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6215655,
+      "sha256": "f3d090ceb2aaaa1ed6c8380356a19861d0108053dea41a29ec8bd3b01cba4cbe"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5845610,
+      "sha256": "6b23c5000b92416abbe0bcf8a48f58280c0a0a74781c4745a956e015691d4cf0"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6203524,
+      "sha256": "762df5b9e5ac63fc8b674342e6039f57d56b575fb13bab9e57eff1a8f1532316"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5853512,
+      "sha256": "9ac1ce9a1329148a290c806ce79c6e65c4c762f2ce840f5749aff57ac5b17138"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5597947,
+      "sha256": "385f6e914ab41b500434f0ca5605e350b34c29c07d4735275ead3a3a9fc42b08"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5935151,
+      "sha256": "11d897893bf2cfa6a3a810c3eb001eaa866448c33c4442c5387a7a211dc1ec0a"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6323936,
+      "sha256": "3e35267ac6f20737826d24a69be195d250940eb76198fb00469e874f2bcad9a8"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5668266,
+      "sha256": "881ca96da342169c1a845f0850cc68230751aaf2e6a542d5b9187334087108ec"
+    }
+  ],
+  "release_commit": "d2ff033174363ba1ec3a3cc1b7b0390df51467cc",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "cloudru-dns",
+    "access_provider_type": "cloudru-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.cloudru-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "cloudru-dns.exe",
+    "icon": "icon.svg",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Cloud.ru (DEPRECATED)."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Cloud.ru (DEPRECATED)",
+      "description": "ACME DNS-01 via Cloud.ru (DEPRECATED)."
+    },
+    "zh": {
+      "name": "Cloud.ru（已弃用）",
+      "description": "通过 Cloud.ru（已弃用） 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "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"
+}
