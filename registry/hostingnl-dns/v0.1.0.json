@@ -1,0 +1,100 @@
+{
+  "provider_type": "hostingnl-dns",
+  "repository": "certimate-go/plugin-provider-hostingnl-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "d06d95f219951ef90fc715e9bd825c500d64d95a",
+  "build_run_id": "48220926140",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6199651,
+      "sha256": "26f5be918e24269867e9322dbbd82df87eecba6ae6444b500cd306ba31c282ab"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5806755,
+      "sha256": "1208dbe5bc180b75b6f5387d87fd68828491f54c3fb9729fb63003f46f24e09a"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6162515,
+      "sha256": "1d82c7bca5f52fc03857e12998fe68298be33ebf7a61da11f5feca6989dd83cf"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5813731,
+      "sha256": "47530fd82fb513fdb295117cd4a97be285adbe5a68175f5b1d7addf4c73e6e74"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5576114,
+      "sha256": "312cf2bf1b124e3b7d6a7b29878e1ff1d39c7b33a95abdf829e26d3803eb2f17"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5926325,
+      "sha256": "320237cc3354a272b7523144cb04e1e74fc4363b79192e5537a7013bf554da23"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6315475,
+      "sha256": "12d2dea01c75530f186e641b8fc41219e2b582e6d01f8271855d8163e50ab722"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5668313,
+      "sha256": "2dae323f2fea2c268f846a7e1063b886ff31cc1e6807a1689b300b7d5c6e99db"
+    }
+  ],
+  "release_commit": "0b94347a7bc74f8e709cefd16441b09155e3f8e5",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "hostingnl-dns",
+    "access_provider_type": "hostingnl-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.hostingnl-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "hostingnl-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Hosting.nl."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Hosting.nl",
+      "description": "ACME DNS-01 via Hosting.nl."
+    },
+    "zh": {
+      "name": "Hosting.nl",
+      "description": "通过 Hosting.nl 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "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"
+}
