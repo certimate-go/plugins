@@ -1,0 +1,100 @@
+{
+  "provider_type": "siteeu-dns",
+  "repository": "certimate-go/plugin-provider-siteeu-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "6a1cf1fbce62773e321c9e1dc1b14a839d6859fa",
+  "build_run_id": "48222391682",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6180624,
+      "sha256": "1a3a01774983dc756f450c01035d085e95873379587f2f7cfb64abe7c3720e43"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5814594,
+      "sha256": "5bb9b2516634608f36b35729bf121befbd652bbc33bc7854317681f4bd13462b"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6157144,
+      "sha256": "23c5ad68c528d6f95fa5bfa18f9925ca913f19457b887046bb7ab71df23e05fe"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5833908,
+      "sha256": "2696a8ee04dd9f2823ca29ec36193ddc690c277a7c81ffeeb2af8a0a7c2a7d44"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5570787,
+      "sha256": "2ad4a3d6ed849dc44ff94553ded034362ad326a52f400145962ba3a396dbee2b"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5903764,
+      "sha256": "61fb70bb80d0addfa4367ef6cfd450345590d1311db1e9eb52362d5102e70175"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6296551,
+      "sha256": "91fbe22bf63e0c16dee762f99387620dce249e5ed4906e1b6770b5c2375d176d"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5651224,
+      "sha256": "b38133a928f2de9371c069b5191eda006946b890cd21a2c55588a8aa38269c43"
+    }
+  ],
+  "release_commit": "ae71ecdb1b39fead16771f03ed2a2c0dc9b0678c",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "siteeu-dns",
+    "access_provider_type": "siteeu-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.siteeu-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "siteeu-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via Site.eu."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "Site.eu",
+      "description": "ACME DNS-01 via Site.eu."
+    },
+    "zh": {
+      "name": "Site.eu",
+      "description": "通过 Site.eu 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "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"
+}
