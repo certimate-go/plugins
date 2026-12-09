@@ -1,0 +1,100 @@
+{
+  "provider_type": "inwx-dns",
+  "repository": "certimate-go/plugin-provider-inwx-dns-acmedns01challenger",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "c2671fd496b35d47cc30c1427455250cd252aa7e",
+  "build_run_id": "48220579581",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6304852,
+      "sha256": "83873ad9a386821441ae30350483124e663c3dee6752ac217695991bf4221e8f"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5933605,
+      "sha256": "b4abeac042f8cb4efa088f0b94738cb403f0fb2a4282e1e40745583ac9e3880e"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6294978,
+      "sha256": "b2790034398edb210010e21f4af6758c209654c8fefa57e57eb979ef92854583"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5968391,
+      "sha256": "5a90d650c6b9c59463c70dff85d3fcaff514d028baf034b1e901a27f59e37b41"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5680908,
+      "sha256": "05c199c36fca22004aa44a172657b91411db71fe10a7ba3e5310ec844cf915c2"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 6032719,
+      "sha256": "023e7a27874fa139ba40726a88db117e14b7ab6a1a6e1fdd776b3c6e16d4fe29"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6424635,
+      "sha256": "54e05c63eb5cdca3f7455cd5c7c6e8434b076f3680f5f50b0f7d311983015f97"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5769099,
+      "sha256": "97203d9e1b10ff4b7df85a8ca2ef954f2efbaa085b398d7c8c38fc1dc38ad482"
+    }
+  ],
+  "release_commit": "7e57703e4b9be9b5345d0e72efeb65dd24b8bde5",
+  "manifest": {
+    "version": "0.1.0",
+    "provider_type": "inwx-dns",
+    "access_provider_type": "inwx-dns",
+    "capability": "dns",
+    "display_name_key": "plugin.inwx-dns.name",
+    "category": "",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "inwx-dns.exe",
+    "icon": "icon.png",
+    "sha256": "",
+    "usages": [
+      "dns"
+    ],
+    "priority": 0,
+    "description": "ACME DNS-01 via INWX."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "INWX",
+      "description": "ACME DNS-01 via INWX."
+    },
+    "zh": {
+      "name": "INWX",
+      "description": "通过 INWX 完成 ACME DNS-01 验证。"
+    }
+  },
+  "icon": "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"
+}
