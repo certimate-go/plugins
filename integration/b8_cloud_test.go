@@ -65,6 +65,11 @@ func TestB8CloudWorkflow(t *testing.T) {
 	testB8CloudWorkflow(t, cases, runB4CloudInLinux)
 }
 
+func (c b8CloudCase) accessOwner() string {
+	vendor, _, _ := strings.Cut(c.provider, "-")
+	return vendor + "-dns"
+}
+
 func testB8CloudWorkflow(t *testing.T, cases []b8CloudCase, runInLinux func(*testing.T, []string)) {
 	t.Helper()
 	if os.Getenv("CERTIMATE_B1_CORE_BINARY") == "" {
@@ -73,6 +78,9 @@ func testB8CloudWorkflow(t *testing.T, cases []b8CloudCase, runInLinux func(*tes
 	providers := make([]string, 0, len(cases))
 	for _, target := range cases {
 		providers = append(providers, target.provider)
+		if owner := target.accessOwner(); !slices.Contains(providers, owner) {
+			providers = append(providers, owner)
+		}
 	}
 	if runtime.GOOS != "linux" {
 		runInLinux(t, providers)
@@ -114,7 +122,7 @@ func testB8CloudWorkflow(t *testing.T, cases []b8CloudCase, runInLinux func(*tes
 					t.Fatalf("%s did not store the expected certificate chain and key on its target", target.provider)
 				}
 			}
-			deploy := newB1WorkflowDeployer(t, dir, target.provider, workflowLifecycleTarget{barrier: &fixture.barrier, verify: verify})
+			deploy := newB1WorkflowDeployerWithAccessOwner(t, dir, target.provider, target.accessOwner(), workflowLifecycleTarget{barrier: &fixture.barrier, verify: verify})
 			request := &plugin.Request{
 				Capability:         plugin.CapabilityDeploy,
 				AccessConfigJSON:   `{"accessKeyId":"` + b8FixtureKeyID + `","secretAccessKey":"` + b8FixtureSecret + `","projectName":"` + b8FixtureProject + `"}`,

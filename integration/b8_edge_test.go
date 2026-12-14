@@ -25,10 +25,11 @@ type b8EdgeHTTPS struct {
 }
 
 type b8EdgeWAFBackend struct {
-	IP       string
-	Port     int
-	Protocol string
-	Weight   int
+	IP          string
+	Port        int
+	Protocol    string
+	Weight      int
+	ExtraConfig string
 }
 
 type b8EdgeWAFGroup struct {
@@ -127,7 +128,7 @@ func (f *b8CloudFixture) serveImageX(w http.ResponseWriter, r *http.Request, act
 func (f *b8CloudFixture) serveWAF(w http.ResponseWriter, r *http.Request, action string) {
 	group := b8EdgeWAFGroup{
 		Name: "fixture-backend", AccessPort: []int{8080},
-		Backends: []b8EdgeWAFBackend{{IP: "192.0.2.45", Port: 8080, Protocol: "HTTP", Weight: 7}},
+		Backends: []b8EdgeWAFBackend{{IP: "192.0.2.45", Port: 8080, Protocol: "HTTP", Weight: 7, ExtraConfig: "preserve-me"}},
 	}
 	if r.Method == http.MethodPost {
 		switch action {
@@ -144,7 +145,8 @@ func (f *b8CloudFixture) serveWAF(w http.ResponseWriter, r *http.Request, action
 			}
 			b8CloudReply(w, map[string]any{"Data": []map[string]any{{
 				"Domain": b8FixtureDomain, "LBAlgorithm": "round_robin", "VpcID": b8EdgeWAFVPC, "BackendGroups": []b8EdgeWAFGroup{group},
-				"Protocols": "HTTP", "ProtocolPorts": map[string][]int{"HTTP": {8080}},
+				"AccessMode": 10, "EnableHTTP2": 1, "PublicRealServer": 0,
+				"Protocols": "HTTP,HTTPS", "ProtocolPorts": map[string][]int{"HTTP": {8080}, "HTTPS": {8443}},
 			}}})
 			return
 		case "UpdateDomain":
@@ -153,6 +155,8 @@ func (f *b8CloudFixture) serveWAF(w http.ResponseWriter, r *http.Request, action
 				ProjectName         string
 				Region              string
 				AccessMode          int
+				EnableHTTP2         int
+				PublicRealServer    *int
 				LBAlgorithm         string
 				VpcID               string
 				BackendGroups       []b8EdgeWAFGroup
@@ -162,10 +166,11 @@ func (f *b8CloudFixture) serveWAF(w http.ResponseWriter, r *http.Request, action
 				CertificatePlatform string
 			}
 			if json.NewDecoder(r.Body).Decode(&body) != nil || body.Domain != b8FixtureDomain || body.ProjectName != b8FixtureProject ||
-				body.Region != "cn-beijing" || body.AccessMode != 10 || body.LBAlgorithm != "round_robin" ||
+				body.Region != "cn-beijing" || body.AccessMode != 10 || body.EnableHTTP2 != 1 ||
+				body.PublicRealServer == nil || *body.PublicRealServer != 0 || body.LBAlgorithm != "round_robin" ||
 				body.VpcID != b8EdgeWAFVPC || body.CertificatePlatform != "certificate-service" ||
 				!slices.Equal(body.Protocols, []string{"HTTP", "HTTPS"}) ||
-				!slices.Equal(body.ProtocolPorts.HTTP, []int{8080}) || !slices.Equal(body.ProtocolPorts.HTTPS, []int{443}) ||
+				!slices.Equal(body.ProtocolPorts.HTTP, []int{8080}) || !slices.Equal(body.ProtocolPorts.HTTPS, []int{8443}) ||
 				len(body.BackendGroups) != 1 || body.BackendGroups[0].Name != group.Name ||
 				!slices.Equal(body.BackendGroups[0].AccessPort, group.AccessPort) ||
 				!slices.Equal(body.BackendGroups[0].Backends, group.Backends) {
