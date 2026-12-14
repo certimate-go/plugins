@@ -1,0 +1,97 @@
+{
+  "provider_type": "byteplus-apig",
+  "repository": "certimate-go/plugin-provider-byteplus-apig-deployer",
+  "version": "0.2.3",
+  "tag": "v0.2.3",
+  "source_commit": "895aa2661cdf08a3d1cc9437a6f20df3a0de8799",
+  "build_run_id": "49230067779",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 6715475,
+      "sha256": "0dbbf909a3741b6eb94e797a411ff6eb7f0d450d6a2e2d391a6c7c88cc173ce6"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 6283970,
+      "sha256": "ed4d90bf71f3be76312b460e4419b04c78cd46ac23dfc8b21edce7d488cf0684"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 6671410,
+      "sha256": "d0acc0524d447d4ab6af9b54628e7175d017886866606bb7a5473bd57878f5d8"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 6295040,
+      "sha256": "bb2b80cd949bffb0da2073e7011cdf7e0a830a8bd34b73e5fa57860869968391"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 6030187,
+      "sha256": "a662f6e52141950933351f6d0d3299dd65cfaf0ebe7c0fdfc1ffbc2cbf5e58c7"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 6384517,
+      "sha256": "3f7b87290f3c99c6cca5e431d5b2905842dc6588a3d6b399b188041e91632a3c"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6841713,
+      "sha256": "1facbde3629f89716b9a4b069ed91f10af2a92a3b49a081508f72e8eb25ed2a4"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 6112124,
+      "sha256": "c18608b06c8e03d54bc51096b8f0041a1df15e3b52e0235b4c8bb3bd1ba7da95"
+    }
+  ],
+  "release_commit": "4cf7e15dd50a14ba517ce70e3bcf02fcd8c38f49",
+  "manifest": {
+    "version": "0.2.3",
+    "provider_type": "byteplus-apig",
+    "access_provider_type": "byteplus",
+    "capability": "deploy",
+    "display_name_key": "plugin.byteplus-apig.name",
+    "category": "apigw",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "byteplus-apig.exe",
+    "icon": "byteplus.svg",
+    "sha256": "",
+    "usages": [
+      "hosting"
+    ],
+    "priority": 100,
+    "description": ""
+  },
+  "i18n": {
+    "en": {
+      "name": "BytePlus - API Gateway"
+    },
+    "zh": {
+      "name": "BytePlus - API 网关"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAJVElEQVR4nO3d8VXbWBoF8M8QTP6ZWaeCZTsgFYStIN4KRqkgbAU4FcBWgF1BSAXJVLBDBTtTwYbJ/gEGrL3PSBnbSLY+Se99T5r7O8fHYs7R4Kt3kd6TTRgIkSEWkEyxgGSKBSRTLCCZYgHJFAtIplhAMsUCkikWkEyxgGSKBSRTLCCZYgHJFAtIplhAMsUCkikWkEyxgGSKBSRTLCCZYgHJFAtIplhAMsUCkikWkEyxgGSKBQxg/93dW0klSUVORGSEhyymhzz2wIPg2Yvk/mQhi8/YXNP1Ar5M0qMHuX+fyuI4FTlClY7qZFLvQDp9LOB+MsfZPD2X7Gyeq5NJvQPtNkrS0e9y9xMO7jiVgRukYzzW7Mne3x+mB1+kY/aSuzM8TaQACxiBg2R+/CiLjzi0R7JFFwu4n9xdpiKJlGABjZVdmop0rYB7ye2pyMBlK8UCGsIAvcfhvMBmJd0r4N1ERM7wKMUCGtl1aSrSlQJmU4o3KIqbz57IFixgYG6x8U3mrnxjfKkSewHdbZZ7cT9YgxOpiAUMyJXvd5l/xuYxHmoxFzC7dfQRmyM8KgtawBfv7t/gybuHy4Of8RSVp8tS+hmbqgFaFWsBs4XUpdQQrIAvkvnFQtL32PQutoGqe3bYFFsuBwuNMzxNpKZgBcQLTfEUBF7g7HF6mEgEmpwdNiHXP5DrCptRqLOQ2tTLAsJXBHuFZ1M465/jrH+KzbZ8QK6JGGs6l12FPOo+qXfILkHuBQczlOHfbqeDX8WAGyCsdM9TkUTaZV5At9Kdy9xNJxqXz0EedZ/UO1gU0Gq+1PYAbTAtYBsLqU3Io+6Teoc/SwF9DNAGswJmc9lzaTkb8qj7pN7BooB4kUEn7NkAXYpfJgX0mQ15MFQ66h0sCgjBBquN1WBFwTLlfGdDHnWf1Dv0tYBusdHWarAi75lyLts3ufuoeVutDuRR90m9Qx8LGGC+V8RrptxTtsVHDPWReIY86j6pd+hbAbM50bmELZ/jLVMOl9xxKnIpgbIhj7pP6h36UsCny5KX+3uV4MB7fYcHbxac4WkiAWGMEEtHvUMfCujKF3i+98xA0p8fpy9PpGUuG36w3GJjjC+Dwhip+6TeoesFDDkn2sZHAT3fON8JY6Tuk3oHiwLiRX7C5WqMzcZwaZrIjo+Wh9B2AbNxceUb4WGixwVsb7D6WEBkcnkmYowF3MK97lQWP6VPc6MRHqbayGQ53yvCAhZwrzeVxzPfN2G1mmRyXPmsF1KbWMANHj7D15q6mXL7ye0X/FC9kYiwgJkYzw6btJk2sYABaQbr6TZL6l7fCI9oaTKtcj9c3wb3b9N0McH/5Ugi0tsCwi8I9xrPWxm+rVbHV2R6hedK3A/WQlLMZeNYcBRBHnWf1DsYFXBnuJjne2V2ZcqFfk+3rqp5Vql3iK2Ay0uSzC/TiM8MZcoyrYrlHl8VVfJsUu8QUwFd+WJfbGxTlCnnsuEHy+zDEnVsy1NGvUMsBXRzoi4sNrbZzJSzfk+3rrI826h3iKGAfSifs5op1+VsRXl2Ue8QQwExL5pIBO/nNrWayclW8ZfSUZt5qlDvwAK2ZzUTVrpuIZVIh63mqUq9g1UB3e8Gp4P0r5Km7pbEGP+p89yAPS02/P/CUAguD55U1DtYFbCP9mXwOoYPx7aFBSRTQQroLhm49/ZfbBKtCVJAB4uAFE9Ea1hAMsUCkikWkEyxgGSKBSRTLCCZYgHJFAtIplhAMsUCkikWkEyxgGSKBSRTLCCZYgHJFAtIplhAMsUC1neDx1/woAZYwHqu92WQPEr6b2xTAyygEsJ/+kGGydfp4GtfMlliAXXW/vhNTzI5mE6kEwztuQSG46nuk3oHp+ODdYPQyeP08Arb33U8U+76RxmeCFj86iy+9yt3NcFmZRgLvQ4P1nK+dz8d/oLtNR3OtISBnGE6cZoXwCKP++dTHqYHX0QBr1vPIlxTCPp9vocvn+liphVr0wnHIg8LWO7ZAG3qYCYH04nB6eN0OJUNFnlYwOcwQM/ne0U6lCl3g+nESdF0wrHIwwL+4QMeggG6KhugTR3ItGq52CibTjgWeVjADC636lyxZ8oh2Na5bM4iDwu4lP62mL48EqW4My0t7+8h2wW2d7LIwwJWuDSViTiTYJBmBzKc3E4Hv0pFFn9L7k9dQASpdGkqE2Gm5RlvKIdXmuLlWMCAEGKGlW4iDcSXqd4fM8yxgIHgPti7ovtgWjFlcljALSIZrBsEHmsDl4kkU+56KMNxnUtvjgX0q/EAbYogU672QmoVC+gJXnCjxUYZy0w5ZJs1ncvmWEA/PuAm80Q8MMy01NZcNref3F0h0FsJqMcFTH/bx3yv6ttqdYTP9N3W93TrQp6JBP5zZn0s4DXODBdtnhnKBMy0qvW5bA55JsIC1uZtYMoEyLQGB37tA6RtQ56JsID1NL0HVofvTOvSf1Z9T7cu5JkIC1gPXtQnrAbH2AzGd6bMDbJV+nxiU8gzERZQDy9ohgFKJDCfmTLXWGwkbS82yiDPRFhANW+3WXbxmEnclOIHORz7mu8V2UtuT/Gdz7EZTJcLGOzSVMZDpiXkMjmjW/xZ3a4WMPiKt0jLmTL+FxtlWMAK8M29vK1WR1uZMuZndIsCYo77WjvHxXHSa2mwzOZ7RVrK5NxgIE60A9E2iwJiPNV9Uu/gNBwsnB2Kf5fVUsNMuVY+ydKGl0l6NJf5f7AZyg0KOMKzSugCRnF2KNIg0xIO5AzTidMYypd7kcwvFpK+x6Z3ezL418N0eIpNFRw3vZqDFc3ZoUjNTEs4iCYr3SpGSTr6nzwcY9Mr7eIjh2Onpx0sfJNoByinzZTDdOJdbNOJLkE39DSDhW8wi718jiZTBnNZ25VuH+AY6lUdrLrzAgtVM2Winct2jbcCdu3SVCVTJuq5bNd4KWDXyufsyuTgYEVz47wvcEz1tgxWZ+dFWzItIdcMuRKhVuG46hUPlv/f2/CpONN3Ub1r0ye1Cuh+5U9WYOSufpTDaZcvTWUF7OJ0oktqFbCPCgrIlW4ALGBmpYDXeOCMPrzo8hm9K1hAMsUCkikWkEyxgGSKBSRTLCCZYgHJFAtIplhAMsUCkikWkEyxgGSKBSRTLCCZYgHJFAtIplhAMsUCkikWkEyxgGSKBSRTLCCZYgHJFAtIplhAMsUCkikWkEz9H19avOx6DvtnAAAAAElFTkSuQmCC"
+}
