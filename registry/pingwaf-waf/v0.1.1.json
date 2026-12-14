@@ -1,0 +1,100 @@
+{
+  "provider_type": "pingwaf-waf",
+  "repository": "certimate-go/plugin-provider-pingwaf-waf-deployer",
+  "version": "0.1.1",
+  "tag": "v0.1.1",
+  "source_commit": "719f0938ec217babdf40d8b0e0f776fe09ad24d4",
+  "build_run_id": "49230511931",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 5826277,
+      "sha256": "6a2d56c9b126152cf09f566ea5f40db4b0fc9cdca8e86f4b99c2235fb26a0693"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5481068,
+      "sha256": "7330b432790791671a4a2f43fd61c2ff1854ba67ddace236090b40829a3696c8"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 5798247,
+      "sha256": "c92a2c948381a48f76b2e00403a72c6726340a3e2447b7e77c1cd30f8a5c05e7"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5510863,
+      "sha256": "87bf0d6b349034e8a44746dedacaf64b80d29fe958cb11bcc4556a8d0e96267b"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5262161,
+      "sha256": "c973a044ff8a4e7857c6940894175010719fece8e3e8b7acff04f71abb39a7ba"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5610920,
+      "sha256": "f5335f5124daf48204d1d34a067e0434522190c8bdec1d38c3e2f7835a1b59f7"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 5965501,
+      "sha256": "b1d1e7fab426e7fa25eac83e32372712b335df4ff265e4c96eb06c2c9ea32f25"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5348903,
+      "sha256": "0f32b54852697ad96d3628bc71514d7bb83d5e1409bbd3261ba045152eeabc54"
+    }
+  ],
+  "release_commit": "7e85cb0c3168d38c53821e49ac9bf32bbe2a3dfa",
+  "manifest": {
+    "version": "0.1.1",
+    "provider_type": "pingwaf-waf",
+    "access_provider_type": "pingwaf",
+    "capability": "deploy",
+    "display_name_key": "plugin.pingwaf-waf.name",
+    "category": "firewall",
+    "protocol_version": 4,
+    "min_core_version": "",
+    "max_core_version": "",
+    "os": "",
+    "arch": "",
+    "binary": "pingwaf-waf.exe",
+    "icon": "pingwaf.svg",
+    "sha256": "",
+    "usages": [
+      "hosting"
+    ],
+    "priority": 100,
+    "description": "Create or replace PingWAF certificates by DNS names or certificate IDs."
+  },
+  "has_access_schema": true,
+  "i18n": {
+    "en": {
+      "name": "PingWAF",
+      "description": "Create or replace PingWAF certificates by DNS names or certificate IDs."
+    },
+    "zh": {
+      "name": "PingWAF",
+      "description": "按证书中的域名自动匹配并替换 PingWAF 证书，支持未匹配时创建，也可指定证书 ID。"
+    }
+  },
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAANC0lEQVR4nOydC4xcVRnH/+fOnZmd2S6ltHaFtgsCweILEAMIxAdiqBQKgSgIGElQIxolIRGKfeyUJVAe4RE10UBE5I0aqlWgYJQSyqsg5dmiCO1sC9sV+qDd18yde/y+O9vuQrvtnT3nPs7c+0umu92du3PPOf/7fef7zstCSqKxkJJoUgEknFQACScVQMJJBZBwUgEknFQACcdGApGl9qkDIv9tCXEh/19A/q4gh+4VpY29SBgCCUGWYA+I6adDWBdC4lQI8WHxS+lQbTwE6ZIY1i8VJThIAE0vgEpp2pGOZX9HSlwgBKb6uYbe20vvvct2nTtzpQ2r0MQ0pQBGm3hqyCOhAIlhVTO7iKYRwF5NvPIHNKeLMF4A4zHxqjSTizBSADpNvPK9GO4ijBFA4CZeFUNdROwFEIWJV8UkFxFLAcTJxKsSdxcRGwHE3sSrElMXEbkATDTxqsTJRUQigGYy8apE7SJCE0DTm3hVInIRgQsgiSZelTBdRCACSE28PoJ2EdoEkJr4gAnIRSgLwGgTn2+rfx3aBpPQ6SKUn1Jq/Bf5qzAlqWy3QBQm1hvfGi6+63gikANbqUCDiDvDD9qlVPeXQvEhToaZ5oZu2QeihRrezu/+94VJJIxJJIAhyEESwuAHdWE0OU0sAHowWtrqjZ4rwveDQgIRE+gBm/Ax8m/9w2JgFyHRjDSfALLFERMvVCY9k2ByrRD0Qps74iKq/WgmmkMAmXzdxHPDWwEUiYVElsSzJuQWPCGwi6gNwXTMFcCORuFGp45daJDAROtkgF/UYayLgV7ShYmYJ4D8sF/Pk2mOeiyLI4o2El8b9RmG+ur9BcNCSjMEkC3UG72F/XoG8YOEmJ8AQS/Imtdp9MRQHUDcia8ArOyIX8/kYAws0MK+dN/7Uh+hMtJfcKuIIzETgBhp9GwRxkPCFRxO8ouih51iiFFIGQ8BcLjl+fUJiqFbjOHwlEXd1k79hO11F1HpQ9RELgAx5dBgQre44kUvnJXcpx5SvvcmoiT6mk9S43+UGJQ93R8g4aQCSDipABJOKoCEkwog4aQCSDjpxE0FrIOOR2bG0TQg1A53cxm11Q9DbumGSaQCGAdin/2RPekyWO2H7/yZNeMLsD93FqpP3ExCeASmkLqARmmdgtycGz7U+KOxT/wJxNRPwhRSATQCjVfk5lxfnxAyBsLKIHvUOTCF1AX4JVdE/rTFnvnfG1b7p2AKqQD8kMkiN/saiMmf8PV2acDagh2kAvBBblYJVgN+3d24GqaQCmCPCGS/Pg/W9KN9XyFrDpyVv4cppALYA9kvX4LMwSc2dE1t5e2QH7wLU0gFMAb28T9EZuashq5xXlkC56U/wSRSAewG+6hzYX/2zIauqb3xGJynfg3TSAXwETKHnwr7mAsbuQS1t55E9fEbYSJGCoCzcGLywRDZAlzyt273896qXlUyh34F2S/9tKFr+LOrj10FUzFLAMJC9os/QOYj5tndtA6VhxcA28e/g4o1/fOwv/qzhq5xe15HZdkimIxRqWD72It2aXzG2u9A5M/6BcSkDowHQRYle0rJS+P6xX3/LVQemkf2P54LPvxijADE5ENgH3H22L8vTET+zBsh9vOXrdt53ZRDkZ99NYTtf/WR3LoBlaWXG7H0a28YIwBr/8/s/U25CTRYc51vSyAmTqMU79Xe2kO/yL73McSNb9gi0LGIXgA+l1WLNn/7T4l8W90SUCdxz3+vHXke2eMFGn6hRvee/L73oIUYLCnXIQC17rfPSpBbNsA3niW4fmwR0LBulkb2UNwPfpGVfgz95TIy/+uhDXUBKIc+ygKQgNrQl/S3ULJWfq6hUI+3dsmzO+ClZ6Phn5++GJaPYd3RVB+aD7npbWhFqi0Spau3QBEdFkBNAH534iKzW11+MxqCLEH+9GtHRGDnkTv1qoY7ihVqfHfj69CO4i5kQrXuoUEAQlWFDTzVtTf/iWqj6Vbvib/OSx7lvtE15lSusag82lVPNAWBevJKWQDKiSB2ASobtUjXaWijlxoNuAgrC/u4i/xflCsid+ZNaBS2OO7bKxAUUn0fwuhdgJByLVQYx1PgvPQHVJ/9LYLEob9fWxPw7F5VCyBlDxTR0QdYCxXGmUyprXoAzvN3Igi8YV36+4GjnkhaC0XUBSAUb4LN4DjTqc4Ld8P5173QCT/1oQzrcplVXYCIgQCkUHQBjMKT4Ky8A86L90MH3rDu8lsQChp2HLWEuwaKKAsgW3PXQhGpmFZ1nrsdzssPQoVa9wuo/v1qhLWBkxxUTyXLmhMDAXRueIluRc2ZVfqoM6mWFXOe/g2JYHzTsdyeV1HlYd2QUrNeWSvboYTEYEtnzzoooh4FCH5kxHNQgSpEahhccZ6+Fc5rf23omvqw7gJvT7+wkN5WcYoIPFuvezW0DAZJKR+HIrJ/M3TgPPlL3yJwt6yPZFhXDiiH71rqnNEiAMtyH4cqvJpGU0N4IlizbI/v4WHdytLLwh/W5TJqWDmkpc6hSQAtLdWV0IDs3wRdOMtvGjuWp8+p/O3n3tew0VXGlpr9DDSgbbvtvkUdjwghToEiYtKBDU3Q2OvfmzoT9mEnQbTtD8nbtW5aR4meB6OZzUOfKTcr99vY/C9r7Sw3tmhhDPRNChVyCf2jLAC5vbcuAk3I3jWo9ipHS1qQ2zUd++fVtR60zQgqupklygPcDD+ZOnrJcYPLpMXqSFnMDKklPUahTQCitLZHORwcxrMCvO9+k8Bl0fb0Qzwh5vVuhCY0zwmU90EHlCN3t2krY+R4ZdF3BN0foRGtAihkcQdZKD3HarHJHGoCV8Bl0OXSqG4LWXk3NKJVAOKK8mYKK/SN0fIya4N229gFPlRK41JxrluuY2hE+7RwyxK3aOkMwgt3IClbZ+QJnnwWAN+71DW4JKUlnQYnRe4d7QLIL1i3msr8KHTBFbm5DGGQCMTwPesULtdpvvSO9ng2kIUhNEjRBZ3QQI2ruUIDgzuwfK+aB5coyRbIKtRABFBcWF5Bkv0zdMIV6lmC+C7GFHxKGGf6dI8sUl0WF657GgEQ2NKwjJTz64fo6UN6lmAdhBPDI1vpnlyv8XULVNYyAvMQEIEJIF/qfpX81l3QTc2pV3ScFmfywdJ8T67+5JWQuC2/sPwaAiLQxaFFac2lnrz+ITeeQLJ1A+S2nmgXWPJ9UJKH7yWI++C6a5FDCxEggQqA08NCyB8jKAa2DPvc8PsFO/39gNaw/MOfQXUnSht15ZB3/xkIgf5FHUuoNGcgMER9+XhhEkKBGl0Gnarmjl9nubGtysZBKPsDkCn7USCuYOQT6qaYo4QA5/Zx55M/I+jG57qStrgYIRDa+et9XTPmCGnpDQ3Hgg9vbp2i72BGTuzwphAa5vL5gQQwp7WzvBQhEJoAGHIFi8kVXI5QoKIVJkIUJ3u7fY8L6lt4U7gC9PO7IOW1ZPrnIiRCFQCFhaL/yo6llNWajTDJt9WPc8+1+nt/pa8+czfkUJPq52FK+MzWMd3bL6HuEcQFK8rt51Hxwp2jxXH6lm7voGZvYsbuZubwfD36nfzff+oHP4WfZ3ijKLedG2bjM6FagB0MlD5+kGvlnqK+e2P7tOiET/HOTah/z6t0IswnUBf2XcutHF8o9axFyEQiAGaodMBMx7L/EakIYgA3vu06JwUx0ueHyATAeCIQ9grqE/jfrquJ4HDPls4JUTU+E+k+gV7BhZxFnZ9w4qsYQY5+a1aIk6NsfCZSC7CDypXTjqjCXkY3044EQILvtUXt5PzC9a8gYmIhAGawNO2wmmU/0fQikChbsva1ltL6NxEDYiMAhkXgWjZPJ9O3NChOUOMjUz2xOP+d2BwwHKvNoltKG/5dyAwcS98uR/OxvGAPHBOnxmdiZQF2IB9Apn91RxclReZ66SOj8aYFX1uYWZ4vvoXYLXeKdeUOdk2fVXOtu00NEznMy1ju+S0L1sf2OPFYnxfAFVeU1qfpW22rYUNkCd97nBufMca89i2acQbd7m1kDaYgxnBmjx79i1s7u8MZ+lbEKP8qSwdM6Rf2DSSC7yKGkMm/o5jfdomYu3krDMHIDlbflR1H043fQrd/AmKBXEE9vUtaF5ZfgGEY3cPu6+o4TbjieirFTETDG1K6l5ti7neH4SFWnYFFHd+XQlxB3zZ2EsT4eVtIeU2hs3wrDKcpBMBw7mBwdccFEmJuUBaBIvqXBdzFhcO7H4hjTD8emkYAo+lfdODZUuB7VDgtO2mRf3+ERi1/1bqg3Ng2pAbQlALYAUcNA1b2XGrB86mkxzV2MZ6hf+4pSOdeUXpH0zlx8aOpBTCawVLHwa7AN6mvcA4V+qjdvYdM/Coh5P3CrdwXxfSsKEiMAEYz2DXjEOla57lCnsP/t6S4X1juPS0Luv+LhJFIAaSMYNTp4Sn6SQWQcFIBJJxUAAknFUDCSQWQcFIBJJz/AwAA//8A8xl4AAAABklEQVQDAJsJnD+4YN5vAAAAAElFTkSuQmCC"
+}
