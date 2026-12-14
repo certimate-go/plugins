@@ -95,7 +95,7 @@ func TestB7HuaweiWorkflow(t *testing.T) {
 		{"huaweicloud-elb", `{"region":"cn-north-4","deployTarget":"certificate","certificateId":"fixture-cert"}`, b7ELBHost, false},
 		{"huaweicloud-waf", `{"region":"cn-north-4","deployTarget":"cloudserver","domain":"fixture.example"}`, b7WAFHost, true},
 	}
-	providers := make([]string, 0, len(cases))
+	providers := []string{"huaweicloud-dns"}
 	hosts := []string{b7IAMHost, "iam.cn-north-1.myhuaweicloud.com"}
 	for _, target := range cases {
 		providers = append(providers, target.provider)
@@ -132,12 +132,12 @@ func TestB7HuaweiWorkflow(t *testing.T) {
 					t.Fatal("target did not store the supplied chain and private key")
 				}
 				if target.host == b7OBSHost && (f.binding.Name != cert.Name || !b7SamePEM(f.binding.Certificate, req.Deploy.CertificatePEM) ||
-					!b7SamePEM(f.binding.CertificateChain, req.Deploy.CertificatePEM) ||
+					f.binding.CertificateChain != "" ||
 					!b7SamePEM(f.binding.PrivateKey, req.Deploy.PrivateKeyPEM)) {
 					t.Fatal("OBS did not bind the supplied chain and key")
 				}
 			}
-			deploy := newB1WorkflowDeployer(t, dir, target.provider, workflowLifecycleTarget{barrier: &f.barrier, verify: verify})
+			deploy := newB1WorkflowDeployerWithAccessOwner(t, dir, target.provider, "huaweicloud-dns", workflowLifecycleTarget{barrier: &f.barrier, verify: verify})
 			req := &plugin.Request{
 				Capability:         plugin.CapabilityDeploy,
 				AccessConfigJSON:   `{"accessKeyId":"fixture-huawei-access","secretAccessKey":"fixture-huawei-secret","enterpriseProjectId":"fixture-project"}`,
